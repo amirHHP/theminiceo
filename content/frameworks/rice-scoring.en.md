@@ -1,11 +1,17 @@
 ---
-title: "RICE Scoring"
-description: "A practical guide to RICE scoring for backlog prioritization: Reach, Impact, Confidence, and Effort."
+title: "RICE calculator"
+description: "Score reach, impact, confidence, and effort, then rank the backlog. Share a link or email yourself the summary."
 date: 2026-08-30
 aliases:
   - /en/rice-scoring/
 ---
 [Back to the frameworks catalog](/en/frameworks/)
+
+Score a few backlog items. The tool ranks them and copies the list for the next meeting.
+
+
+{{< framework-tool name="rice" >}}
+
 
 
 **RICE** is a quantitative scoring method for comparing backlog items, introduced by Intercom’s product team. Instead of arguing that “this feature matters more,” you score each idea with four numbers and get a single rank.
@@ -24,11 +30,5 @@ Higher scores rank higher. Low confidence shrinks the score on purpose so large 
 ## When to use it
 
 When the backlog is crowded and every stakeholder has a different “number one.” RICE turns the debate into numbers you can revisit. For tiny growth experiments, the lighter **ICE** score is usually enough.
-
-## Tool: RICE calculator
-
-Score a few backlog items. The tool ranks them and copies the list for the next meeting.
-
-{{< framework-tool name="rice" >}}
 
 Further reading: [7 feature-prioritization methods](/en/docs/archive/اولویت-بندی-فیچرها-ویژگی-ها-۷-روش-برای/) and [Intercom’s original RICE article](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/).

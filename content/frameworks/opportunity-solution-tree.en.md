@@ -7,6 +7,12 @@ aliases:
 ---
 [Back to the frameworks catalog](/en/frameworks/)
 
+Write one outcome, add a customer opportunity, two solutions, and a cheap experiment. The tool warns you if an opportunity reads like a feature.
+
+
+{{< framework-tool name="ost" >}}
+
+
 
 An **Opportunity Solution Tree** is a visual tool from Teresa Torres that turns product discovery from a feature list into a decision map. The **outcome** sits at the top; under it, the opportunities customers have; under each opportunity, several solutions; under each solution, the experiments that test the hypothesis.
 
@@ -22,11 +28,5 @@ Most teams jump from a stakeholder request to a story. The tree forces you to as
 4. Under each solution, put the smallest experiment that teaches you the most.
 
 Keep the tree alive. Each week, prune or grow branches with new insight. Teams usually use this together with [Continuous Discovery](/en/frameworks/continuous-discovery/).
-
-## Tool: tree builder
-
-Write one outcome, add a customer opportunity, two solutions, and a cheap experiment. The tool warns you if an opportunity reads like a feature.
-
-{{< framework-tool name="ost" >}}
 
 Further reading: [Continuous Discovery Habits](https://www.producttalk.org/2021/05/continuous-discovery-habits/) and [assessing product opportunities](/en/assessing-product-opportunities/).

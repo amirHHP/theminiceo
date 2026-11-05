@@ -1,7 +1,7 @@
 ---
-title: "Nudge Improving Decisions About Health, Wealth, and Happiness @"
+title: "Nudge Improving Decisions About Health, Wealth, and Happiness"
 date: 2026-09-15
-description: "Comprehensive guide to Nudge Improving Decisions About Health, Wealth, and Happiness @ by Richard Thaler & Cass Sunstein. Master core frameworks in Product Strategy and outcome-driven execution."
+description: "Comprehensive guide to Nudge Improving Decisions About Health, Wealth, and Happiness by Richard Thaler & Cass Sunstein. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
 ---
@@ -19,7 +19,7 @@ categories: ["Books"]
 
 ### 📖 About the Book & Core Premise
 
-**Nudge Improving Decisions About Health, Wealth, and Happiness @** by **Richard Thaler & Cass Sunstein** delivers a rigorous, actionable blueprint for modern product strategists aiming to navigate competitive markets and ambiguous customer demand. The book emphasizes that sustainable competitive advantage stems from establishing a coherent strategic kernel, aligning commercial unit economics with genuine customer value creation, and moving decisively beyond reactive feature backlogs.
+**Nudge Improving Decisions About Health, Wealth, and Happiness** by **Richard Thaler & Cass Sunstein** delivers a rigorous, actionable blueprint for modern product strategists aiming to navigate competitive markets and ambiguous customer demand. The book emphasizes that sustainable competitive advantage stems from establishing a coherent strategic kernel, aligning commercial unit economics with genuine customer value creation, and moving decisively beyond reactive feature backlogs.
 
 Throughout this work, Richard Thaler & Cass Sunstein synthesizes proven methodologies and field-tested frameworks to help product practitioners solve critical challenges in product strategy. Rather than focusing on superficial tactics, the text dives deep into the underlying mechanics of customer value, team dynamics, and strategic clarity.
 

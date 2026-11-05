@@ -595,11 +595,100 @@
     return { points: points, total: 4, percent: Math.round((points / 4) * 100) };
   }
 
+  var SHARE_LIMIT = 6000;
+  var TOOL_API = "https://theminiceo-paywall.ah-hosseini1372.workers.dev";
+  var SESSION_URL = "https://zeeg.me/amirhp/30min";
+  var sharedMode = {};
+  var latest = {};
+
+  var OUT = {
+    fa: {
+      share: "لینک خروجی",
+      shareCopied: "لینک کپی شد",
+      shareTooBig: "این خروجی برای لینک طولانی است. متن را کپی کنید.",
+      claim: "ادامه روی نسخهٔ خودم",
+      readonly: "این لینک فقط برای دیدن است. با ادامه، نسخه روی همین مرورگر ذخیره می‌شود.",
+      emailLabel: "این خلاصه را برایم ایمیل کن",
+      emailPh: "you@example.com",
+      emailSend: "بفرست",
+      emailNeed: "اول ابزار را تا نتیجه پر کنید.",
+      emailSending: "در حال فرستادن…",
+      emailSent: "خلاصه به این ایمیل فرستاده شد.",
+      emailStored: "ایمیل ثبت شد. ارسال از سرور فعال نیست؛ لینک خروجی را کپی کنید.",
+      emailDuplicate: "این ایمیل برای همین ابزار قبلاً ثبت شده.",
+      emailFail: "فرستاده نشد. لینک خروجی را کپی کنید."
+    },
+    en: {
+      share: "Share link",
+      shareCopied: "Link copied",
+      shareTooBig: "This result is too long for a link. Copy the text instead.",
+      claim: "Continue on my copy",
+      readonly: "This link is view-only. Continue to save a copy in this browser.",
+      emailLabel: "Email me this summary",
+      emailPh: "you@example.com",
+      emailSend: "Send",
+      emailNeed: "Fill the tool through to a result first.",
+      emailSending: "Sending…",
+      emailSent: "The summary was sent to this email.",
+      emailStored: "Email saved. Server sending is not on; copy the share link.",
+      emailDuplicate: "This email is already saved for this tool.",
+      emailFail: "Could not send. Copy the share link."
+    }
+  };
+
+  function outFor(lang) {
+    return OUT[lang] || OUT.fa;
+  }
+
   function storageKey(name, lang) {
     return "tmc-fw-" + name + "-" + lang;
   }
 
+  function bytesToB64Url(value) {
+    var bytes = unescape(encodeURIComponent(value));
+    return btoa(bytes).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
+  }
+
+  function b64UrlToBytes(token) {
+    var pad = String(token || "").replace(/-/g, "+").replace(/_/g, "/");
+    while (pad.length % 4) pad += "=";
+    return decodeURIComponent(escape(atob(pad)));
+  }
+
+  function encodeShare(tool, state) {
+    try {
+      var token = bytesToB64Url(JSON.stringify({ v: 1, t: tool, s: state }));
+      return token.length > SHARE_LIMIT ? "" : token;
+    } catch (err) {
+      return "";
+    }
+  }
+
+  function decodeShare(token) {
+    if (!token || token.length > SHARE_LIMIT || !/^[A-Za-z0-9_-]+$/.test(token)) return null;
+    try {
+      var data = JSON.parse(b64UrlToBytes(token));
+      if (!data || data.v !== 1 || typeof data.t !== "string" || !Object.prototype.hasOwnProperty.call(data, "s")) return null;
+      return { tool: data.t, state: data.s };
+    } catch (err) {
+      return null;
+    }
+  }
+
+  function readShareParam() {
+    if (typeof location === "undefined") return null;
+    var match = String(location.hash || "").match(/^#s=([A-Za-z0-9_-]+)/);
+    return match ? decodeShare(match[1]) : null;
+  }
+
   function loadState(name, lang) {
+    var shared = readShareParam();
+    if (shared && shared.tool === name) {
+      sharedMode[name] = true;
+      latest[name] = shared.state;
+      return shared.state;
+    }
+    sharedMode[name] = false;
     try {
       return JSON.parse(localStorage.getItem(storageKey(name, lang)) || "null");
     } catch (err) {
@@ -608,11 +697,266 @@
   }
 
   function saveState(name, lang, value) {
+    latest[name] = value;
+    if (sharedMode[name]) return;
     try {
       localStorage.setItem(storageKey(name, lang), JSON.stringify(value));
     } catch (err) {
       /* ignore quota / private mode */
     }
+  }
+
+  function claimCopy(name, lang) {
+    sharedMode[name] = false;
+    if (typeof latest[name] !== "undefined") {
+      try {
+        localStorage.setItem(storageKey(name, lang), JSON.stringify(latest[name]));
+      } catch (err) {
+        /* ignore quota / private mode */
+      }
+    }
+    if (typeof history !== "undefined" && typeof location !== "undefined") {
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+  }
+
+  function shareUrl(name) {
+    var token = encodeShare(name, latest[name]);
+    if (!token || typeof location === "undefined") return "";
+    var url = new URL(location.href);
+    url.hash = "s=" + token;
+    return url.toString();
+  }
+
+  function sitePath(lang, path) {
+    return (lang === "en" ? "/en" : "") + path;
+  }
+
+  function toolCta(name, lang) {
+    var fa = lang !== "en";
+    if (name === "opportunity") {
+      return {
+        href: sitePath(lang, "/product-consultant/#pricing"),
+        label: fa ? "جلسهٔ رایگان برای بستهٔ ایده‌پرداز" : "Free session for the idea package",
+        note: fa ? "اگر جمع امتیاز پایین است، قبل از ساختن سراغ بستهٔ ایده‌پرداز بروید. جلسهٔ اول ۳۰ دقیقه و رایگان است." : "If the score is weak, look at the idea package before you build. The first 30 minutes are free."
+      };
+    }
+    if (name === "aarrr" || name === "northstar") {
+      return {
+        href: SESSION_URL,
+        label: fa ? "جلسهٔ رایگان رشد محصول" : "Free session on product growth",
+        note: fa ? "خروجی قیف یا سنجه را به جلسه بیاورید." : "Bring the funnel or the metric to the session."
+      };
+    }
+    if (name === "jtbd" || name === "ost") {
+      return {
+        href: SESSION_URL,
+        label: fa ? "۳۰ دقیقه دربارهٔ کشف مشتری" : "30 minutes on customer discovery",
+        note: fa ? "اگر جمله یا درخت در مصاحبه فرو ریخت، همان را به جلسه بیاورید." : "If the sentence or the tree falls apart in an interview, bring that to the session."
+      };
+    }
+    if (name === "rice") {
+      return {
+        href: SESSION_URL,
+        label: fa ? "۳۰ دقیقه روی همین رتبه‌بندی" : "30 minutes on this ranking",
+        note: fa ? "رتبه‌بندی را بفرستید تا روی بک‌لاگ واقعی جلسه بگذاریم." : "Send the ranking and we’ll use it on the real backlog."
+      };
+    }
+    return {
+      href: SESSION_URL,
+      label: fa ? "۳۰ دقیقه جلسهٔ رایگان" : "Free 30-minute session",
+      note: fa ? "خروجی همین ابزار را به جلسه بیاورید." : "Bring this tool’s output to the session."
+    };
+  }
+
+  function toolIsComplete(name, state) {
+    if (state == null) return false;
+    if (name === "jtbd") return assessJobStory(state).warnings.indexOf("ok") !== -1;
+    if (name === "sprint") return sprintReadiness(state).ready === true;
+    if (name === "opportunity") {
+      var scores = Array.isArray(state) ? state.map(function (row) { return row && row.score; }) : [];
+      return opportunityRecommendation(scores).verdict !== "incomplete";
+    }
+    if (name === "rice") return riceRank((state && state.items) || []).length > 0;
+    if (name === "aarrr") {
+      var counts = ["acq", "act", "ret", "rev", "ref"].map(function (key) { return Number(state[key] || 0); });
+      return aarrrBottleneck(counts).index >= 0;
+    }
+    if (name === "heart") return Array.isArray(state) && heartCompleteness(state).ready === true;
+    if (name === "northstar") return northStarAssess(state).ready === true;
+    if (name === "plg") return plgRecommendation(Array.isArray(state) ? state : []).verdict !== "incomplete";
+    if (name === "dualtrack") return dualTrackBalance(state).verdict !== "empty";
+    if (name === "ost") return ostAssess(state).complete === true;
+    if (name === "discovery") return discoveryHabitScore(state).percent === 100;
+    return false;
+  }
+
+  function summaryText(root) {
+    var chunks = [];
+    root.querySelectorAll(".fw-tool-preview").forEach(function (node) {
+      if (node.closest(".fw-tool-out")) return;
+      var text = (node.textContent || "").replace(/\s+/g, " ").trim();
+      if (text) chunks.push(text);
+    });
+    return chunks.join("\n");
+  }
+
+  function trackTool(eventName, tool) {
+    if (typeof fetch === "undefined") return;
+    var body = JSON.stringify({ event: eventName, tool: tool });
+    try {
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(TOOL_API + "/api/tool-event", new Blob([body], { type: "text/plain;charset=UTF-8" }));
+        return;
+      }
+    } catch (err) {
+      /* fall through to fetch */
+    }
+    fetch(TOOL_API + "/api/tool-event", {
+      method: "POST",
+      headers: { "content-type": "text/plain;charset=UTF-8" },
+      body: body,
+      keepalive: true,
+      mode: "cors"
+    }).catch(function () {});
+  }
+
+  function setReadonly(root, on) {
+    root.classList.toggle("is-readonly", on);
+    root.querySelectorAll("input, textarea, select, button").forEach(function (node) {
+      if (node.closest(".fw-tool-out")) return;
+      var action = node.getAttribute("data-action");
+      if (action === "copy" || action === "summary") return;
+      node.disabled = on;
+    });
+  }
+
+  function decorateTool(root, name, lang) {
+    if (root.querySelector(".fw-tool-out")) return;
+    var out = outFor(lang);
+    var cta = toolCta(name, lang);
+    var box = el(
+      "<div class=\"fw-tool-out\">" +
+        "<p class=\"fw-tool-readonly\" hidden></p>" +
+        "<div class=\"fw-tool-actions\">" +
+          "<button type=\"button\" class=\"fw-tool-btn fw-tool-btn-secondary\" data-action=\"share\"></button>" +
+          "<button type=\"button\" class=\"fw-tool-btn fw-tool-btn-ghost\" data-action=\"claim\" hidden></button>" +
+          "<span class=\"fw-tool-note\" data-share-status></span>" +
+        "</div>" +
+        "<form class=\"fw-tool-email\">" +
+          "<label class=\"fw-tool-field\"><span></span><input type=\"email\" name=\"email\" required autocomplete=\"email\"></label>" +
+          "<button type=\"submit\" class=\"fw-tool-btn\"></button>" +
+          "<p class=\"fw-tool-note\" data-email-status></p>" +
+        "</form>" +
+        "<aside class=\"fw-tool-cta\"><p></p><a class=\"fw-tool-btn\" target=\"_blank\" rel=\"noreferrer\"></a></aside>" +
+      "</div>"
+    );
+    box.querySelector("[data-action=\"share\"]").textContent = out.share;
+    box.querySelector("[data-action=\"claim\"]").textContent = out.claim;
+    box.querySelector(".fw-tool-email span").textContent = out.emailLabel;
+    box.querySelector(".fw-tool-email input").setAttribute("placeholder", out.emailPh);
+    box.querySelector(".fw-tool-email button").textContent = out.emailSend;
+    box.querySelector(".fw-tool-cta p").textContent = cta.note;
+    var ctaLink = box.querySelector(".fw-tool-cta a");
+    ctaLink.textContent = cta.label;
+    ctaLink.setAttribute("href", cta.href);
+    if (cta.href.indexOf("http") !== 0) ctaLink.removeAttribute("target");
+    root.appendChild(box);
+
+    var countedComplete = !sharedMode[name] && toolIsComplete(name, latest[name]);
+    function onMaybeComplete() {
+      if (countedComplete || sharedMode[name]) return;
+      if (!toolIsComplete(name, latest[name])) return;
+      countedComplete = true;
+      trackTool("complete", name);
+    }
+    root.addEventListener("input", onMaybeComplete);
+    root.addEventListener("change", onMaybeComplete);
+    trackTool("open", name);
+
+    if (sharedMode[name]) {
+      setReadonly(root, true);
+      var banner = box.querySelector(".fw-tool-readonly");
+      banner.hidden = false;
+      banner.textContent = out.readonly;
+      box.querySelector("[data-action=\"claim\"]").hidden = false;
+      var hint = root.querySelector(".fw-tool-hint");
+      if (hint) hint.textContent = out.readonly;
+    }
+
+    box.querySelector("[data-action=\"claim\"]").addEventListener("click", function () {
+      claimCopy(name, lang);
+      if (toolIsComplete(name, latest[name])) countedComplete = true;
+      setReadonly(root, false);
+      box.querySelector(".fw-tool-readonly").hidden = true;
+      box.querySelector("[data-action=\"claim\"]").hidden = true;
+      var hint = root.querySelector(".fw-tool-hint");
+      if (hint) hint.textContent = copyFor(lang).saved;
+    });
+
+    root.addEventListener("click", function (event) {
+      var button = event.target.closest ? event.target.closest("[data-action]") : null;
+      if (!button || !root.contains(button)) return;
+      var action = button.getAttribute("data-action");
+      if (action === "share") {
+        if (!shareUrl(name)) return;
+        trackTool("share", name);
+        return;
+      }
+      if (action === "copy" || action === "summary") {
+        if (!toolIsComplete(name, latest[name])) return;
+        trackTool("share", name);
+      }
+    });
+
+    box.querySelector("[data-action=\"share\"]").addEventListener("click", function (event) {
+      var status = box.querySelector("[data-share-status]");
+      var url = shareUrl(name);
+      if (!url) {
+        status.textContent = out.shareTooBig;
+        return;
+      }
+      status.textContent = "";
+      copyText(url).then(function () {
+        var original = event.currentTarget.textContent;
+        event.currentTarget.textContent = out.shareCopied;
+        setTimeout(function () { event.currentTarget.textContent = original; }, 1400);
+      });
+    });
+
+    box.querySelector(".fw-tool-email").addEventListener("submit", function (event) {
+      event.preventDefault();
+      var status = box.querySelector("[data-email-status]");
+      if (!toolIsComplete(name, latest[name])) {
+        status.textContent = out.emailNeed;
+        return;
+      }
+      var email = box.querySelector("input[name=\"email\"]").value.trim();
+      status.textContent = out.emailSending;
+      fetch(TOOL_API + "/api/tool-lead", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          email: email,
+          tool: name,
+          lang: lang,
+          summary: summaryText(root),
+          shareUrl: shareUrl(name)
+        })
+      }).then(function (res) {
+        return res.json().then(function (data) { return { ok: res.ok, data: data || {} }; });
+      }).then(function (result) {
+        if (!result.ok) {
+          status.textContent = out.emailFail;
+          return;
+        }
+        if (result.data.duplicate) status.textContent = out.emailDuplicate;
+        else if (result.data.emailed) status.textContent = out.emailSent;
+        else status.textContent = out.emailStored;
+      }).catch(function () {
+        status.textContent = out.emailFail;
+      });
+    });
   }
 
   function el(html) {
@@ -1621,6 +1965,7 @@
       if (name === "dualtrack") mountDualTrack(node, lang);
       if (name === "ost") mountOst(node, lang);
       if (name === "discovery") mountDiscovery(node, lang);
+      decorateTool(node, name, lang);
     });
   }
 
@@ -1642,6 +1987,10 @@
     dualTrackBalance: dualTrackBalance,
     ostAssess: ostAssess,
     discoveryHabitScore: discoveryHabitScore,
+    encodeShare: encodeShare,
+    decodeShare: decodeShare,
+    toolCta: toolCta,
+    toolIsComplete: toolIsComplete,
     mountAll: mountAll
   };
 });

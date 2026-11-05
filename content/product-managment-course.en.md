@@ -106,3 +106,11 @@ Product management is responsible for the product’s success across its entire 
 **Will I be able to work in a specialist way with the product-management software named above?**
 
 Teaching in this course is at the level of getting to know the tools. You will need to go deeper later into whichever tools you need more.
+
+* * *
+
+## 🚀 New: Build & Launch MVPs with Vibe Coding
+
+Looking to turn your ideas into a live web application in under 14 days without hiring engineers or writing traditional code? Check out our new AI product accelerator:
+
+👉 **[Explore the Product Boost Campaign](/en/boost/)** | **[View Vibe Coding Course Syllabus](/en/course/vibe-coding/)**

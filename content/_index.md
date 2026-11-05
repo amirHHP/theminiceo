@@ -27,11 +27,13 @@ layout: hextra-home
 
 <div class="hero-ctas not-prose">
   <div class="hero-ctas-main">
-    <a class="hero-cta hero-cta--primary" href="/course/">مشاهده دوره‌های آموزشی</a>
-    <a class="hero-cta hero-cta--secondary" href="/product-consultant/">رزرو مشاوره اختصاصی</a>
+    <a class="hero-cta hero-cta--primary" href="/boost/">🚀 کمپین بوست: ساخت MVP با هوش مصنوعی</a>
+    <a class="hero-cta hero-cta--secondary" href="/course/">مشاهده دوره‌های آموزشی</a>
   </div>
   <div class="hero-ctas-more">
-    <a class="hero-cta hero-cta--ghost" href="/frameworks/">ابزارها و فریم‌ورک‌ها</a>
+    <a class="hero-cta hero-cta--ghost" href="/product-consultant/">مشاوره محصول</a>
+    <span class="hero-ctas-dot" aria-hidden="true"></span>
+    <a class="hero-cta hero-cta--ghost" href="/tools/">ماشین‌حساب‌ها و ابزارها</a>
     <span class="hero-ctas-dot" aria-hidden="true"></span>
     <a class="hero-cta hero-cta--ghost" href="/docs/books/">کتابخانه تخصصی</a>
   </div>
@@ -95,6 +97,10 @@ layout: hextra-home
 {{< /cards >}}
 
   <div class="section-footer-btn">
+    <a href="/tools/" class="section-more-link">
+      <span>ماشین‌حساب‌ها و کاربرگ‌ها</span>
+      {{< icon name="arrow-left" attributes="height=16" >}}
+    </a>
     <a href="/frameworks/" class="section-more-link">
       <span>مشاهده همه فریم‌ورک‌ها و ابزارها</span>
       {{< icon name="arrow-left" attributes="height=16" >}}
@@ -116,15 +122,19 @@ layout: hextra-home
   </div>
 
 {{< cards cols="3" >}}
-  {{< card link="/course/survival-guide-for-pm/" title="دوره جامع راهنمای بقای مدیر محصول" image="/images/ff378077-316b-47a1-a2e9-241ad2ce9c76.jpeg" subtitle="دوره تعاملی ۶ هفته‌ای شامل ۲۲ ویدیو، آزمون و تمرین‌های عملی بر اساس کتاب استیون هینز." tag="پرفروش‌ترین" tagType="success" >}}
-  {{< card link="/course/ai-for-pms/" title="هوش مصنوعی برای مدیران محصول" image="/images/10910771-c7b7-40fb-90fb-213709bde742.jpeg" subtitle="بکارگیری هوش مصنوعی مولد در تحقیق بازار، نگارش PRD و تسریع اسپرینت‌های محصول." tag="دوره جدید" tagType="info" >}}
+  {{< card link="/course/vibe-coding/" title="وایب‌کدینگ: ساخت محصول و MVP با AI" image="/images/vibe-coding-cover.jpg" subtitle="تبدیل ایده به نرم‌افزار و وب‌اپلیکیشن کارا در ۲ هفته با هوش مصنوعی بدون نیاز به کدنویسی سنتی." tag="جدید / بوست" tagType="success" >}}
+  {{< card link="/course/survival-guide-for-pm/" title="دوره جامع راهنمای بقای مدیر محصول" image="/images/ff378077-316b-47a1-a2e9-241ad2ce9c76.jpeg" subtitle="دوره تعاملی ۶ هفته‌ای شامل ۲۲ ویدیو، آزمون و تمرین‌های عملی بر اساس کتاب استیون هینز." tag="پرفروش‌ترین" tagType="info" >}}
+  {{< card link="/course/ai-for-pms/" title="هوش مصنوعی برای مدیران محصول" image="/images/10910771-c7b7-40fb-90fb-213709bde742.jpeg" subtitle="بکارگیری هوش مصنوعی مولد در تحقیق بازار، نگارش PRD و تسریع اسپرینت‌های محصول." tag="محبوب" tagType="info" >}}
   {{< card link="/course/policy-and-growth-in-work/" title="سیاست و رشد در محیط کار" image="/images/c1e9d453-5e6a-4fa3-bc24-936b93a7c761.jpeg" subtitle="مدیریت ذینفعان، هنر مذاکره و هدایت تأثیرگذار بدون داشتن قدرت رسمی سازمانی." tag="مهارت نرم" tagType="default" >}}
   {{< card link="/course/product-managment-for-developers/" title="مدیریت محصول برای برنامه‌نویسان" image="/images/ee220351-662e-4090-ba92-cb4fb462318e.jpeg" subtitle="انتقال روان از نگاه صِرف مهندسی به تفکر ارزش مشتری و هدایت استراتژیک محصول." tag="ویژه فنی" tagType="info" >}}
   {{< card link="/course/product-managment-for-designers/" title="مدیریت محصول برای طراحان UX" image="/images/9717c461-885f-4c08-a0e0-e0ee110ebf3a.jpeg" subtitle="همگرایی دیزاین محصول با اهداف مالی، بازاریابی و مدل‌های درآمدی کسب‌وکار." tag="ویژه طراحان" tagType="info" >}}
-  {{< card link="/online-business-webinar/" title="وبینار راه‌اندازی کسب‌وکار آنلاین" image="/images/3548f73f-7b31-413d-96e9-fd05f7a82a07.jpeg" subtitle="راه‌اندازی کانال فروش و بیزینس آنلاین در کمتر از یک هفته با حداقل هزینه اولیه." tag="وبینار کاربردی" tagType="warning" >}}
 {{< /cards >}}
 
   <div class="section-footer-btn">
+    <a href="/boost/" class="section-more-link" style="font-weight: 800; color: #059669;">
+      <span>🚀 کمپین بوست محصول (شتاب‌دهنده ۱۴ روزه MVP)</span>
+      {{< icon name="arrow-left" attributes="height=16" >}}
+    </a>
     <a href="/course/" class="section-more-link">
       <span>مشاهده فهرست کامل دوره‌ها</span>
       {{< icon name="arrow-left" attributes="height=16" >}}

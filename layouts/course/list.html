@@ -16,6 +16,25 @@
           </p>
         </div>
 
+        {{/* Boost Campaign Announcement Banner */}}
+        <div style="margin: 0 auto 2.25rem auto; max-width: 900px; background: linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(59, 130, 246, 0.08) 100%); border: 1.5px solid rgba(16, 185, 129, 0.35); border-radius: 1rem; padding: 1.15rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+          <div style="display: flex; align-items: center; gap: 0.85rem;">
+            <span style="font-size: 1.75rem;">🚀</span>
+            <div>
+              <div style="font-weight: 800; font-size: 0.95rem; color: #065f46;" class="hx:dark:text-emerald-300">
+                {{ cond (eq site.Language.Lang "fa") "کمپین جدید: بوست محصول با وایب‌کدینگ (Vibe Coding)" "New Campaign: Product Boost with Vibe Coding" }}
+              </div>
+              <div style="font-size: 0.82rem; color: #475569;" class="hx:dark:text-slate-300">
+                {{ cond (eq site.Language.Lang "fa") "ساخت و استقرار MVP در ۱۴ روز با هوش مصنوعی و ۳ جلسه منتورشیپ اختصاصی ۱-به-۱" "Build & deploy your MVP in 14 days with AI and 3 private 1-on-1 mentorship sessions" }}
+              </div>
+            </div>
+          </div>
+          <a href="{{ relLangURL "boost/" }}" style="display: inline-flex; align-items: center; gap: 0.35rem; background: #059669; color: #ffffff; font-weight: 800; font-size: 0.85rem; padding: 0.55rem 1.15rem; border-radius: 0.6rem; text-decoration: none; box-shadow: 0 3px 10px rgba(5, 150, 105, 0.25);">
+            <span>{{ cond (eq site.Language.Lang "fa") "مشاهده شتاب‌دهنده بوست" "Explore Boost Campaign" }}</span>
+            <span>{{ cond (eq site.Language.Lang "fa") "←" "→" }}</span>
+          </a>
+        </div>
+
         {{/* Course Cards Grid */}}
         <div class="tmc-courses-grid">
           {{ range .Pages }}

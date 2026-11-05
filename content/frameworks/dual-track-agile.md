@@ -7,6 +7,12 @@ aliases:
 ---
 [بازگشت به کاتالوگ فریم‌ورک‌ها](/frameworks/)
 
+کشف این هفته را کنار تحویل بگذارید. اگر یکی خالی باشد، مسیر تکی شده‌اید.
+
+
+{{< framework-tool name="dualtrack" >}}
+
+
 
 **Dual-Track Agile** مدل کاری است که Jeff Patton و بعداً SVPG روی آن تأکید کردند: تیم محصول دو مسیر موازی دارد. مسیر **Discovery** مسئله و راه‌حل را اعتبارسنجی می‌کند؛ مسیر **Delivery** همان چیزی را می‌سازد که کشف، ارزش و امکان‌پذیر بودنش را نشان داده است.
 
@@ -21,11 +27,5 @@ aliases:
 - ورودی Delivery باید از کشف تغذیه شود، نه از ایمیل مدیرعامل. برای این کار [Continuous Discovery](/frameworks/continuous-discovery/) و [Opportunity Solution Tree](/frameworks/opportunity-solution-tree/) را کنار Dual Track بگذارید.
 
 Dual Track جایگزین اسکرام یا کانبان نیست؛ روی آن‌ها سوار می‌شود.
-
-## ابزار: تختهٔ هفتگی Dual-Track
-
-کشف این هفته را کنار تحویل بگذارید. اگر یکی خالی باشد، مسیر تکی شده‌اید.
-
-{{< framework-tool name="dualtrack" >}}
 
 مطالعه بیشتر: [مقاله Jeff Patton درباره Dual Track](https://jpattonassociates.com/dual-track-development/) و [دیزاین اسپرینت](/design-sprint/).

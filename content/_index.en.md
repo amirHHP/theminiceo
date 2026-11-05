@@ -27,11 +27,13 @@ layout: hextra-home
 
 <div class="hero-ctas not-prose">
   <div class="hero-ctas-main">
-    <a class="hero-cta hero-cta--primary" href="/en/course/">Browse courses</a>
-    <a class="hero-cta hero-cta--secondary" href="/en/product-consultant/">Book advisory</a>
+    <a class="hero-cta hero-cta--primary" href="/en/boost/">🚀 Product Boost: Build MVP with AI</a>
+    <a class="hero-cta hero-cta--secondary" href="/en/course/">Browse courses</a>
   </div>
   <div class="hero-ctas-more">
-    <a class="hero-cta hero-cta--ghost" href="/en/frameworks/">Frameworks & tools</a>
+    <a class="hero-cta hero-cta--ghost" href="/en/product-consultant/">Product Advisory</a>
+    <span class="hero-ctas-dot" aria-hidden="true"></span>
+    <a class="hero-cta hero-cta--ghost" href="/en/tools/">Calculators & Tools</a>
     <span class="hero-ctas-dot" aria-hidden="true"></span>
     <a class="hero-cta hero-cta--ghost" href="/en/docs/books/">Specialist library</a>
   </div>
@@ -95,6 +97,10 @@ layout: hextra-home
 {{< /cards >}}
 
   <div class="section-footer-btn">
+    <a href="/en/tools/" class="section-more-link">
+      <span>Calculators and worksheets</span>
+      {{< icon name="arrow-right" attributes="height=16" >}}
+    </a>
     <a href="/en/frameworks/" class="section-more-link">
       <span>See all frameworks and tools</span>
       {{< icon name="arrow-right" attributes="height=16" >}}
@@ -116,15 +122,19 @@ layout: hextra-home
   </div>
 
 {{< cards cols="3" >}}
-  {{< card link="/en/course/survival-guide-for-pm/" title="Product Manager Survival Guide" image="/images/ff378077-316b-47a1-a2e9-241ad2ce9c76.jpeg" subtitle="A 6-week interactive course: 22 videos, quizzes, and exercises based on Steven Haines’ book." tag="Bestseller" tagType="success" >}}
-  {{< card link="/en/course/ai-for-pms/" title="AI for product managers" image="/images/10910771-c7b7-40fb-90fb-213709bde742.jpeg" subtitle="Use generative AI for market research, writing PRDs, and speeding up product sprints." tag="New course" tagType="info" >}}
+  {{< card link="/en/course/vibe-coding/" title="Vibe Coding: Build Products & MVPs with AI" image="/images/vibe-coding-cover.jpg" subtitle="Turn ideas into working web apps in 2 weeks using AI dev tools without traditional coding." tag="New / Boost" tagType="success" >}}
+  {{< card link="/en/course/survival-guide-for-pm/" title="Product Manager Survival Guide" image="/images/ff378077-316b-47a1-a2e9-241ad2ce9c76.jpeg" subtitle="A 6-week interactive course: 22 videos, quizzes, and exercises based on Steven Haines’ book." tag="Bestseller" tagType="info" >}}
+  {{< card link="/en/course/ai-for-pms/" title="AI for product managers" image="/images/10910771-c7b7-40fb-90fb-213709bde742.jpeg" subtitle="Use generative AI for market research, writing PRDs, and speeding up product sprints." tag="Popular" tagType="info" >}}
   {{< card link="/en/course/policy-and-growth-in-work/" title="Politics and growth at work" image="/images/c1e9d453-5e6a-4fa3-bc24-936b93a7c761.jpeg" subtitle="Stakeholder management, negotiation, and leading without formal authority." tag="Soft skill" tagType="default" >}}
   {{< card link="/en/course/product-managment-for-developers/" title="Product management for developers" image="/images/ee220351-662e-4090-ba92-cb4fb462318e.jpeg" subtitle="Move from a purely engineering view to customer-value thinking and product strategy." tag="For engineers" tagType="info" >}}
   {{< card link="/en/course/product-managment-for-designers/" title="Product management for UX designers" image="/images/9717c461-885f-4c08-a0e0-e0ee110ebf3a.jpeg" subtitle="Connect product design to financial, marketing, and revenue-model goals." tag="For designers" tagType="info" >}}
-  {{< card link="/en/online-business-webinar/" title="Start an online business webinar" image="/images/3548f73f-7b31-413d-96e9-fd05f7a82a07.jpeg" subtitle="Stand up a sales channel and online business in under a week with a small budget." tag="Practical webinar" tagType="warning" >}}
 {{< /cards >}}
 
   <div class="section-footer-btn">
+    <a href="/en/boost/" class="section-more-link" style="font-weight: 800; color: #059669;">
+      <span>🚀 Join Product Boost Campaign (14-Day MVP)</span>
+      {{< icon name="arrow-right" attributes="height=16" >}}
+    </a>
     <a href="/en/course/" class="section-more-link">
       <span>See the full course list</span>
       {{< icon name="arrow-right" attributes="height=16" >}}

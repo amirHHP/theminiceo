@@ -7,6 +7,12 @@ aliases:
 ---
 [Back to the frameworks catalog](/en/frameworks/)
 
+Score the four pillars from 1 to 5. The tool says product-led, hybrid, or still sales-led.
+
+
+{{< framework-tool name="plg" >}}
+
+
 
 **Product-Led Growth (PLG)** is a model where the product — not only sales and marketing — is the main engine of acquisition, activation, and account expansion. Users usually enter through a free or trial experience, feel the value, then decide to pay or invite others. Slack, Figma, and Notion are familiar examples.
 
@@ -22,11 +28,5 @@ aliases:
 An enterprise product with a long sales cycle and heavy implementation may need a hybrid sales-led + product-led model. PLG does not mean you fire sales. It means the product should prove value before a sales conversation.
 
 Use [AARRR](/en/frameworks/aarrr-pirate-metrics/) and a [North Star Metric](/en/frameworks/north-star-metric/) to design the PLG funnel.
-
-## Tool: PLG readiness
-
-Score the four pillars from 1 to 5. The tool says product-led, hybrid, or still sales-led.
-
-{{< framework-tool name="plg" >}}
 
 Further reading: [OpenView on Product-Led Growth](https://openviewpartners.com/product-led-growth/) and [conversion-rate optimization](/en/docs/archive/بهینه-سازی-نرخ-تبدیل-cro/).

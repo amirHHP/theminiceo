@@ -1,10 +1,16 @@
 ---
-title: "The Jobs To Be Done framework"
-description: "A complete JTBD guide: the job a customer hires a product to do, job stories, the four forces of switching, and an interactive statement builder."
+title: "JTBD job statement template"
+description: "Write a When / I want / so I can job statement. The tool warns you if the sentence sounds like a feature."
 date: 2019-06-29
 ---
 
 [Back to the frameworks catalog](/en/frameworks/)
+
+Fill the three fields. The tool writes the sentence, warns you if it sounds like a feature, and copies it for the next meeting.
+
+
+{{< framework-tool name="jtbd" >}}
+
 
 Customers do not buy your product because of an age bracket, a gender, or a feature list. They **hire** it to make progress in a specific situation. That is the core of **Jobs To Be Done**.
 
@@ -74,12 +80,6 @@ Ten deep interviews with switchers usually beat two hundred “which feature do 
 - Building ten personas instead of three repeating situations.
 - Asking “would you use this feature?” instead of hearing the switch story.
 - Confusing JTBD with market segmentation. JTBD is why they hire, not a demographic label.
-
-## Tool: job-statement builder
-
-Fill the three fields. The tool writes the sentence, warns you if it sounds like a feature, and copies it for the next meeting.
-
-{{< framework-tool name="jtbd" >}}
 
 ## Further reading
 

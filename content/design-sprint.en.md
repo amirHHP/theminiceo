@@ -6,6 +6,12 @@ date: 2019-06-08
 
 [Back to the frameworks catalog](/en/frameworks/)
 
+Check team readiness, set a start date, and tick the five-day checklist. The state stays in this browser so it does not get lost mid-week.
+
+
+{{< framework-tool name="sprint" >}}
+
+
 A Design Sprint is a compressed week for answering a dangerous question before you spend months of engineering on it. In five days the team sharpens the problem, puts solutions on paper, builds a realistic prototype, and tests it with real users.
 
 ![](/images/sprint-diagram.png)
@@ -65,12 +71,6 @@ A finished sprint means the hypothesis is cheaper, not that the roadmap is writt
 {{< callout type="info" >}}
 Do not throw the prototype away on Friday night. Keep the pieces users understood. Drop the pieces that needed an explanation.
 {{< /callout >}}
-
-## Tool: sprint planner
-
-Check team readiness, set a start date, and tick the five-day checklist. The state stays in this browser so it does not get lost mid-week.
-
-{{< framework-tool name="sprint" >}}
 
 ## Further reading
 

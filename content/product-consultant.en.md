@@ -225,6 +225,13 @@ description: "Expert product advisory for startups and businesses — from idea 
 <p>Not sure which package is right for you? We'll guide you in a free consultation.</p>
 <a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">Book a free session →</a>
 </div>
+
+<div style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(59, 130, 246, 0.08) 100%); border: 1.5px solid rgba(16, 185, 129, 0.35); border-radius: 1.25rem; padding: 1.75rem 1.5rem; text-align: center; margin-top: 1.5rem;">
+  <span style="background: #10b981; color: #fff; font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.85rem; border-radius: 999px;">Build It Yourself</span>
+  <h3 style="font-size: 1.25rem; font-weight: 800; margin: 0.75rem 0 0.5rem 0; color: #0f172a;" class="hx:dark:text-white">Want to build and launch your own MVP in 14 days with AI instead?</h3>
+  <p style="font-size: 0.92rem; color: #64748b; margin-bottom: 1.25rem;" class="hx:dark:text-slate-300">Join TheMiniCEO Product Boost campaign. Learn how Vibe Coding and modern AI tools enable you to ship production web apps with databases and payments without writing code.</p>
+  <a href="/en/boost/" class="lp-btn lp-btn-primary" style="background: #059669; box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);">🚀 Explore Product Boost & Vibe Coding Course →</a>
+</div>
 </div>
 
 <hr class="lp-divider">

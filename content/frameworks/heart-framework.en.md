@@ -7,6 +7,12 @@ aliases:
 ---
 [Back to the frameworks catalog](/en/frameworks/)
 
+Pick two or three dimensions and write a goal, signal, and metric for each. You do not need all five.
+
+
+{{< framework-tool name="heart" >}}
+
+
 
 **HEART** is a framework from Google’s research team for measuring user-experience quality. Instead of a vague “satisfaction” number, it uses five dimensions, and for each dimension you define a goal, a signal, and a metric.
 
@@ -27,11 +33,5 @@ For each dimension that actually applies to your product (you do not need all fi
 3. **Metric:** how do you turn that signal into a number you can track?
 
 HEART focuses on experience quality; [AARRR](/en/frameworks/aarrr-pirate-metrics/) focuses on the growth funnel. Teams often use both: HEART says how good the use is, AARRR says how people move through the funnel.
-
-## Tool: HEART + GSM worksheet
-
-Pick two or three dimensions and write a goal, signal, and metric for each. You do not need all five.
-
-{{< framework-tool name="heart" >}}
 
 Further reading: [Google’s HEART research](https://research.google/pubs/large-scale-measurement-of-user-experience-quality/) and [product metrics](/en/docs/archive/product-metrics/).

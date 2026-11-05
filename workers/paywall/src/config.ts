@@ -12,7 +12,7 @@ export interface NetworkConfig {
   symbol: string;
   usdtContract: string; // Lowercase canonical address
   decimals: number;
-  minUnits: bigint; // BigInt minimum atomic units for 5 USDT
+  minUnits: bigint; // BigInt minimum atomic units for USDT_PRICE
   minConfirmations: number;
   rpcUrls: readonly string[];
   explorerTxUrl: string;

@@ -4,8 +4,8 @@
 interface __BaseEnv_Env {
 	PAYMENT_KV: KVNamespace;
 	DB: D1Database;
-	STORE_WALLET_ADDRESS: "0x5A0b54D5dc17e0AadC383d2db43B0a0D3E029c4c";
-	USDT_PRICE: "5.00";
+	STORE_WALLET_ADDRESS: "0x4370D6c7A90A2f1d57C9788233792152A95204C7";
+	USDT_PRICE: "1.00";
 	DOWNLOAD_HMAC_SECRET: "paywall-secret-key-theminiceo-2026-prod";
 	BASE_URL: "https://theminiceo.ir";
 	ALLOWED_ORIGIN: "https://theminiceo.ir";

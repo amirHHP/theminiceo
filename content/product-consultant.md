@@ -226,6 +226,13 @@ description: "مشاوره تخصصی محصول برای استارتاپ‌ه�
 <p>مطمئن نیستید کدام بسته برای شماست؟ در جلسه مشاوره رایگان راهنماییتان می‌کنیم.</p>
 <a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">رزرو جلسه رایگان ←</a>
 </div>
+
+<div style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(59, 130, 246, 0.08) 100%); border: 1.5px solid rgba(16, 185, 129, 0.35); border-radius: 1.25rem; padding: 1.75rem 1.5rem; text-align: center; margin-top: 1.5rem;">
+  <span style="background: #10b981; color: #fff; font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.85rem; border-radius: 999px;">خودتان بسازید</span>
+  <h3 style="font-size: 1.25rem; font-weight: 800; margin: 0.75rem 0 0.5rem 0; color: #0f172a;" class="hx:dark:text-white">می‌خواهید به جای برون‌سپاری، خودتان در ۱۴ روز با هوش مصنوعی MVP بسازید؟</h3>
+  <p style="font-size: 0.92rem; color: #64748b; margin-bottom: 1.25rem;" class="hx:dark:text-slate-300">در کمپین بوست مدیرعامل کوچک شرکت کنید؛ یاد بگیرید چطور با متدولوژی وایب‌کدینگ (Vibe Coding) و دستیارهای هوش مصنوعی، ایده‌تان را بدون نیاز به برنامه‌نویس به نرم‌افزار زنده متصل به دیتابیس و پرداخت تبدیل کنید.</p>
+  <a href="/boost/" class="lp-btn lp-btn-primary" style="background: #059669; box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);">🚀 مشاهده کمپین بوست و ثبت‌نام وایب‌کدینگ ←</a>
+</div>
 </div>
 
 <hr class="lp-divider">

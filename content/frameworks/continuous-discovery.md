@@ -7,6 +7,12 @@ aliases:
 ---
 [بازگشت به کاتالوگ فریم‌ورک‌ها](/frameworks/)
 
+چهار عادت هفته را ببندید: مصاحبه، سه نفر در اتاق، فرضیه، آزمایش ارزان. هدف کامل بودن هفته است نه پروژهٔ فصلی.
+
+
+{{< framework-tool name="discovery" >}}
+
+
 
 **Continuous Discovery** یعنی کشف محصول یک پروژه جدا با گزارش پایانی نیست؛ یک عادت هفتگی تیم است. Teresa Torres این رویکرد را در کتاب *Continuous Discovery Habits* جمع کرد: هر هفته با مشتری حرف بزنید، فرصت‌ها را روی [درخت فرصت–راه‌حل](/frameworks/opportunity-solution-tree/) بگذارید و با آزمایش کوچک فرضیه را بسنجید.
 
@@ -20,11 +26,5 @@ aliases:
 ## چه زمانی به درد می‌خورد
 
 وقتی تیم فقط Delivery می‌کند و بعد از انتشار می‌فهمد مسئله را اشتباه فهمیده. Continuous Discovery مسیر [Dual-Track](/frameworks/dual-track-agile/) را تغذیه می‌کند: کشف و ساخت همزمان جلو می‌روند.
-
-## ابزار: ردیاب عادت هفتگی
-
-چهار عادت هفته را ببندید: مصاحبه، سه نفر در اتاق، فرضیه، آزمایش ارزان. هدف کامل بودن هفته است نه پروژهٔ فصلی.
-
-{{< framework-tool name="discovery" >}}
 
 مطالعه بیشتر: [توسعه مشتری](/docs/archive/customer-development/)، [Jobs To Be Done](/jobs-to-be-done/) و [Product Talk](https://www.producttalk.org/).

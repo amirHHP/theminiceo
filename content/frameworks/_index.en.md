@@ -28,6 +28,8 @@ sidebar:
 {{< /hextra/hero-subtitle >}}
 </div>
 
+<p class="fw-tools-entry"><a href="/en/tools/">Calculators and worksheets</a></p>
+
 <nav class="fw-jump" aria-label="Framework categories">
   <a href="#featured">Featured</a>
   <a href="#discovery">Discovery</a>
@@ -223,6 +225,7 @@ sidebar:
   {{< card link="https://v0.app" title="v0" icon="desktop-computer" subtitle="Turn a product description into a clickable UI — useful in a sprint." tag="Prototype" tagType="warning" >}}
   {{< card link="https://lovable.dev" title="Lovable" icon="sparkles" subtitle="Build a first version from a prompt so you can test the idea before engineering commits." tag="Prototype" tagType="warning" >}}
   {{< card link="/en/course/ai-for-pms/" title="AI for product managers" icon="academic-cap" subtitle="A TMC course on using generative AI for research, PRDs, and faster product sprints." tag="TMC course" tagType="success" >}}
+  {{< card link="/en/boost/" title="Product Boost: Vibe Coding MVP" icon="sparkles" subtitle="Build live apps and MVPs in 14 days with AI and 3 private mentor sessions without developers." tag="New" tagType="warning" >}}
 {{< /cards >}}
 
 </div>

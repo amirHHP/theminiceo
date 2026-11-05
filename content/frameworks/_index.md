@@ -28,6 +28,8 @@ sidebar:
 {{< /hextra/hero-subtitle >}}
 </div>
 
+<p class="fw-tools-entry"><a href="/tools/">ماشین‌حساب‌ها و کاربرگ‌ها</a></p>
+
 <nav class="fw-jump" aria-label="دسته‌بندی فریم‌ورک‌ها">
   <a href="#featured">منتخب</a>
   <a href="#discovery">کشف</a>
@@ -223,6 +225,7 @@ sidebar:
   {{< card link="https://v0.app" title="v0" icon="desktop-computer" subtitle="تبدیل توضیح محصول به UI قابل کلیک؛ مناسب پروتوتایپ سریع در اسپرینت." tag="پروتوتایپ" tagType="warning" >}}
   {{< card link="https://lovable.dev" title="Lovable" icon="sparkles" subtitle="ساخت نسخه اولیه محصول از پرامپت برای تست ایده قبل از تعهد مهندسی." tag="پروتوتایپ" tagType="warning" >}}
   {{< card link="/course/ai-for-pms/" title="دوره هوش مصنوعی برای مدیران محصول" icon="academic-cap" subtitle="بکارگیری AI مولد در تحقیق، نگارش PRD و تسریع اسپرینت‌های محصول." tag="دوره TMC" tagType="success" >}}
+  {{< card link="/boost/" title="شتاب‌دهنده بوست: وایب‌کدینگ" icon="sparkles" subtitle="ساخت MVP و نرم‌افزار زنده در ۱۴ روز با هوش مصنوعی و ۳ جلسه منتورشیپ بدون نیاز به برنامه‌نویس." tag="دوره جدید" tagType="warning" >}}
 {{< /cards >}}
 
 </div>

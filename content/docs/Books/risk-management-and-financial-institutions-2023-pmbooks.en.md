@@ -1,7 +1,7 @@
 ---
-title: "Risk Management and Financial Institutions 2023 (@pmbooks)"
+title: "Risk Management and Financial Institutions (2023)"
 date: 2026-09-15
-description: "A comprehensive guide to Risk Management and Financial Institutions 2023 (@pmbooks) by John C. Hull. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
+description: "A comprehensive guide to Risk Management and Financial Institutions (2023) by John C. Hull. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
 ---
@@ -19,7 +19,7 @@ categories: ["Books"]
 
 ### 📖 About the Book & Core Premise
 
-**Risk Management and Financial Institutions 2023 (@pmbooks)** by **John C. Hull** addresses the critical leadership, cultural, and organizational dynamics that distinguish world-class product organizations from dysfunctional hierarchies. The author explores how high-performing leaders cultivate psychological safety, empower autonomous product trios, and navigate complex stakeholder environments without sacrificing strategic velocity or product integrity.
+**Risk Management and Financial Institutions (2023)** by **John C. Hull** addresses the critical leadership, cultural, and organizational dynamics that distinguish world-class product organizations from dysfunctional hierarchies. The author explores how high-performing leaders cultivate psychological safety, empower autonomous product trios, and navigate complex stakeholder environments without sacrificing strategic velocity or product integrity.
 
 Throughout this work, John C. Hull synthesizes proven methodologies and field-tested frameworks to help product practitioners solve critical challenges in leadership. Rather than focusing on superficial tactics, the text dives deep into the underlying mechanics of customer value, team dynamics, and strategic clarity.
 
@@ -52,4 +52,4 @@ In 2026, distributed and hybrid product organizations face acute alignment and b
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/Risk%20Management%20and%20Financial%20Institutions-2023%20%28%40pmbooks%29.pdf" title="Download Risk Management and Financial Institutions 2023 (@pmbooks) (Full English Edition)" size="8.2 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/Risk%20Management%20and%20Financial%20Institutions-2023%20%28%40pmbooks%29.pdf" title="Download Risk Management and Financial Institutions (2023) (Full English Edition)" size="8.2 MB" format="PDF" lang="English" >}}

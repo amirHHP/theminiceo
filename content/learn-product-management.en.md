@@ -42,6 +42,8 @@ You will learn who a product manager is and, in general, how to be a good one.
 
 - [Product roadmap and product backlog — similarities and differences](/en/docs/archive/roadmap-backlog/)
 
+- 🚀 [Hands-on Vibe Coding: Build Products & MVPs with AI](/en/boost/)
+
 ## The customer
 
 ![Product manager interview](images/interview-1024x683.jpg)

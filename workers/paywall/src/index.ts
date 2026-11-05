@@ -23,6 +23,7 @@ import { DIAGNOSTIC_ERRORS, verifyPaymentOnChain } from "./verifier.js";
 import manifestData from "./manifest.json" with { type: "json" };
 
 import { EvmRpcClient } from "./rpc.js";
+import { handleToolRoutes } from "./tool-leads.js";
 
 export interface Env extends ReplayStorageEnv {
   STORE_WALLET_ADDRESS?: string;
@@ -470,6 +471,9 @@ export async function handleRequest(request: Request, env: Env, ctx?: ExecutionC
 
     return jsonResponse(responseData, 200, corsHeaders);
   }
+
+  const toolResponse = await handleToolRoutes(request, env, pathname, corsHeaders);
+  if (toolResponse) return toolResponse;
 
   // 5. Default 404 for unknown endpoints
   return jsonResponse(

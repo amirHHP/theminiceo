@@ -42,6 +42,8 @@ coverImage: "product-strategy.jpg"
 
 - [نقشه راه محصول و بک لاگ محصول – شباهت ها و تفاوت ها](/docs/archive/roadmap-backlog/)
 
+- 🚀 [دوره عملی وایب‌کدینگ: ساخت محصول و MVP با هوش مصنوعی](/boost/)
+
 ## مشتری
 
 ![مصاحبه مدیرمحصول](images/interview-1024x683.jpg)

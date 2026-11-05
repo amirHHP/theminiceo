@@ -202,6 +202,53 @@ test("ostAssess requires an outcome and two solutions, and flags feature-shaped 
   assert.equal(ready.flaggedSolutionish, 0);
 });
 
+test("encodeShare round-trips a Persian job and rejects a broken token", () => {
+  const state = { situation: "جمعه شب تنها هستم و خسته‌ام", motivation: "غذای گرم داشته باشم", outcome: "استراحت کنم" };
+  const token = tools.encodeShare("jtbd", state);
+  assert.ok(token.length > 10);
+  assert.equal(token.includes("+"), false);
+  assert.deepEqual(tools.decodeShare(token), { tool: "jtbd", state });
+  assert.equal(tools.decodeShare("not valid"), null);
+  assert.equal(tools.decodeShare(""), null);
+});
+
+test("encodeShare refuses a payload past the link limit", () => {
+  assert.equal(tools.encodeShare("rice", { items: [{ name: "x".repeat(20000) }] }), "");
+});
+
+test("toolIsComplete follows each tool's own result", () => {
+  assert.equal(tools.toolIsComplete("jtbd", {
+    situation: "Friday night I am tired and the kitchen is a mess",
+    motivation: "eat something warm without thinking",
+    outcome: "spend the evening resting"
+  }), true);
+  assert.equal(tools.toolIsComplete("jtbd", { situation: "app", motivation: "click", outcome: "ui" }), false);
+  assert.equal(tools.toolIsComplete("opportunity", [
+    { score: 5 }, { score: 4 }, { score: 4 }, { score: 4 }, { score: 4 },
+    { score: 4 }, { score: 4 }, { score: 4 }, { score: 4 }
+  ]), true);
+  assert.equal(tools.toolIsComplete("opportunity", [{ score: 5 }]), false);
+  assert.equal(tools.toolIsComplete("rice", {
+    items: [{ name: "Invite", reach: 800, impact: 1, confidence: 80, effort: 2 }]
+  }), true);
+  assert.equal(tools.toolIsComplete("rice", { items: [{ name: "Invite" }] }), false);
+  assert.equal(tools.toolIsComplete("aarrr", { acq: 0, act: 0, ret: 0, rev: 0, ref: 0 }), false);
+  assert.equal(tools.toolIsComplete("unknown", {}), false);
+});
+
+test("toolCta sends each tool to one next step", () => {
+  const opportunity = tools.toolCta("opportunity", "fa");
+  assert.equal(opportunity.href, "/product-consultant/#pricing");
+  assert.match(opportunity.label, /ایده‌پرداز/);
+  const growth = tools.toolCta("aarrr", "fa");
+  assert.equal(growth.href, tools.toolCta("northstar", "fa").href);
+  assert.match(growth.label, /رشد/);
+  const discovery = tools.toolCta("jtbd", "en");
+  assert.equal(discovery.href, tools.toolCta("ost", "en").href);
+  assert.match(discovery.label, /discovery/i);
+  assert.equal(tools.toolCta("opportunity", "en").href, "/en/product-consultant/#pricing");
+});
+
 test("discoveryHabitScore counts the four weekly habits", () => {
   const empty = tools.discoveryHabitScore({});
   assert.equal(empty.percent, 0);

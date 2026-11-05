@@ -1,10 +1,16 @@
 ---
-title: "Assessing product opportunities"
-description: "Guide to Marty Cagan's product opportunity assessment: the ten questions, running the meeting, go/no-go decisions, and an interactive scorecard."
+title: "Product opportunity worksheet"
+description: "Score Marty Cagan’s opportunity questions and get go, caution, or not yet."
 date: 2019-06-08
 ---
 
 [Back to the frameworks catalog](/en/frameworks/)
+
+Fill the first nine questions with a note and a score from 1 to 5. The tool averages the sheet, flags critical gaps, and writes the tenth recommendation. You can copy the summary into the meeting.
+
+
+{{< framework-tool name="opportunity" >}}
+
 
 Before you lock a team onto an idea, you should be able to say out loud whether the opportunity is worth chasing. A **product opportunity assessment** does that: a short document for go or no-go — not a build spec.
 
@@ -65,12 +71,6 @@ One person writes a draft before the meeting. The meeting is not for decorating 
 If questions 1 or 2 are weak, stop the rest of the document. Go to customers first. If 1 and 2 are strong and 4 or 7 are weak, you can continue with a discovery condition — but write the condition down.
 
 Do not turn the output into a [PRD](/en/docs/archive/prd/) until a go decision exists. After go, a spec starts to mean something.
-
-## Tool: assessment worksheet
-
-Fill the first nine questions with a note and a score from 1 to 5. The tool averages the sheet, flags critical gaps, and writes the tenth recommendation. You can copy the summary into the meeting.
-
-{{< framework-tool name="opportunity" >}}
 
 ## Further reading
 
