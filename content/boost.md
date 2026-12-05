@@ -26,7 +26,7 @@ aliases:
 </p>
 
 <div class="boost-actions not-prose">
-<a href="https://zarinp.al/392035" target="_blank" rel="noopener noreferrer" class="boost-btn-main">
+<a href="https://zarinp.al/785466" target="_blank" rel="noopener noreferrer" class="boost-btn-main">
 <span>ثبت‌نام مستقیم با ۵۰٪ تخفیف (۱,۲۴۰,۰۰۰ تومان)</span>
 <span>💳</span>
 </a>
@@ -156,7 +156,7 @@ aliases:
 </div>
 </div>
 
-<a href="https://zarinp.al/392035" target="_blank" rel="noopener noreferrer" class="boost-btn-main" style="width: 100%; justify-content: center; font-size: 1.15rem; padding: 1rem;">
+<a href="https://zarinp.al/785466" target="_blank" rel="noopener noreferrer" class="boost-btn-main" style="width: 100%; justify-content: center; font-size: 1.15rem; padding: 1rem;">
 <span>ثبت‌نام آنلاین و فعال‌سازی فوری دسترسی</span>
 <span>⚡</span>
 </a>

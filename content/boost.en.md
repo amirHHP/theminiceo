@@ -26,7 +26,7 @@ Stop waiting for developers or burning through seed capital before testing your 
 </p>
 
 <div class="boost-actions not-prose">
-<a href="https://zarinp.al/392035" target="_blank" rel="noopener noreferrer" class="boost-btn-main">
+<a href="https://zarinp.al/785466" target="_blank" rel="noopener noreferrer" class="boost-btn-main">
 <span>Enroll Online with 50% Discount (1,240,000 Toman)</span>
 <span>💳</span>
 </a>
@@ -156,7 +156,7 @@ Vibe Coding: Build Products & MVPs with AI
 </div>
 </div>
 
-<a href="https://zarinp.al/392035" target="_blank" rel="noopener noreferrer" class="boost-btn-main" style="width: 100%; justify-content: center; font-size: 1.15rem; padding: 1rem;">
+<a href="https://zarinp.al/785466" target="_blank" rel="noopener noreferrer" class="boost-btn-main" style="width: 100%; justify-content: center; font-size: 1.15rem; padding: 1rem;">
 <span>Enroll Online & Unlock Instant Access</span>
 <span>⚡</span>
 </a>

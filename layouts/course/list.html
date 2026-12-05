@@ -51,7 +51,7 @@
             {{ $price := .Params.price | default (T "courseDefaultPrice") }}
             {{ $discountPrice := .Params.discount_price | default (T "courseDefaultDiscountPrice") }}
             {{ $discountPercent := .Params.discount_percent | default (T "courseDefaultDiscountPercent") }}
-            {{ $zarinpalLink := .Params.zarinpal_link | default .Site.Params.zarinpal.default_link | default "https://zarinp.al/392035" }}
+            {{ $zarinpalLink := .Params.zarinpal_link | default .Site.Params.zarinpal.default_link | default (relLangURL "product-consultant/") }}
 
             <div class="course-card">
               

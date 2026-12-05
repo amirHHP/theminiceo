@@ -1,5 +1,5 @@
 {{/* Buy Button Shortcode for Markdown */}}
-{{ $link := .Get "link" | default (.Get 0) | default "https://zarinp.al/392035" }}
+{{ $link := .Get "link" | default (.Get 0) | default .Page.Params.zarinpal_link | default .Site.Params.zarinpal.default_link | default (relLangURL "product-consultant/") }}
 {{ $text := .Get "text" | default (T "buyDefaultText") }}
 {{ $price := .Get "price" | default "" }}
 {{ $oldPrice := .Get "old_price" | default "" }}

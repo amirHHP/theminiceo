@@ -237,7 +237,7 @@ defaultContentLanguageInSubdir = false
 
   [params.zarinpal]
     merchant_id = "" # مرچنت آیدی ۳۶ کاراکتری زرین‌پال (اختیاری جهت وب‌سرویس / اتصال مستقیم)
-    default_link = "https://zarinp.al/392035" # لینک پرداخت زرین‌پال پیش‌فرض دوره‌ها
+    default_link = "" # هر دوره باید zarinpal_link اختصاصی خود را در frontmatter داشته باشد
 
 [imaging]
   resampleFilter = "CatmullRom"
