@@ -45,10 +45,10 @@
       <div class="tmc-bottom-actions">
         {{- if hugo.IsMultilingual -}}
           <div class="hx:flex hx:items-center hx:gap-0.5 hx:text-xs hx:font-bold hx:uppercase">
-            {{- range site.Languages -}}
-              {{- $link := partial "utils/lang-link" (dict "lang" .Lang "context" $) -}}
-              {{- $active := eq .Lang $.Language.Lang -}}
-              <a href="{{ $link }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}" class="hx:px-1.5 hx:py-0.5 hx:rounded {{ if $active }}hx:text-slate-900 hx:dark:text-white{{ else }}hx:text-slate-400 hx:hover:text-blue-600{{ end }}">{{- .Lang -}}</a>
+            {{- range hugo.Sites -}}
+              {{- $link := partial "utils/lang-link" (dict "lang" .Language.Lang "context" $) -}}
+              {{- $active := eq .Language.Lang $.Language.Lang -}}
+              <a href="{{ $link }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}" class="hx:px-1.5 hx:py-0.5 hx:rounded {{ if $active }}hx:text-slate-900 hx:dark:text-white{{ else }}hx:text-slate-400 hx:hover:text-blue-600{{ end }}">{{- .Language.Lang -}}</a>
             {{- end -}}
           </div>
           <span class="tmc-action-dot">•</span>
