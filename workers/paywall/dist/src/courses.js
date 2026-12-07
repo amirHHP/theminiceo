@@ -559,7 +559,13 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
                 magicUrl,
                 otpCode,
                 lang,
-            }).catch((err) => {
+            })
+                .then((res) => {
+                if (!res.success) {
+                    console.error("[Courses] Login email rejected:", res.error);
+                }
+            })
+                .catch((err) => {
                 console.error("[Courses] Login email dispatch failed:", err);
             });
             if (ctx && typeof ctx.waitUntil === "function") {
@@ -675,6 +681,8 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
                 .bind(email, course.id, studentName, paymentRef, source, nowSec)
                 .run();
             let emailed = false;
+            let emailError;
+            let loginUrl;
             if (sendWelcome) {
                 const magicToken = await signToken({
                     purpose: "course-magic",
@@ -682,21 +690,24 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
                     exp: nowSec + WELCOME_MAGIC_TTL_SECONDS,
                     nonce: randomHex(8),
                 }, secret);
-                const magicUrl = buildLoginUrl(baseUrl, magicToken, lang);
+                loginUrl = buildLoginUrl(baseUrl, magicToken, lang);
                 const zeegUrl = env.COURSE_ZEEG_URL || course.zeegUrl;
                 const emailResult = await sendCourseLoginEmail({
                     env,
                     to: email,
                     studentName,
                     courseTitle: lang === "en" ? course.title.en : course.title.fa,
-                    magicUrl,
+                    magicUrl: loginUrl,
                     lang,
                     isWelcome: true,
                     zeegUrl,
                 });
                 emailed = emailResult.success;
+                if (!emailResult.success) {
+                    emailError = emailResult.error;
+                }
             }
-            return json({ ok: true, email, courseId: course.id, emailed }, 200, cors);
+            return json({ ok: true, email, courseId: course.id, emailed, emailError, loginUrl }, 200, cors);
         }
         if (request.method === "POST" && pathname === "/api/courses/admin/revoke") {
             let body;

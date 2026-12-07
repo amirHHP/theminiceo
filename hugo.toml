@@ -241,8 +241,8 @@ defaultContentLanguageInSubdir = false
     default_link = "" # هر دوره باید zarinpal_link اختصاصی خود را در frontmatter داشته باشد
 
   [params.coursePortal]
-    # آدرس API پورتال دوره‌ها (برای دور زدن محدودیت workers.dev در ایران می‌توانید روی api.theminiceo.ir قرار دهید)
-    apiUrl = "https://theminiceo-paywall.ah-hosseini1372.workers.dev"
+    # آدرس API پورتال دوره‌ها (متصل به route اختصاصی روی دامنه اصلی بدون نیاز به workers.dev)
+    apiUrl = "https://theminiceo.ir"
 
 [imaging]
   resampleFilter = "CatmullRom"

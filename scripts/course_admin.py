@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 
 
-DEFAULT_API_URL = "https://theminiceo-paywall.ah-hosseini1372.workers.dev"
+DEFAULT_API_URL = "https://theminiceo.ir"
 DEFAULT_ARVAN_ENDPOINT = "https://s3.ir-thr-at1.arvanstorage.ir"
 
 
@@ -79,6 +79,7 @@ def api_request(api_url, admin_secret, method, path, payload=None):
             "Authorization": f"Bearer {admin_secret}",
             "Content-Type": "application/json",
             "Accept": "application/json",
+            "User-Agent": "TheMiniCEO-Admin-CLI/1.0",
         },
     )
     try:

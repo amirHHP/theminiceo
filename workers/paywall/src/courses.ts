@@ -759,9 +759,15 @@ export async function handleCourseRoutes(
         magicUrl,
         otpCode,
         lang,
-      }).catch((err) => {
-        console.error("[Courses] Login email dispatch failed:", err);
-      });
+      })
+        .then((res) => {
+          if (!res.success) {
+            console.error("[Courses] Login email rejected:", res.error);
+          }
+        })
+        .catch((err) => {
+          console.error("[Courses] Login email dispatch failed:", err);
+        });
 
       if (ctx && typeof ctx.waitUntil === "function") {
         ctx.waitUntil(emailPromise);
@@ -908,6 +914,8 @@ export async function handleCourseRoutes(
         .run();
 
       let emailed = false;
+      let emailError: string | undefined;
+      let loginUrl: string | undefined;
       if (sendWelcome) {
         const magicToken = await signToken(
           {
@@ -918,22 +926,25 @@ export async function handleCourseRoutes(
           },
           secret
         );
-        const magicUrl = buildLoginUrl(baseUrl, magicToken, lang);
+        loginUrl = buildLoginUrl(baseUrl, magicToken, lang);
         const zeegUrl = env.COURSE_ZEEG_URL || course.zeegUrl;
         const emailResult = await sendCourseLoginEmail({
           env,
           to: email,
           studentName,
           courseTitle: lang === "en" ? course.title.en : course.title.fa,
-          magicUrl,
+          magicUrl: loginUrl,
           lang,
           isWelcome: true,
           zeegUrl,
         });
         emailed = emailResult.success;
+        if (!emailResult.success) {
+          emailError = emailResult.error;
+        }
       }
 
-      return json({ ok: true, email, courseId: course.id, emailed }, 200, cors);
+      return json({ ok: true, email, courseId: course.id, emailed, emailError, loginUrl }, 200, cors);
     }
 
     if (request.method === "POST" && pathname === "/api/courses/admin/revoke") {
