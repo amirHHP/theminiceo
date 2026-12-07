@@ -1,0 +1,19 @@
+{{- $lang := .Page.Language.Lang | default "fa" -}}
+{{- $apiUrl := .Site.Params.coursePortal.apiUrl | default "https://theminiceo-paywall.ah-hosseini1372.workers.dev" -}}
+<div class="cp-root not-prose"
+     data-course-portal="true"
+     data-lang="{{ $lang }}"
+     data-api-base="{{ $apiUrl }}"
+     data-default-course="{{ .Get "course" | default "" }}">
+  <div class="cp-loading-card">
+    <span class="cp-spinner"></span>
+    <span>{{ if eq $lang "en" }}Loading learning portal…{{ else }}در حال بارگذاری پورتال یادگیری…{{ end }}</span>
+  </div>
+</div>
+<noscript>
+  {{- if eq $lang "en" }}
+  <p>Please enable JavaScript to access your courses and interactive modules.</p>
+  {{- else }}
+  <p>برای دسترسی به جلسات دوره و ابزارهای تعاملی، جاوااسکریپت مرورگر را فعال کنید.</p>
+  {{- end }}
+</noscript>

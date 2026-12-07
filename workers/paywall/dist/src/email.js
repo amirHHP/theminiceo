@@ -153,6 +153,82 @@ Did your link expire? Contact ${supportEmail} with your transaction hash.
     };
 }
 /**
+ * Dispatches an arbitrary HTML/Text email using native Cloudflare SendEmail
+ * with Resend REST API fallback (and graceful simulation in local tests).
+ */
+export async function sendGenericEmail(options) {
+    const fromName = options.fromName || "TheMiniCEO";
+    const fromAddress = options.fromEmail || "books@theminiceo.ir";
+    const fromHeader = options.env?.EMAIL_FROM || `${fromName} <${fromAddress}>`;
+    if (options.env?.EMAIL && typeof options.env.EMAIL.send === "function") {
+        try {
+            let EmailMsgClass;
+            try {
+                const cfEmailModule = await import("cloudflare:email");
+                EmailMsgClass = cfEmailModule.EmailMessage;
+            }
+            catch {
+                EmailMsgClass = globalThis.EmailMessage;
+            }
+            if (EmailMsgClass) {
+                const subjectEncoded = `=?utf-8?B?${Buffer.from(options.subject).toString("base64")}?=`;
+                const rawMime = [
+                    `From: ${fromName} <${fromAddress}>`,
+                    `To: <${options.to}>`,
+                    `Subject: ${subjectEncoded}`,
+                    `MIME-Version: 1.0`,
+                    `Content-Type: text/html; charset=utf-8`,
+                    `Content-Transfer-Encoding: 8bit`,
+                    ``,
+                    options.html,
+                ].join("\r\n");
+                const message = new EmailMsgClass(fromAddress, options.to, rawMime);
+                await options.env.EMAIL.send(message);
+                return { success: true, id: `cf_${Date.now()}` };
+            }
+        }
+        catch (cfErr) {
+            console.warn("[Email] Native Cloudflare send failed, checking Resend fallback:", cfErr);
+        }
+    }
+    const apiKey = options.env?.RESEND_API_KEY?.trim();
+    if (!apiKey) {
+        return {
+            success: true,
+            simulated: true,
+            id: `sim_${Date.now()}_${Math.random().toString(36).substring(2, 8)}`,
+        };
+    }
+    try {
+        const response = await fetch("https://api.resend.com/emails", {
+            method: "POST",
+            headers: {
+                Authorization: `Bearer ${apiKey}`,
+                "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+                from: fromHeader,
+                to: [options.to],
+                subject: options.subject,
+                html: options.html,
+                text: options.text,
+            }),
+        });
+        if (!response.ok) {
+            const errorText = await response.text();
+            console.error(`[Email] Resend API error (${response.status}): ${errorText}`);
+            return { success: false, error: errorText };
+        }
+        const result = (await response.json());
+        return { success: true, id: result?.id };
+    }
+    catch (err) {
+        const errorMsg = err instanceof Error ? err.message : String(err);
+        console.error("[Email] Exception during Resend email dispatch:", errorMsg);
+        return { success: false, error: errorMsg };
+    }
+}
+/**
  * Sends transactional backup email via Resend REST API
  * Gracefully falls back if RESEND_API_KEY is not configured
  */

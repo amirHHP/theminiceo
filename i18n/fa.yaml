@@ -12,7 +12,7 @@ onThisPage: "سرفصل‌های این صفحه"
 tags: "برچسب‌ها"
 poweredBy: "قدرت‌گرفته از Hugo و Hextra"
 readMore: "ادامه مطلب ←"
-searchPlaceholder: "جستجو در مقالات و دوره‌ها... (Ctrl+K)"
+searchPlaceholder: "جستجو..."
 
 home: "خانه"
 footerBrandTitle: "مدیرعامل کوچک"
@@ -76,6 +76,8 @@ courseBottomTitle: "آماده ثبت‌نام در دوره «%s» هستید؟
 courseBottomDesc: "با خرید این دوره، دسترسی نامحدود به تمامی ویدیوها، جلسات آنلاین رفع اشکال و ۵۰٪ تخفیف وفاداری دریافت خواهید کرد."
 courseRegisterPay: "ثبت‌نام و پرداخت از درگاه زرین‌پال"
 coursePaymentGuarantee: "تضمین امنیت پرداخت توسط شاپرک و زرین‌پال"
+courseAlreadyEnrolled: "قبلاً دوره را خریداری کرده‌اید؟"
+courseOpenPortal: "ورود به پورتال یادگیری ←"
 
 buySecurePayment: "پرداخت امن از درگاه زرین‌پال"
 buyInstantAccess: "دسترسی فوری به دوره بلافاصله پس از پرداخت"

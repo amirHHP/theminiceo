@@ -240,6 +240,10 @@ defaultContentLanguageInSubdir = false
     merchant_id = "" # مرچنت آیدی ۳۶ کاراکتری زرین‌پال (اختیاری جهت وب‌سرویس / اتصال مستقیم)
     default_link = "" # هر دوره باید zarinpal_link اختصاصی خود را در frontmatter داشته باشد
 
+  [params.coursePortal]
+    # آدرس API پورتال دوره‌ها (برای دور زدن محدودیت workers.dev در ایران می‌توانید روی api.theminiceo.ir قرار دهید)
+    apiUrl = "https://theminiceo-paywall.ah-hosseini1372.workers.dev"
+
 [imaging]
   resampleFilter = "CatmullRom"
   [imaging.jpeg]

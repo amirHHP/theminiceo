@@ -19,15 +19,15 @@
     class="hextra-nav-container-blur hx:pointer-events-none hx:absolute hx:z-[-1] hx:h-full hx:w-full hx:bg-white/80 hx:dark:bg-dark/80 hx:backdrop-blur-md hx:shadow-[0_2px_4px_rgba(0,0,0,.02),0_1px_0_rgba(0,0,0,.06)] hx:contrast-more:shadow-[0_0_0_1px_#000] hx:dark:shadow-[0_-1px_0_rgba(255,255,255,.1)_inset] hx:contrast-more:dark:shadow-[0_0_0_1px_#fff]"
   ></div>
 
-  <nav class="hextra-max-navbar-width hx:mx-auto hx:flex hx:items-center hx:justify-end hx:gap-2 hx:h-[var(--hextra-navbar-height)] hx:px-6">
-    <a class="hx:flex hx:items-center hx:gap-2.5 hx:hover:opacity-85 hx:transition-opacity hx:ltr:mr-auto hx:rtl:ml-auto" href="{{ $logoLink }}">
+  <nav class="hextra-max-navbar-width hx:mx-auto hx:flex hx:items-center hx:justify-end hx:gap-1 hx:xl:gap-2 hx:h-[var(--hextra-navbar-height)] hx:px-4 hx:md:px-6">
+    <a class="hx:flex hx:items-center hx:gap-2 hx:shrink-0 hx:hover:opacity-85 hx:transition-opacity hx:ltr:mr-auto hx:rtl:ml-auto" href="{{ $logoLink }}">
       {{- $displayTitle := (.Site.Params.navbar.displayTitle | default true) }}
       {{- if (.Site.Params.navbar.displayLogo | default true) }}
-        <img class="hx:block hx:dark:hidden hx:rounded-lg" src="{{ $logoPath | relURL }}" alt="{{ cond $displayTitle `Logo` .Site.Title }}" height="{{ $logoHeight }}" width="{{ $logoWidth }}" />
-        <img class="hx:hidden hx:dark:block hx:rounded-lg" src="{{ $logoDarkPath | relURL }}" alt="{{ cond $displayTitle `Dark Logo` .Site.Title }}" height="{{ $logoHeight }}" width="{{ $logoWidth }}" />
+        <img class="hx:block hx:dark:hidden hx:rounded-lg hx:shrink-0" src="{{ $logoPath | relURL }}" alt="{{ cond $displayTitle `Logo` .Site.Title }}" height="{{ $logoHeight }}" width="{{ $logoWidth }}" />
+        <img class="hx:hidden hx:dark:block hx:rounded-lg hx:shrink-0" src="{{ $logoDarkPath | relURL }}" alt="{{ cond $displayTitle `Dark Logo` .Site.Title }}" height="{{ $logoHeight }}" width="{{ $logoWidth }}" />
       {{- end }}
       {{- if $displayTitle }}
-        <span class="hx:font-extrabold hx:text-base hx:text-slate-900 hx:dark:text-white hx:inline hx:select-none" title="{{ .Site.Title }}">{{- .Site.Title -}}</span>
+        <span class="hx:font-extrabold hx:text-sm hx:xl:text-base hx:whitespace-nowrap hx:text-slate-900 hx:dark:text-white hx:inline hx:select-none" title="{{ .Site.Title }}">{{- .Site.Title -}}</span>
       {{- end }}
     </a>
 
@@ -67,7 +67,7 @@
               <button
                 title="{{ or (T .Identifier) .Name | safeHTML }}"
                 data-state="closed"
-                class="hextra-nav-menu-toggle hx:cursor-pointer hx:text-sm hx:contrast-more:text-gray-700 hx:contrast-more:dark:text-gray-100 hx:relative hx:-ml-2 hx:whitespace-nowrap hx:p-2 hx:flex hx:items-center hx:gap-1 {{ $activeClass }}"
+                class="hextra-nav-menu-toggle hx:cursor-pointer hx:text-xs hx:xl:text-sm hx:contrast-more:text-gray-700 hx:contrast-more:dark:text-gray-100 hx:relative hx:whitespace-nowrap hx:px-1.5 hx:xl:px-2 hx:py-2 hx:flex hx:items-center hx:gap-1 {{ $activeClass }}"
                 type="button"
                 aria-label="{{ or (T .Identifier) .Name | safeHTML }}"
               >
@@ -108,7 +108,7 @@
               title="{{ or (T .Identifier) .Name | safeHTML }}"
               href="{{ $link }}"
               {{ if $external }}target="_blank" rel="noreferrer"{{ end }}
-              class="hx:text-sm hx:contrast-more:text-gray-700 hx:contrast-more:dark:text-gray-100 hx:relative hx:-ml-2 hx:hidden hx:whitespace-nowrap hx:p-2 hx:md:inline-block {{ $activeClass }}"
+              class="hx:text-xs hx:xl:text-sm hx:contrast-more:text-gray-700 hx:contrast-more:dark:text-gray-100 hx:relative hx:hidden hx:whitespace-nowrap hx:px-1.5 hx:xl:px-2 hx:py-2 hx:md:inline-block {{ $activeClass }}"
             >
               <span class="hx:text-center">{{ or (T .Identifier) .Name | safeHTML }}</span>
             </a>

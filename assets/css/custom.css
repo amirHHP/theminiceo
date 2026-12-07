@@ -2270,3 +2270,34 @@ html.dark .tmc-action-dot,
   box-shadow: 0 8px 24px rgba(16, 185, 129, 0.12);
 }
 
+/* ==========================================================================
+   Hextra v0.13 Search Trigger & Dialog RTL/Navbar Stability
+   ========================================================================== */
+.hextra-search-trigger {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .hextra-search-trigger {
+    width: auto !important;
+    min-width: 8rem;
+    max-width: 11rem;
+    height: 2.25rem;
+  }
+}
+
+.hextra-search-trigger-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hextra-search-trigger-kbd,
+.hextra-search-input-kbd {
+  direction: ltr;
+  unicode-bidi: isolate;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+

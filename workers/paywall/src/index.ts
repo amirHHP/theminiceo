@@ -24,19 +24,31 @@ import manifestData from "./manifest.json" with { type: "json" };
 
 import { EvmRpcClient } from "./rpc.js";
 import { handleToolRoutes } from "./tool-leads.js";
+import { handleCourseRoutes } from "./courses.js";
 
 export interface Env extends ReplayStorageEnv {
   STORE_WALLET_ADDRESS?: string;
   USDT_PRICE?: string;
   DOWNLOAD_HMAC_SECRET?: string;
+  COURSE_SESSION_SECRET?: string;
+  COURSE_ADMIN_SECRET?: string;
   BASE_URL?: string;
   ALLOWED_ORIGIN?: string;
   CUSTOM_RPC_CLIENT?: EvmRpcClient;
   BOOKS_BUCKET?: R2Bucket;
+  COURSES_BUCKET?: R2Bucket;
   EMAIL?: SendEmail;
   RESEND_API_KEY?: string;
   EMAIL_FROM?: string;
   SUPPORT_EMAIL?: string;
+  ARVAN_ENDPOINT?: string;
+  ARVAN_COURSES_BUCKET?: string;
+  ARVAN_BUCKET?: string;
+  ARVAN_ACCESS_KEY?: string;
+  ARVAN_SECRET_KEY?: string;
+  ARVAN_REGION?: string;
+  ARVAN_ADDRESSING_STYLE?: string;
+  COURSE_ZEEG_URL?: string;
 }
 
 export interface VerifyRequestBody {
@@ -474,6 +486,9 @@ export async function handleRequest(request: Request, env: Env, ctx?: ExecutionC
 
   const toolResponse = await handleToolRoutes(request, env, pathname, corsHeaders);
   if (toolResponse) return toolResponse;
+
+  const courseResponse = await handleCourseRoutes(request, env, pathname, corsHeaders, ctx);
+  if (courseResponse) return courseResponse;
 
   // 5. Default 404 for unknown endpoints
   return jsonResponse(

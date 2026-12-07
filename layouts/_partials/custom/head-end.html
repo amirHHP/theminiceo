@@ -46,3 +46,24 @@
     <script src="{{ "js/book-paywall.js" | relURL }}" defer></script>
   {{- end -}}
 {{- end -}}
+{{- if .HasShortcode "course-portal" -}}
+  {{- $cpCss := resources.Get "css/course-portal.css" -}}
+  {{- if $cpCss -}}
+    {{- if hugo.IsProduction -}}
+      {{- $cpCss = $cpCss | minify | fingerprint -}}
+    {{- end -}}
+    <link rel="stylesheet" href="{{ $cpCss.RelPermalink }}" integrity="{{ $cpCss.Data.Integrity }}" />
+  {{- else -}}
+    <link rel="stylesheet" href="{{ "css/course-portal.css" | relURL }}" />
+  {{- end -}}
+
+  {{- $cpJs := resources.Get "js/course-portal.js" -}}
+  {{- if $cpJs -}}
+    {{- if hugo.IsProduction -}}
+      {{- $cpJs = $cpJs | minify | fingerprint -}}
+    {{- end -}}
+    <script src="{{ $cpJs.RelPermalink }}" integrity="{{ $cpJs.Data.Integrity }}" defer></script>
+  {{- else -}}
+    <script src="{{ "js/course-portal.js" | relURL }}" defer></script>
+  {{- end -}}
+{{- end -}}

@@ -12,6 +12,11 @@ STORE_WALLET_ADDRESS = "0x4370D6c7A90A2f1d57C9788233792152A95204C7"
 USDT_PRICE = "1.00"
 BASE_URL = "https://theminiceo.ir"
 ALLOWED_ORIGIN = "*"
+ARVAN_ENDPOINT = "https://s3.ir-thr-at1.arvanstorage.ir"
+ARVAN_COURSES_BUCKET = "tmc-pdfs"
+ARVAN_REGION = "us-east-1"
+ARVAN_ADDRESSING_STYLE = "path"
+COURSE_ZEEG_URL = "https://zeeg.me/amirhp/30min"
 
 [[d1_databases]]
 binding = "DB"

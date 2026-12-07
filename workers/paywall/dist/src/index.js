@@ -10,6 +10,7 @@ import { sendBackupEmail } from "./email.js";
 import { DIAGNOSTIC_ERRORS, verifyPaymentOnChain } from "./verifier.js";
 import manifestData from "./manifest.json" with { type: "json" };
 import { handleToolRoutes } from "./tool-leads.js";
+import { handleCourseRoutes } from "./courses.js";
 const manifest = manifestData;
 /**
  * Builds standard CORS headers
@@ -313,6 +314,9 @@ export async function handleRequest(request, env, ctx) {
     const toolResponse = await handleToolRoutes(request, env, pathname, corsHeaders);
     if (toolResponse)
         return toolResponse;
+    const courseResponse = await handleCourseRoutes(request, env, pathname, corsHeaders, ctx);
+    if (courseResponse)
+        return courseResponse;
     // 5. Default 404 for unknown endpoints
     return jsonResponse({
         success: false,
