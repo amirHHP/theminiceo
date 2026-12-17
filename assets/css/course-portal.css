@@ -831,3 +831,74 @@
   color: #059669;
   font-weight: 700;
 }
+
+.cp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.cp-table th,
+.cp-table td {
+  padding: 0.55rem 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: start;
+  vertical-align: middle;
+}
+
+.dark .cp-table th,
+.dark .cp-table td {
+  border-bottom-color: #334155;
+}
+
+.cp-table th {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #64748b;
+}
+
+.dark .cp-table th {
+  color: #94a3b8;
+}
+
+.cp-sim-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.cp-metric-card {
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.dark .cp-metric-card {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.cp-metric-label {
+  font-size: 0.74rem;
+  color: #64748b;
+  margin-bottom: 0.25rem;
+}
+
+.dark .cp-metric-label {
+  color: #94a3b8;
+}
+
+.cp-metric-val {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #059669;
+  direction: ltr;
+}
+
+.cp-range {
+  width: 100%;
+  accent-color: #059669;
+}

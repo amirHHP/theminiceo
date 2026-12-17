@@ -844,25 +844,36 @@
         box.appendChild(el("div", null, [saveWsBtn]));
       } else if (widget.kind === "custom-embed") {
         var customMount = el("div");
-        if (window.CourseWidgets && typeof window.CourseWidgets[widget.widgetId] === "function") {
-          window.CourseWidgets[widget.widgetId](customMount, {
+        var customFn =
+          (window.CourseWidgets && window.CourseWidgets[widget.widgetId]) ||
+          BUILTIN_WIDGETS[widget.widgetId];
+        if (typeof customFn === "function") {
+          customFn(customMount, {
             lesson: lesson,
             widget: widget,
             lang: lang,
+            t: t,
             state: savedState,
-            saveState: function (nextState) {
-              return saveLessonProgress(lesson.id, { state: nextState });
+            saveState: async function (nextState) {
+              statusHint.textContent = t.saving;
+              var res = await saveLessonProgress(lesson.id, { state: nextState });
+              savedState = nextState;
+              notifySaved();
+              return res;
             },
           });
-        } else if (widget.actionUrl) {
+        }
+        if (widget.actionUrl) {
           customMount.appendChild(
-            el("a", {
-              href: pickLoc(widget.actionUrl, lang),
-              target: "_blank",
-              rel: "noopener noreferrer",
-              className: "cp-btn cp-btn-primary",
-              text: pickLoc(widget.actionLabel, lang) || t.openCourse,
-            })
+            el("div", { style: "margin-top:0.85rem;" }, [
+              el("a", {
+                href: pickLoc(widget.actionUrl, lang),
+                target: "_blank",
+                rel: "noopener noreferrer",
+                className: "cp-btn cp-btn-secondary",
+                text: pickLoc(widget.actionLabel, lang) || t.openCourse,
+              }),
+            ])
           );
         }
         box.appendChild(customMount);
@@ -1203,6 +1214,317 @@
     bootstrap();
   }
 
+  function computeIceScore(impact, confidence, ease) {
+    return Math.round((Number(impact) || 0) * (Number(confidence) || 0) * (Number(ease) || 0) * 100) / 100;
+  }
+
+  function computeRiceScore(reach, impact, confidencePct, effort) {
+    var eff = Number(effort) || 0;
+    if (eff <= 0) return 0;
+    var score = ((Number(reach) || 0) * (Number(impact) || 0) * ((Number(confidencePct) || 0) / 100)) / eff;
+    return Math.round(score * 10) / 10;
+  }
+
+  function simulateConfusionMatrix(scenarioId, threshold) {
+    var th = Math.min(Math.max(Number(threshold) || 0.5, 0.05), 0.99);
+    var isFraud = scenarioId !== "spam";
+    var total = 1000;
+    var actualPos = isFraud ? 10 : 200;
+    var actualNeg = total - actualPos;
+    var tp;
+    var fp;
+
+    if (th >= 0.9) {
+      tp = 0;
+      fp = 0;
+    } else {
+      // Smooth deterministic response curves reflecting imbalanced vs balanced classification
+      var posRatio = Math.max(0, Math.min(1, 1 - Math.pow((th - 0.05) / 0.85, 1.35)));
+      var negRatio = isFraud
+        ? Math.max(0, Math.min(1, Math.pow(Math.max(0, 0.82 - th) / 0.77, 2.5) * 0.28))
+        : Math.max(0, Math.min(1, Math.pow(Math.max(0, 0.85 - th) / 0.8, 2.1) * 0.35));
+      tp = Math.round(actualPos * posRatio);
+      fp = Math.round(actualNeg * negRatio);
+    }
+
+    var fn = actualPos - tp;
+    var tn = actualNeg - fp;
+    var accuracy = Math.round(((tp + tn) / total) * 1000) / 10;
+    var precision = tp + fp > 0 ? Math.round((tp / (tp + fp)) * 1000) / 10 : 0;
+    var recall = actualPos > 0 ? Math.round((tp / actualPos) * 1000) / 10 : 0;
+
+    return {
+      total: total,
+      tp: tp,
+      fp: fp,
+      fn: fn,
+      tn: tn,
+      accuracy: accuracy,
+      precision: precision,
+      recall: recall,
+    };
+  }
+
+  var BUILTIN_WIDGETS = {
+    "ice-rice-lab": function (container, ctx) {
+      var fa = ctx.lang !== "en";
+      var defaultItems = [
+        { name: fa ? "تب جامعه (Community Tab)" : "Community Tab", impact: 7, confidence: 2, ease: 8, reach: 1200, effort: 2 },
+        { name: fa ? "بهبود جریان ثبت‌نام" : "Onboarding Flow", impact: 5, confidence: 5, ease: 3, reach: 3000, effort: 2 },
+        { name: fa ? "درگاه پرداخت جدید" : "New Payment Gateway", impact: 8, confidence: 1, ease: 5, reach: 800, effort: 3 },
+      ];
+      var items = Array.isArray(ctx.state && ctx.state.items) && ctx.state.items.length > 0
+        ? ctx.state.items.map(function (it) { return Object.assign({}, it); })
+        : defaultItems;
+      var mode = (ctx.state && ctx.state.mode) === "rice" ? "rice" : "ice";
+
+      function render() {
+        container.textContent = "";
+        var modeRow = el("div", { style: "display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.75rem;" }, [
+          el("button", {
+            type: "button",
+            className: "cp-btn " + (mode === "ice" ? "cp-btn-primary" : "cp-btn-secondary"),
+            style: "padding:0.45rem 0.9rem;font-size:0.82rem;",
+            text: fa ? "حالت ICE (تأثیر × اطمینان × سهولت)" : "ICE Mode (I × C × E)",
+            onClick: function () { mode = "ice"; render(); },
+          }),
+          el("button", {
+            type: "button",
+            className: "cp-btn " + (mode === "rice" ? "cp-btn-primary" : "cp-btn-secondary"),
+            style: "padding:0.45rem 0.9rem;font-size:0.82rem;",
+            text: fa ? "حالت RICE ((گستره × تأثیر × اطمینان٪) / تلاش)" : "RICE Mode ((R × I × C%) / E)",
+            onClick: function () { mode = "rice"; render(); },
+          }),
+        ]);
+        container.appendChild(modeRow);
+
+        var tableWrap = el("div", { style: "overflow-x:auto;" });
+        var table = el("table", { className: "cp-table" });
+        var thead = el("thead");
+        var cols = mode === "ice"
+          ? [fa ? "ایده" : "Idea", fa ? "تأثیر (I)" : "Impact", fa ? "اطمینان (C)" : "Confidence", fa ? "سهولت (E)" : "Ease", "ICE", ""]
+          : [fa ? "ایده" : "Idea", fa ? "گستره (R)" : "Reach", fa ? "تأثیر (I)" : "Impact", fa ? "اطمینان٪" : "Conf %", fa ? "تلاش (E)" : "Effort", "RICE", ""];
+        var trHead = el("tr");
+        cols.forEach(function (c) { trHead.appendChild(el("th", { text: c })); });
+        thead.appendChild(trHead);
+        table.appendChild(thead);
+
+        var tbody = el("tbody");
+        var scored = items.map(function (it, idx) {
+          var score = mode === "ice"
+            ? computeIceScore(it.impact, it.confidence, it.ease)
+            : computeRiceScore(it.reach, it.impact, Math.min(100, (Number(it.confidence) || 5) * 10), it.effort);
+          return { item: it, idx: idx, score: score };
+        }).sort(function (a, b) { return b.score - a.score; });
+
+        scored.forEach(function (entry) {
+          var it = entry.item;
+          function numCell(field, min, max, step) {
+            var inp = el("input", {
+              type: "number",
+              className: "cp-input cp-input-ltr",
+              style: "padding:0.35rem 0.5rem;min-width:64px;font-size:0.82rem;",
+              value: String(it[field] ?? 1),
+              min: String(min),
+              max: String(max),
+              step: String(step || 1),
+              onChange: function (ev) {
+                it[field] = Number(ev.target.value) || 0;
+                render();
+              },
+            });
+            return el("td", null, [inp]);
+          }
+
+          var nameInp = el("input", {
+            type: "text",
+            className: "cp-input",
+            style: "padding:0.35rem 0.55rem;min-width:140px;font-size:0.82rem;",
+            value: it.name || "",
+            onChange: function (ev) { it.name = ev.target.value; },
+          });
+
+          var delBtn = el("button", {
+            type: "button",
+            className: "cp-btn cp-btn-secondary",
+            style: "padding:0.3rem 0.55rem;font-size:0.75rem;",
+            text: "×",
+            onClick: function () {
+              items.splice(entry.idx, 1);
+              render();
+            },
+          });
+
+          var row = el("tr");
+          row.appendChild(el("td", null, [nameInp]));
+          if (mode === "ice") {
+            row.appendChild(numCell("impact", 1, 10, 1));
+            row.appendChild(numCell("confidence", 1, 10, 1));
+            row.appendChild(numCell("ease", 1, 10, 1));
+          } else {
+            row.appendChild(numCell("reach", 1, 1000000, 50));
+            row.appendChild(numCell("impact", 0.25, 10, 0.25));
+            row.appendChild(el("td", { text: String(Math.min(100, (Number(it.confidence) || 5) * 10)) + "%" }));
+            row.appendChild(numCell("effort", 0.5, 50, 0.5));
+          }
+          row.appendChild(el("td", null, [el("span", { className: "cp-badge", text: String(entry.score) })]));
+          row.appendChild(el("td", null, [delBtn]));
+          tbody.appendChild(row);
+        });
+
+        table.appendChild(tbody);
+        tableWrap.appendChild(table);
+        container.appendChild(tableWrap);
+
+        var actions = el("div", { style: "display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:0.8rem;" }, [
+          el("button", {
+            type: "button",
+            className: "cp-btn cp-btn-secondary",
+            text: fa ? "+ افزودن ایده جدید" : "+ Add Idea",
+            onClick: function () {
+              items.push({
+                name: fa ? "ایده جدید" : "New Idea",
+                impact: 5,
+                confidence: 6,
+                ease: 5,
+                reach: 1000,
+                effort: 2,
+              });
+              render();
+            },
+          }),
+          el("button", {
+            type: "button",
+            className: "cp-btn cp-btn-primary",
+            text: ctx.t.saveWork,
+            onClick: function () {
+              ctx.saveState(Object.assign({}, ctx.state, { mode: mode, items: items }));
+            },
+          }),
+        ]);
+        container.appendChild(actions);
+      }
+
+      render();
+    },
+
+    "precision-recall-sim": function (container, ctx) {
+      var fa = ctx.lang !== "en";
+      var scenarioId = (ctx.state && ctx.state.scenarioId) || "fraud";
+      var threshold = typeof (ctx.state && ctx.state.threshold) === "number" ? ctx.state.threshold : 0.92;
+      var note = (ctx.state && ctx.state.note) || "";
+
+      function render() {
+        container.textContent = "";
+        var sim = simulateConfusionMatrix(scenarioId, threshold);
+
+        var scenarioBtns = el("div", { style: "display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.85rem;" }, [
+          el("button", {
+            type: "button",
+            className: "cp-btn " + (scenarioId === "fraud" ? "cp-btn-primary" : "cp-btn-secondary"),
+            style: "padding:0.45rem 0.85rem;font-size:0.82rem;",
+            text: fa ? "سناریوی تقلب مالی (۱٪ تقلب در ۱۰۰۰ تراکنش)" : "Fraud Detection (1% fraud in 1,000 txns)",
+            onClick: function () { scenarioId = "fraud"; render(); },
+          }),
+          el("button", {
+            type: "button",
+            className: "cp-btn " + (scenarioId === "spam" ? "cp-btn-primary" : "cp-btn-secondary"),
+            style: "padding:0.45rem 0.85rem;font-size:0.82rem;",
+            text: fa ? "فیلتر اسپم (۲۰٪ اسپم در ۱۰۰۰ ایمیل)" : "Spam Filter (20% spam in 1,000 emails)",
+            onClick: function () { scenarioId = "spam"; render(); },
+          }),
+          el("button", {
+            type: "button",
+            className: "cp-btn cp-btn-secondary",
+            style: "padding:0.45rem 0.85rem;font-size:0.82rem;",
+            text: fa ? "تست تلهٔ دقت ۹۹٪" : "Test 99% Accuracy Trap",
+            onClick: function () { scenarioId = "fraud"; threshold = 0.92; render(); },
+          }),
+        ]);
+        container.appendChild(scenarioBtns);
+
+        var sliderEl = el("input", {
+          type: "range",
+          className: "cp-range",
+          min: "0.10",
+          max: "0.95",
+          step: "0.05",
+          value: String(threshold),
+          onInput: function (ev) {
+            threshold = Number(ev.target.value);
+            render();
+          },
+        });
+        container.appendChild(
+          el("div", { className: "cp-field-group" }, [
+            el("label", {
+              className: "cp-label",
+              text: (fa ? "آستانه حساسیت مدل (Threshold): " : "Model Confidence Threshold: ") + threshold.toFixed(2),
+            }),
+            sliderEl,
+          ])
+        );
+
+        var metricsGrid = el("div", { className: "cp-sim-grid" }, [
+          el("div", { className: "cp-metric-card" }, [
+            el("div", { className: "cp-metric-label", text: fa ? "دقت کل (Accuracy)" : "Accuracy" }),
+            el("div", { className: "cp-metric-val", text: sim.accuracy + "%" }),
+          ]),
+          el("div", { className: "cp-metric-card" }, [
+            el("div", { className: "cp-metric-label", text: fa ? "صحت (Precision)" : "Precision" }),
+            el("div", { className: "cp-metric-val", text: sim.precision + "%" }),
+          ]),
+          el("div", { className: "cp-metric-card" }, [
+            el("div", { className: "cp-metric-label", text: fa ? "یادآوری (Recall)" : "Recall" }),
+            el("div", { className: "cp-metric-val", text: sim.recall + "%" }),
+          ]),
+        ]);
+        container.appendChild(metricsGrid);
+
+        var matrixSummary = el("div", { className: "cp-alert " + (sim.recall === 0 ? "cp-alert-error" : "cp-alert-info") }, [
+          el("div", {
+            text: fa
+              ? "کشف‌شده درست (TP): " + sim.tp + " | خطای هشدار الکی (FP): " + sim.fp + " | موارد واقعی از دست‌رفته (FN): " + sim.fn + " | سالم تاییدشده (TN): " + sim.tn
+              : "True Positives: " + sim.tp + " | False Positives: " + sim.fp + " | Missed Positives (FN): " + sim.fn + " | True Negatives: " + sim.tn,
+          }),
+          sim.recall === 0
+            ? el("div", {
+                style: "font-weight:700;margin-top:0.35rem;",
+                text: fa
+                  ? "هشدار محصولی: دقت کلی ۹۹٪ است، اما مدل ۱۰۰٪ موارد تقلب واقعی را از دست داده است! آستانه را پایین‌تر بیاورید تا Recall بالا برود."
+                  : "Product Trap: Overall accuracy is 99%, yet 100% of real fraud slipped through! Lower the threshold to raise Recall.",
+              })
+            : null,
+        ]);
+        container.appendChild(matrixSummary);
+
+        var noteTa = el("textarea", {
+          className: "cp-textarea",
+          rows: "2",
+          placeholder: fa
+            ? "یادداشت محصولی شما: در محصول من کدام خطا پرهزینه‌تر است — False Positive یا False Negative؟"
+            : "Your takeaway: in your product, which error costs more—False Positives or False Negatives?",
+          onInput: function (ev) { note = ev.target.value; },
+        });
+        noteTa.value = note;
+        container.appendChild(el("div", { className: "cp-field-group", style: "margin-top:0.8rem;" }, [noteTa]));
+
+        container.appendChild(
+          el("button", {
+            type: "button",
+            className: "cp-btn cp-btn-primary",
+            text: ctx.t.saveWork,
+            onClick: function () {
+              ctx.saveState(Object.assign({}, ctx.state, { scenarioId: scenarioId, threshold: threshold, note: note }));
+            },
+          })
+        );
+      }
+
+      render();
+    },
+  };
+
   function mountAll() {
     if (typeof document === "undefined") return;
     document.querySelectorAll('[data-course-portal="true"]').forEach(initPortal);
@@ -1213,5 +1535,8 @@
     interpolatePrompt: interpolatePrompt,
     groupLessonsByModule: groupLessonsByModule,
     pickInitialLessonId: pickInitialLessonId,
+    computeIceScore: computeIceScore,
+    computeRiceScore: computeRiceScore,
+    simulateConfusionMatrix: simulateConfusionMatrix,
   };
 });

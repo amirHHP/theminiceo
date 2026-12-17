@@ -5,6 +5,7 @@ resources/_gen/
 hugo_stats.json
 *.log
 content/pdfs/
+video1/
 scripts/.env
 scripts/.venv/
 __pycache__/

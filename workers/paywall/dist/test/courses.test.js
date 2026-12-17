@@ -412,7 +412,10 @@ describe("Course Learning Hub API", () => {
             assert.equal(courseRes.status, 200);
             const courseJson = (await courseRes.json());
             assert.equal(courseJson.lessons.length, 16);
-            assert.equal(courseJson.lessons[1].interactive.kind, "prompt-lab");
+            assert.equal(courseJson.lessons[1].interactive.kind, "quiz");
+            assert.equal(courseJson.lessons[3].interactive.kind, "prompt-lab");
+            assert.equal(courseJson.lessons[10].interactive.widgetId, "ice-rice-lab");
+            assert.equal(courseJson.lessons[13].interactive.widgetId, "precision-recall-sim");
             // 8. Lesson 1 media resolves to Arvan S3 presigned URL
             const mediaRes = await handleRequest(new Request("https://theminiceo.ir/api/courses/ai-for-pms/lessons/lesson-01/media", {
                 headers: { Authorization: `Bearer ${sessionToken}` },
@@ -478,6 +481,9 @@ describe("Course Learning Hub API", () => {
             assert.equal(streamRes.status, 206);
             assert.equal(streamRes.headers.get("Content-Type"), "video/mp4");
             assert.equal(await streamRes.text(), "0123456789");
+            const dlRes = await handleRequest(new Request(media2Json.downloadVideoUrl), env);
+            assert.equal(dlRes.status, 200);
+            assert.ok(dlRes.headers.get("Content-Disposition")?.includes('filename="ai-for-pms-lesson-02.mp4"'), `Expected .mp4 extension preserved in Content-Disposition, got: ${dlRes.headers.get("Content-Disposition")}`);
             // 11. Magic link verification also works seamlessly
             const magicVerify = await handleRequest(new Request("https://theminiceo.ir/api/courses/auth/verify", {
                 method: "POST",

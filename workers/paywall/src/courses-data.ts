@@ -108,12 +108,12 @@ export const COURSE_CATALOG: Record<string, CourseDefinition> = {
       en: "AI for Product Managers",
     },
     subtitle: {
-      fa: "۴ هفته • ۱۶ جلسه آموزشی، آزمایشگاه پرامپت و ۳ جلسه منتورشیپ اختصاصی",
-      en: "4 Weeks • 16 Lessons, Prompt Labs & 3 Private 1-on-1 Sessions",
+      fa: "۴ هفته • ۱۶ جلسه ویدیویی HD، آزمایشگاه‌های تعاملی و ۳ جلسه منتورشیپ اختصاصی",
+      en: "4 Weeks • 16 HD Video Lessons, Interactive Labs & 3 Private 1-on-1 Sessions",
     },
     description: {
-      fa: "مسیر گام‌به‌گام برای استفاده عملی از هوش مصنوعی در تحقیق بازار، تحلیل مصاحبه‌ها، نگارش PRD، اولویت‌بندی و طراحی فیچرهای هوشمند.",
-      en: "A practical, step-by-step path to applying generative AI in market research, user interviews, PRD writing, prioritization, and intelligent feature design.",
+      fa: "مسیر جامع و عملی برای مدیران محصول؛ از درک مدل‌های احتمالی، RAG و عامل‌های خودمختار تا پرامپت‌نویسی، تحقیقات کاربری، PRD، اولویت‌بندی ICE/RICE، تست درِ جعلی، معماری ایمن و هوش مصنوعی مسئولانه.",
+      en: "A practical, end-to-end curriculum for AI Product Managers: from probabilistic models, RAG vs. agents, and prompt engineering to market research, PRDs, ICE/RICE prioritization, Fake Door tests, smart UI safety nets, and responsible AI.",
     },
     coverImage: "/images/10910771-c7b7-40fb-90fb-213709bde742.jpeg",
     zeegUrl: "https://zeeg.me/amirhp/30min",
@@ -126,83 +126,77 @@ export const COURSE_CATALOG: Record<string, CourseDefinition> = {
         id: "lesson-01",
         number: 1,
         module: {
-          fa: "هفته اول: مبانی هوش مصنوعی و تحقیق بازار هوشمند",
-          en: "Week 1: AI Foundations & Smart Market Research",
+          fa: "هفته اول: مبانی مدیریت محصول در عصر هوش مصنوعی و مهندسی پرامپت",
+          en: "Week 1: AI Product Foundations & Prompt Engineering",
         },
         title: {
-          fa: "جلسه ۱: نقش هوش مصنوعی مولد در چرخه مدرن مدیریت محصول",
-          en: "Lesson 1: Generative AI Across the Product Management Lifecycle",
+          fa: "جلسه ۱: ابهام‌زدایی از هوش مصنوعی و مدل‌های احتمالی",
+          en: "Lesson 1: Demystifying AI & Probabilistic Product Thinking",
         },
         summary: {
-          fa: "کجا AI زمان مدیر محصول را آزاد می‌کند، کجا نباید به آن تکیه کرد و چطور میز کار هوشمند بسازیم.",
-          en: "Where AI saves PM hours, where human judgment remains critical, and how to set up your PM AI workspace.",
+          fa: "درک ماهیت احتمالی مدل‌های زبانی در برابر نرم‌افزارهای قطعی و سه اقدام ضروری مدیران برای جلوگیری از خطا و توهم.",
+          en: "Why LLMs behave probabilistically rather than deterministically, and 3 essential manager safeguards against hallucinations.",
         },
         type: "hybrid",
-        durationMinutes: 28,
+        durationMinutes: 10,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-01.mp4",
         textContent: {
           fa: `### خلاصه کلیدی این جلسه
 
-مدیریت محصول در دوره هوش مصنوعی به معنای واگذار کردن تصمیم‌ها به مدل نیست؛ بلکه **افزایش سرعت چرخهٔ یادگیری (Discovery → Synthesis → Spec → Validation)** است.
+نرم‌افزارهای سنتی **قطعی (Deterministic)** هستند؛ یعنی با ورودی یکسان همیشه خروجی یکسان می‌دهند. اما مدل‌های زبانی و یادگیری ماشین **احتمالی (Probabilistic)** کار می‌کنند و خروجی را بر اساس توزیع احتمال تولید می‌کنند.
 
-#### چهار نقطهٔ پربازده برای PM
-1. **کشف و تحقیق (Discovery):** جمع‌بندی مصاحبه‌ها، دسته‌بندی تیکت‌ها و مقایسهٔ رقبا.
-2. **شفاف‌سازی نیازمندی (Definition):** تبدیل یادداشت‌های پراکنده به PRD و یوزراستوری قابل نقد.
-3. **اولویت‌بندی و تحلیل:** پیدا کردن فرضیه‌های پنهان، ریسک‌ها و سناریوهای مرزی (Edge Cases).
-4. **ارتباط با ذی‌نفعان:** تنظیم خلاصه‌های مدیریتی و آماده‌سازی پاسخ به سوالات سخت.
-
-> **قانون طلایی:** هوش مصنوعی **پیشنهاددهندهٔ پیش‌نویس (First-Draft Partner)** و **منتقد فرضیه (Devil's Advocate)** است، نه تصمیم‌گیر نهایی محصول.`,
+#### ۳ اقدام ضروری برای مدیران محصول
+1. **عدم تکیه بر مدل‌های زبانی برای حقایق بدون تأیید مستقل:** آمار، قوانین و اطلاعات حساس همیشه باید منبع تاییدشده داشته باشند.
+2. **پیاده‌سازی مکانیزم‌های دقیق بررسی صحت اطلاعات:** تعریف معیارهای ارزیابی (Verification / Eval) پیش از نمایش پاسخ به کاربر.
+3. **ایجاد روش‌های ردیابی قوی برای حفظ زمینه کاربر در طولانی‌مدت:** مدیریت Context و حافظهٔ نشست‌ها تا مدل دچار انحراف نشود.`,
           en: `### Key Takeaways
 
-AI-native product management is not about outsourcing product judgment—it is about compressing the **Discovery → Synthesis → Spec → Validation** loop.
+Traditional software is **deterministic**, whereas modern AI models are **probabilistic**—generating outputs over probability distributions rather than fixed rules.
 
-#### Four High-Leverage PM Touchpoints
-1. **Discovery:** Synthesizing interviews, clustering support tickets, and mapping competitors.
-2. **Definition:** Turning messy notes into reviewable PRDs and user stories.
-3. **Prioritization & Analysis:** Surfacing hidden assumptions, risks, and edge cases.
-4. **Stakeholder Alignment:** Tailoring executive summaries and stress-testing proposals.
-
-> **Golden Rule:** Treat AI as your **First-Draft Partner** and **Devil's Advocate**, never as the final decider.`,
+#### 3 Essential Safeguards for Product Managers
+1. **Never trust raw LLM output for unverified facts:** Always ground sensitive stats or policy statements against trusted sources.
+2. **Build verification mechanisms:** Validate correctness before surfacing outputs to users.
+3. **Design strong context tracking:** Preserve user state and long-term context across interactions.`,
         },
         attachments: [],
         interactive: {
           kind: "checklist",
           title: {
-            fa: "چک‌لیست عملی: آماده‌سازی میز کار AI مدیر محصول",
-            en: "Action Checklist: Set Up Your PM AI Workspace",
+            fa: "چک‌لیست عملی: آماده‌سازی میز کار و گاردریل‌های جلسه اول",
+            en: "Action Checklist: Set Up Your AI PM Safeguards",
           },
           description: {
-            fa: "قبل از رفتن به جلسه ۲ این ۴ گام را انجام دهید و تیک بزنید (وضعیت در پروفایل شما ذخیره می‌شود).",
-            en: "Complete these 4 setup steps before Lesson 2 (saved automatically to your course profile).",
+            fa: "پیش از جلسه دوم این ۴ گام را برای محصول واقعی خودتان انجام دهید و تیک بزنید (در پروفایل دوره ذخیره می‌شود).",
+            en: "Complete these 4 baseline steps for your real product before Lesson 2 (saved to your course profile).",
           },
           items: [
             {
               id: "ws-1",
               label: {
-                fa: "انتخاب یک محصول واقعی یا پروژه کاری فعلی به‌عنوان کیس تمرینی ۱۶ جلسه",
-                en: "Pick one real product or project to serve as your 16-lesson capstone case",
+                fa: "انتخاب یک محصول واقعی به‌عنوان پروژهٔ تمرینی ۱۶ جلسه",
+                en: "Pick one real product or initiative as your 16-lesson capstone case",
               },
             },
             {
               id: "ws-2",
               label: {
-                fa: "ساخت سند کوتاه «زمینه محصول» (پرسونا، ارزش پیشنهادی، مدل درآمدی و ۳ رقیب اصلی)",
-                en: "Draft a 1-page Product Context brief (persona, value prop, revenue model, top 3 competitors)",
+                fa: "نوشتن خلاصهٔ ۱ صفحه‌ای «زمینه محصول» (پرسونا، ارزش پیشنهادی و رقبای اصلی)",
+                en: "Draft a 1-page Product Context brief (persona, value prop, key competitors)",
               },
             },
             {
               id: "ws-3",
               label: {
-                fa: "تنظیم یک پوشه یا فضای پروژه اختصاصی در ابزار AI دلخواه (Claude / ChatGPT / Gemini)",
-                en: "Create a dedicated Project/Workspace folder in your preferred AI tool",
+                fa: "مشخص کردن بخش‌هایی از محصول که خروجی قطعی (غیرقابل‌خطا) می‌خواهند vs بخش‌های احتمالی",
+                en: "Separate flows requiring 100% deterministic logic from areas suited for probabilistic AI",
               },
             },
             {
               id: "ws-4",
               label: {
-                fa: "بررسی سیاست محرمانگی سازمان و حذف داده‌های حساس مشتریان پیش از ارسال به مدل‌های ابری",
-                en: "Verify data-privacy rules and redact PII before pasting customer records into cloud LLMs",
+                fa: "تعیین خط قرمز محرمانگی داده‌ها پیش از ارسال هر متن به مدل‌های ابری",
+                en: "Set data-privacy boundaries before pasting customer data into cloud LLMs",
               },
             },
           ],
@@ -212,303 +206,345 @@ AI-native product management is not about outsourcing product judgment—it is a
         id: "lesson-02",
         number: 2,
         module: {
-          fa: "هفته اول: مبانی هوش مصنوعی و تحقیق بازار هوشمند",
-          en: "Week 1: AI Foundations & Smart Market Research",
+          fa: "هفته اول: مبانی هوش مصنوعی و مهندسی پرامپت",
+          en: "Week 1: AI Product Foundations & Prompt Engineering",
         },
         title: {
-          fa: "جلسه ۲: مهندسی پرامپت برای مدیران محصول (چارچوب CRISP-PM)",
-          en: "Lesson 2: Prompt Engineering for PMs (The CRISP-PM Framework)",
+          fa: "جلسه ۲: مدیریت محصول در عصر هوش مصنوعی (از چت‌بات و RAG تا عامل‌های خودمختار)",
+          en: "Lesson 2: Product Management in the AI Era (RAG vs. Autonomous Agents)",
         },
         summary: {
-          fa: "چطور به جای خروجی‌های کلیشه‌ای، تحلیل‌های دقیق، مبتنی بر شواهد و قابل دفاع از LLM بگیریم.",
-          en: "How to eliminate generic LLM fluff and get structured, evidence-backed product thinking.",
+          fa: "سه‌گام عملیاتی ساخت محصول هوشمند و مقایسه دقیق «چت‌بات / RAG» در برابر «عامل خودمختار (Autonomous Agent)».",
+          en: "The 3-step AI operating model and a crisp trade-off comparison between Chatbots/RAG and Autonomous Agents.",
         },
         type: "hybrid",
-        durationMinutes: 34,
+        durationMinutes: 8,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-02.mp4",
         textContent: {
-          fa: `### چارچوب ۵ جزئی پرامپت حرفه‌ای برای PM
+          fa: `### مدل سه‌گامی توسعه در عصر هوش مصنوعی
+1. **گام ۱:** تعریف محصول و مشارکت مداوم ذی‌نفعان کسب‌وکار.
+2. **گام ۲:** توسعه و ساخت مدل‌های هوش مصنوعی توسط تیم‌های خودمختار.
+3. **گام ۳:** عملیات و استقرار مداوم (**CI/CD**) برای بهبود پیوستهٔ عملکرد.
 
-اگر پرامپت شما خروجی کلی و سطحی می‌دهد، معمولاً یکی از این ۵ بخش کم است:
-1. **Context (زمینه):** محصول کیست، در چه مرحله‌ای است و چه محدودیتی دارد؟
-2. **Role & Lens (زاویه دید):** با لنز چه نقشی تحلیل کند (مثلاً PM رشد B2B یا محقق UX)؟
-3. **Input Evidence (داده ورودی):** مصاحبه، عدد یا متنی که باید بر اساس آن فکر کند.
-4. **Structure & Constraints (ساختار و خط قرمز):** دقیقاً چه جدولی، چه فرضی‌هایی و چه چیزهایی را **نگوید**.
-5. **Self-Critique (نقد خودش):** از مدل بخواهید در پایان، ضعف‌های تحلیل خودش را لیست کند.`,
-          en: `### The 5-Part PM Prompt Blueprint
+#### مقایسه چت‌بات / RAG با عامل خودمختار (Agent)
+| ویژگی | چت‌بات / RAG | عامل خودمختار (Autonomous Agent) |
+|---|---|---|
+| **عملکرد** | قطعی‌تر و متمرکز بر بازیابی | متغیر و پویا |
+| **جریان کار** | پرسش و پاسخ (A → B) | چندمرحله‌ای و تصمیم‌گیر |
+| **هزینه و نگهداری** | نگهداری کمتر و قابل پیش‌بینی | نیازمند سرمایه‌گذاری و پایش بیشتر |`,
+          en: `### 3-Step AI Product Operating Model
+1. **Step 1:** Product definition with continuous business stakeholder collaboration.
+2. **Step 2:** Model development & iteration by autonomous cross-functional teams.
+3. **Step 3:** Continuous deployment (**CI/CD**) and live performance improvement.
 
-When an LLM gives generic advice, one of these 5 elements is missing:
-1. **Context:** Stage, market, constraints, and business model.
-2. **Role & Lens:** What perspective should it apply (e.g., B2B Growth PM, skeptical UX researcher)?
-3. **Input Evidence:** Raw interviews, metrics, or customer quotes to reason over.
-4. **Structure & Constraints:** Exact output schema and explicit anti-patterns to avoid.
-5. **Self-Critique:** Ask the model to list blind spots in its own output.`,
+#### Chatbot / RAG vs. Autonomous Agents
+- **Chatbot / RAG:** More predictable, Q&A-driven (A → B), lower maintenance cost.
+- **Autonomous Agent:** Dynamic behavior, multi-step planning/execution, higher engineering & eval investment.`,
         },
         attachments: [],
         interactive: {
-          kind: "prompt-lab",
+          kind: "quiz",
           title: {
-            fa: "آزمایشگاه تعاملی: سازنده پرامپت CRISP-PM",
-            en: "Interactive Lab: CRISP-PM Prompt Builder",
+            fa: "آزمون تصمیم‌گیری: RAG یا عامل خودمختار؟",
+            en: "Architecture Trade-Off Check: RAG vs. Agent",
           },
           description: {
-            fa: "مشخصات محصول خودتان را وارد کنید تا پرامپت مهندسی‌شدهٔ آمادهٔ کپی ساخته و در پروفایل ذخیره شود.",
-            en: "Fill in your product details to assemble a copy-ready prompt and save it to your progress.",
+            fa: "بر اساس جدول مقایسه این جلسه، مناسب‌ترین معماری را انتخاب کنید.",
+            en: "Pick the most cost-effective and reliable architecture based on this lesson.",
           },
-          fields: [
+          questions: [
             {
-              id: "product",
-              label: { fa: "معرفی کوتاه محصول و مرحله فعلی", en: "Product & Stage" },
-              placeholder: {
-                fa: "مثلاً پلتفرم رزرو آنلاین خدمات کلینیکی در مرحله رشد اولیه (۳۰۰۰ کاربر فعال)",
-                en: "e.g., B2B SaaS clinic scheduling platform at early growth stage (3,000 MAU)",
+              id: "q-l2-1",
+              prompt: {
+                fa: "می‌خواهید یک دستیار برای پاسخ‌گویی سریع کارمندان به مستندات منابع انسانی و آیین‌نامه‌های شرکت بسازید که کمترین هزینه نگهداری و خطای جریان کار را داشته باشد. کدام رویکرد بهتر است؟",
+                en: "You want an internal assistant answering employee HR policy questions with minimal maintenance overhead and predictable behavior. Which approach fits best?",
               },
-            },
-            {
-              id: "persona",
-              label: { fa: "مخاطب هدف و مسئله اصلی", en: "Target Persona & Core Problem" },
-              placeholder: {
-                fa: "مدیران کلینیک‌های کوچک که به دلیل نوبت‌دهی دستی ۲۰٪ کنسلی بدون اطلاع دارند",
-                en: "Small clinic owners losing 20% of bookings due to manual reminders",
+              options: [
+                {
+                  id: "a",
+                  text: {
+                    fa: "عامل خودمختار چندمرحله‌ای با دسترسی تغییر مستقیم در سیستم حقوق و دستمزد",
+                    en: "A multi-step autonomous agent with write access to payroll systems",
+                  },
+                },
+                {
+                  id: "b",
+                  text: {
+                    fa: "معماری چت‌بات / RAG روی مستندات رسمی با جریان پرسش و پاسخ شفاف",
+                    en: "A Chatbot / RAG architecture grounded on official HR documents",
+                  },
+                },
+                {
+                  id: "c",
+                  text: {
+                    fa: "مدل بدون هیچ منبع بازیابی (Zero-Context Prompting)",
+                    en: "Un-grounded prompting with no retrieval source",
+                  },
+                },
+              ],
+              correctOptionId: "b",
+              explanation: {
+                fa: "دقیقاً! برای سناریوهای پرسش و پاسخ متکی به دانش سازمانی، RAG هم پایدارتر است و هم هزینه نگهداری بسیار کمتری نسبت به Agentهای چندمرحله‌ای دارد.",
+                en: "Exactly right! For grounded Q&A flows, RAG delivers higher predictability and far lower maintenance overhead than autonomous multi-step agents.",
               },
-            },
-            {
-              id: "goal",
-              label: { fa: "کار یا تصمیمی که از AI می‌خواهید", en: "Task / Decision Needed" },
-              placeholder: {
-                fa: "طراحی ۳ فرضیه قابل تست برای افزایش تکمیل پروفایل و رزرو اول در ۴۸ ساعت اول",
-                en: "Propose 3 testable hypotheses to lift first-48h activation",
-              },
-              multiline: true,
             },
           ],
-          template: {
-            fa: `به عنوان یک مدیر محصول ارشد متخصص در رشد محصول، برای محصول زیر تحلیل ارائه بده:
-
-- زمینه محصول: {{product}}
-- پرسونای هدف و مسئله: {{persona}}
-- هدف این تحلیل: {{goal}}
-
-لطفاً خروجی را در ۳ بخش بده:
-۱) ۳ فرضیه اولویت‌دار (برای هر فرضیه: رفتار مورد انتظار، ریسک اصلی و کم‌هزینه‌ترین تست ۵ روزه)
-۲) ۵ سوالی که باید قبل از کدنویسی از کاربران بپرسم تا مطمئن شوم فرضیه درست است
-۳) مهم‌ترین نقاط کور و داده‌هایی که الان در دسترس نداریم و ممکن است این تحلیل را باطل کند.
-
-از کلی‌گویی پرهیز کن و دقیقاً روی همین محصول متمرکز بمان.`,
-            en: `Act as a Principal Product Manager specializing in product growth. Analyze the following product:
-
-- Product Context: {{product}}
-- Target Persona & Problem: {{persona}}
-- Decision / Goal: {{goal}}
-
-Provide your response in 3 structured sections:
-1) Top 3 testable hypotheses (expected behavior shift, key risk, and cheapest 5-day experiment)
-2) 5 customer discovery questions to validate before writing code
-3) Biggest blind spots and missing evidence that could invalidate this analysis.
-
-Avoid generic advice; stay grounded in this exact context.`,
-          },
         },
       },
       {
         id: "lesson-03",
         number: 3,
         module: {
-          fa: "هفته اول: مبانی هوش مصنوعی و تحقیق بازار هوشمند",
-          en: "Week 1: AI Foundations & Smart Market Research",
+          fa: "هفته اول: مبانی هوش مصنوعی و مهندسی پرامپت",
+          en: "Week 1: AI Product Foundations & Prompt Engineering",
         },
         title: {
-          fa: "جلسه ۳: تحقیق بازار، نقشه رقبا و کشف شکاف‌های ارزشی با AI",
-          en: "Lesson 3: AI-Assisted Market Research & Competitive Mapping",
+          fa: "جلسه ۳: چرخه توسعه محصول هوشمند و تعامل با تیم‌های تجاری",
+          en: "Lesson 3: The AI Product Lifecycle & Commercial Team Alignment",
         },
         summary: {
-          fa: "استخراج نقاط قوت و ضعف رقبا از روی کامنت‌ها، لندینگ‌پیج‌ها و قیمت‌گذاری بدون توهم اطلاعاتی.",
-          en: "Extracting competitor gaps from reviews, pricing pages, and positioning without hallucinated stats.",
+          fa: "۵ مرحلهٔ کلیدی ساخت محصول AI از تطبیق درد کاربر با قابلیت مدل تا همکاری نزدیک با تیم‌های فروش و بازاریابی.",
+          en: "The 5-stage AI PM loop—matching user pain points with AI capabilities—plus aligning sales and marketing around real value.",
         },
         type: "hybrid",
-        durationMinutes: 32,
+        durationMinutes: 6,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-03.mp4",
         textContent: {
-          fa: `### جلوگیری از توهم (Hallucination) در تحقیق بازار
-وقتی از یک مدل می‌پرسید «سهم بازار رقیب X چقدر است؟»، ممکن است عدد بسازد! روش صحیح:
-- **منبع را خودتان بدهید:** متن نظرات کاربران در اپ‌استور/گوگل‌پلی/توییتر یا متن صفحات قیمت‌گذاری رقبا را کپی و به مدل بدهید.
-- **ماتریس مقایسه بسازید:** بخواهید بر اساس **شغل مشتری (JTBD)** نه فقط لیست فیچرها مقایسه کند.
-- **شکاف‌های ناگفته را پیدا کنید:** روی شکایت‌های پرتکرار کاربرانِ رقبا تمرکز کنید.`,
-          en: `### Preventing Hallucinations in Market Research
-Never ask an LLM for ungrounded market sizes from memory. Instead:
-- **Supply raw artifacts:** Feed real app-store reviews, pricing pages, and customer complaints.
-- **Compare via Jobs-to-be-Done:** Map competitors by customer progress, not just feature checklists.
-- **Hunt recurring friction:** Cluster the top complaints of competitor power users.`,
+          fa: `### ۵ مرحلهٔ ساخت محصول مبتنی بر AI
+1. **ایده‌پردازی:** تطبیق دقیق قابلیت واقعی AI با درد کاربر (User Pain Point ↔ AI Capability).
+2. **فرصت‌سنجی:** بررسی تناسب ایده با نیاز بازار و ارزش اقتصادی.
+3. **نمونه اولیه:** ساخت و توسعهٔ طرح اولیه محصول.
+4. **تست و تحلیل:** دریافت بازخورد واقعی برای اعتبارسنجی.
+5. **عرضه نهایی:** آماده‌سازی محصول برای دسترسی و استفادهٔ پایدار کاربر.
+
+#### تعامل مدیر محصول با تیم‌های تجاری (فروش و مارکتینگ)
+- آموزش قابلیت‌ها و **محدودیت‌های واقعی AI** به تیم فروش (تا قول‌های غیرواقعی داده نشود).
+- هم‌سوسازی بازاریابی برای نمایش ارزش واقعی به‌جای هایپ تبلیغاتی.
+- جمع‌آوری درخواست‌های مشتریان از خط مقدم فروش برای ارتقای پلتفرم AI.`,
+          en: `### 5-Stage AI Product Cycle
+1. **Ideation:** Map User Pain Point ↔ AI Capability.
+2. **Opportunity Assessment:** Validate market fit and economic viability.
+3. **Prototyping:** Build an initial testable version.
+4. **Test & Analyze:** Gather real feedback to validate assumptions.
+5. **Launch:** Harden and roll out to end users.
+
+#### Aligning Commercial Teams
+- Educate Sales on both AI capabilities and concrete limits.
+- Align Marketing around real user value rather than AI hype.
+- Channel frontline customer requests back into platform improvements.`,
         },
         attachments: [],
+        interactive: {
+          kind: "worksheet",
+          title: {
+            fa: "کاربرگ تطبیق درد کاربر با قابلیت AI و پیام تیم فروش",
+            en: "Pain-to-AI Capability & Sales Alignment Canvas",
+          },
+          description: {
+            fa: "این ۳ خانه را برای محصول خود پر و ذخیره کنید تا مرز ارزش و محدودیت AI برای تیم تجاری شفاف شود.",
+            en: "Define the pain point, AI capability, and realistic boundary for your commercial team.",
+          },
+          fields: [
+            {
+              id: "pain",
+              label: { fa: "درد مشخص کاربر (User Pain Point)", en: "Specific User Pain Point" },
+              placeholder: { fa: "مثلاً کارشناسان فروش روزی ۹۰ دقیقه صرف خلاصه کردن تماس‌های مشتری در CRM می‌کنند", en: "e.g., Sales reps spend 90 min/day summarizing call notes into CRM" },
+            },
+            {
+              id: "capability",
+              label: { fa: "قابلیت متناظر AI", en: "Matching AI Capability" },
+              placeholder: { fa: "مثلاً تبدیل صوت تماس به خلاصه ساختاریافته + استخراج تسک پیگیری برای تایید کارشناس", en: "e.g., Call transcription + structured CRM summary for 1-click rep approval" },
+            },
+            {
+              id: "limit",
+              label: { fa: "محدودیتی که تیم فروش/مارکتینگ نباید قول اشتباه بدهد", en: "Boundary Sales/Marketing Must Not Overpromise" },
+              placeholder: { fa: "مثلاً سیستم جایگزین تایید نهایی کارشناس در مبالغ قرارداد نمی‌شود", en: "e.g., AI drafts notes but reps must verify pricing/contract numbers before saving" },
+              rows: 3,
+            },
+          ],
+        },
       },
       {
         id: "lesson-04",
         number: 4,
         module: {
-          fa: "هفته اول: مبانی هوش مصنوعی و تحقیق بازار هوشمند",
-          en: "Week 1: AI Foundations & Smart Market Research",
+          fa: "هفته اول: مبانی هوش مصنوعی و مهندسی پرامپت",
+          en: "Week 1: AI Product Foundations & Prompt Engineering",
         },
         title: {
-          fa: "جلسه ۴: کارگاه جمع‌بندی هفته اول و ارزیابی تصمیم‌های محصولی",
-          en: "Lesson 4: Week 1 Synthesis Workshop & Decision Quiz",
+          fa: "جلسه ۴: راهنمای عملی پرامپت‌نویسی برای مدیران محصول",
+          en: "Lesson 4: Practical Prompt Engineering Guide for Product Managers",
         },
         summary: {
-          fa: "مرور یک کیس واقعی تحقیق بازار و سنجش تسلط بر پرامپت‌نویسی بدون توهم.",
-          en: "Walkthrough of a live market-research case plus a scenario check on grounded prompting.",
+          fa: "تبدیل پرامپت‌های ضعیف و مبهم به دستورهای دقیق، استفاده از تفکر زنجیره‌ای (Chain-of-Thought) و بررسی الگوهای موفق محصولی.",
+          en: "Upgrading weak prompts with tight constraints, using Chain-of-Thought reasoning, and analyzing real AI product patterns (Gmail, Netflix, Grammarly).",
         },
         type: "hybrid",
-        durationMinutes: 25,
+        durationMinutes: 8,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-04.mp4",
         textContent: {
-          fa: `### جمع‌بندی هفته اول
-در پایان هفته اول باید برای کیس تمرینی خود یک **مستند خلاصه بازار و رقبا** داشته باشید که تمام ادعاهای آن به شواهد واقعی (لینک، نظر کاربر یا داده) متصل باشد.`,
-          en: `### Week 1 Wrap-Up
-By the end of Week 1, you should have an evidence-backed market & competitor brief for your chosen product.`,
+          fa: `### تفاوت پرامپت ضعیف و پرامپت مهندسی‌شده
+- ❌ **پرامپت ضعیف:** «چیزی درباره بازاریابی بنویس.» (بدون مخاطب، طول، زاویه دید و فرمت)
+- ✅ **پرامپت بهتر:** «یک مقدمه ۲۰۰ کلمه‌ای درباره مزایای اتوماسیون بازاریابی AI برای مدیران فروشگاه‌های آنلاین بنویس.»
+
+#### مکانیزم تفکر زنجیره‌ای (Chain-of-Thought)
+در مسائل تحلیلی و مقایسه‌ای (مانند معمای کلاسیک «وزن یک پوند سرب بیشتر است یا یک کیلوگرم پر؟»)، اگر از مدل بخواهید **گام‌به‌گام استدلال و تبدیل واحد کند**، احتمال خطا به‌شدت کاهش می‌یابد.
+
+#### الگوهای واقعی محصول AI
+- **Gmail (Smart Compose):** تولید متن کوتاه هنگام تایپ برای پیشنهاد پاسخ سریع.
+- **Netflix:** سیستم توصیه‌گر شخصی‌سازی‌شده برای کشف محتوای هم‌سلیقه.
+- **Grammarly:** تشخیص خطا و بهبود نگارش در لحظه.`,
+          en: `### Weak vs. Engineered Prompts
+- ❌ **Weak:** "Write something about marketing."
+- ✅ **Better:** "Write a 200-word introduction on AI marketing automation benefits tailored for e-commerce founders."
+
+#### Chain-of-Thought Reasoning
+For analytical or multi-step comparisons, explicitly prompting step-by-step reasoning prevents hasty intuitive mistakes.
+
+#### Real Product Benchmarks
+- **Gmail Smart Compose** (inline text generation), **Netflix** (recommendations), **Grammarly** (real-time error detection).`,
         },
         attachments: [],
         interactive: {
-          kind: "quiz",
+          kind: "prompt-lab",
           title: {
-            fa: "آزمون سناریویی هفته اول",
-            en: "Week 1 Scenario Check",
+            fa: "آزمایشگاه تعاملی: سازنده پرامپت ساختاریافته و زنجیره‌ای (CoT)",
+            en: "Interactive Lab: Constrained & Chain-of-Thought Prompt Builder",
           },
           description: {
-            fa: "گزینه درست را انتخاب کنید تا بازخورد تحلیلی را ببینید و پیشرفتتان ثبت شود.",
-            en: "Pick the strongest PM approach to see the rationale and record your progress.",
+            fa: "مشخصات محصول و سوال تحلیلی خود را وارد کنید تا پرامپت دقیق همراه با قید استدلال گام‌به‌گام ساخته و ذخیره شود.",
+            en: "Fill in your context and analytical task to generate a copy-ready constrained CoT prompt.",
           },
-          questions: [
+          fields: [
             {
-              id: "q-w1-1",
-              prompt: {
-                fa: "می‌خواهید فرصت ورود به یک بازار جدید را با AI بررسی کنید. کدام ورودی قابل‌اعتمادترین تحلیل را می‌دهد؟",
-                en: "You want AI to evaluate a new market opportunity. Which input yields the most reliable analysis?",
-              },
-              options: [
-                {
-                  id: "a",
-                  text: {
-                    fa: "پرسیدن «اندازه بازار نرم‌افزار کلینیک در ایران چقدر است و رقبای آن چه درآمدی دارند؟» بدون داده",
-                    en: "Asking for market size and competitor revenue from the LLM's memory alone",
-                  },
-                },
-                {
-                  id: "b",
-                  text: {
-                    fa: "دادن ۴۰ نظر واقعی کاربران رقبا + جداول قیمت‌گذاری + درخواست دسته‌بندی شکایت‌ها بر اساس JTBD",
-                    en: "Providing 40 real competitor user reviews + pricing tiers and asking to cluster complaints by JTBD",
-                  },
-                },
-                {
-                  id: "c",
-                  text: {
-                    fa: "درخواست نوشتن بیزینس‌پلن ۱۰ صفحه‌ای فقط با یک جمله توضیح ایده",
-                    en: "Asking for a 10-page business plan from a one-line idea description",
-                  },
-                },
-              ],
-              correctOptionId: "b",
-              explanation: {
-                fa: "دقیقاً! LLMها در تحلیل و الگویابی روی متون واقعی (نظرات، مصاحبه‌ها، قیمت‌گذاری) فوق‌العاده دقیق‌اند، اما برای آمارهای اختصاصی بدون منبع دچار توهم می‌شوند.",
-                en: "Spot on! LLMs excel at synthesizing real evidence you supply (reviews, pricing, interviews), whereas asking for ungrounded stats invites hallucinations.",
+              id: "product",
+              label: { fa: "معرفی محصول و مخاطب هدف", en: "Product & Target Audience" },
+              placeholder: {
+                fa: "مثلاً اپلیکیشن مدیریت مالی شخصی برای فریلنسرها با ۵۰۰۰ کاربر فعال",
+                en: "e.g., Personal finance app for freelancers with 5,000 MAU",
               },
             },
+            {
+              id: "constraints",
+              label: { fa: "محدودیت و فرمت خروجی (طول، لحن، جدول)", en: "Constraints & Output Format" },
+              placeholder: {
+                fa: "حداکثر ۳۰۰ کلمه، لحن تحلیلی، در قالب جدول با ستون‌های فرضیه / ریسک / تست ۵ روزه",
+                en: "Max 300 words, analytical tone, table with Hypothesis / Risk / 5-day Test",
+              },
+            },
+            {
+              id: "goal",
+              label: { fa: "مسئله‌ای که مدل باید گام‌به‌گام تحلیل کند", en: "Problem for Step-by-Step Reasoning" },
+              placeholder: {
+                fa: "چرا ۶۰٪ کاربران هفته اول پس از اتصال حساب، بودجه ماهانه نمی‌سازند؟",
+                en: "Why do 60% of Week-1 signups drop off before creating their first budget?",
+              },
+              multiline: true,
+            },
           ],
+          template: {
+            fa: `به عنوان مدیر محصول ارشد، برای محصول زیر تحلیل ارائه بده:
+- محصول و مخاطب: {{product}}
+- مسئله مورد بررسی: {{goal}}
+
+پیش از نتیجه‌گیری، با تفکر زنجیره‌ای (گام‌به‌گام) فرضیه‌های مختلف را بررسی کن و دلیل رد یا اولویت هرکدام را توضیح بده.
+
+محدودیت‌های خروجی:
+{{constraints}}
+
+در انتها، ۳ سوالی که هنوز برای تصمیم قطعی به داده‌شان نیاز داریم را لیست کن.`,
+            en: `Act as a Principal Product Manager. Analyze:
+- Product & Audience: {{product}}
+- Problem: {{goal}}
+
+Think step-by-step before concluding, comparing alternative causes explicitly.
+
+Output constraints:
+{{constraints}}
+
+End with 3 missing data points we must verify before acting.`,
+          },
         },
       },
       {
         id: "lesson-05",
         number: 5,
         module: {
-          fa: "هفته دوم: کشف محصول، مصاحبه و تحلیل رفتار مشتری",
-          en: "Week 2: Discovery, Customer Interviews & Behavioral Analysis",
+          fa: "هفته دوم: بازار، تحقیقات کاربری و پیش‌بینی رفتار مشتری",
+          en: "Week 2: Market Intelligence, User Research & Predictive ML",
         },
         title: {
-          fa: "جلسه ۵: طراحی سناریوی مصاحبه (Mom Test) و سنتز متن مصاحبه‌ها",
-          en: "Lesson 5: Designing Mom-Test Interview Guides & Synthesizing Transcripts",
+          fa: "جلسه ۵: تحلیل بازار و پایش رقبا با هوش مصنوعی (و پرامپت‌نویسی خصمانه)",
+          en: "Lesson 5: AI Market Intelligence & Adversarial Prompting",
         },
         summary: {
-          fa: "استخراج نیازهای پنهان، موانع تغییر و نقل‌قول‌های طلایی از متن خام مصاحبه با کمک AI.",
-          en: "Extracting hidden blockers, switching forces, and verbatim quotes from raw interview transcripts.",
+          fa: "منابع پایش خودکار رقبا، تحلیل سناریوهای واکنش بازار و تکنیک «پرامپت‌نویسی خصمانه» برای کشف خطاهای ظریف.",
+          en: "Monitoring market signals with AI, simulating competitive pricing shifts, and using Adversarial Prompting to expose model blind spots.",
         },
         type: "hybrid",
-        durationMinutes: 35,
+        durationMinutes: 7,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-05.mp4",
         textContent: {
-          fa: `### نکته کلیدی سنتز مصاحبه با AI
-هرگز نپرسید «کاربران چه فیچری می‌خواهند؟». از مدل بخواهید متن مصاحبه را بر اساس این ۴ ستون استخراج کند:
-- **رفتار گذشته (Past Behavior):** کاربر واقعاً آخرین بار چکار کرده است؟
-- **درد و هزینه فعلی (Workaround Cost):** الان برای دور زدن مشکل چقدر زمان/پول هدر می‌دهد؟
-- **نیروهای بازدارنده (Anxiety & Habit):** چه چیزی جلوی تغییرش را می‌گیرد؟
-- **نقل‌قول دقیق (Exact Quote):** جمله عینی مصاحبه‌شونده برای جلوگیری از تفسیر اشتباه.`,
-          en: `### Interview Synthesis Best Practice
-Never ask AI "what features did users ask for?" Extract 4 columns from transcripts instead:
-- **Past Behavior:** What did they actually do last time?
-- **Workaround Cost:** Time/money wasted on current hacks.
-- **Switching Friction:** Anxiety or habit holding them back.
-- **Exact Verbatim Quote:** Preserves truth without analyst bias.`,
+          fa: `### ۴ منبع اصلی پایش بازار با هوش مصنوعی
+- **بیانیه‌های مطبوعاتی (Press Releases)** و تغییرات رسمی محصول
+- **سایت‌های نقد و بررسی** کاربران واقعی رقبا
+- **منشن‌های شبکه‌های اجتماعی** و گفتگوهای جامعهٔ هدف
+- **مقالات خبری و گزارش‌های صنعت**
+
+#### تحلیل سناریو و پرامپت‌نویسی خصمانه (Adversarial Prompting)
+به جای پرسیدن سوالات تک‌جوابی، سناریوهای «چه می‌شود اگر...» بسازید (مثلاً: *اگر قیمت رقیب اصلی افزایش یابد، چه بخشی از مشتریان به سمت جایگزین می‌روند؟*) و با **پرامپت‌نویسی خصمانه** — یعنی تغذیهٔ عمدی اطلاعات متناقض به مدل — مقاومت استدلال و خطاهای ظریف تحلیل را کشف کنید.`,
+          en: `### 4 AI Market-Monitoring Feeds
+- Press releases, customer review sites, social mentions, and industry news.
+
+#### Scenario Simulation & Adversarial Prompting
+Run competitive "what-if" scenarios (pricing shifts, feature launches) and apply **Adversarial Prompting**—feeding deliberately conflicting evidence to test robustness and uncover hidden edge cases.`,
         },
         attachments: [],
         interactive: {
           kind: "prompt-lab",
           title: {
-            fa: "آزمایشگاه سنتز مصاحبه مشتری",
-            en: "Customer Interview Synthesis Prompt Lab",
+            fa: "آزمایشگاه تحلیل بازار و پرامپت خصمانه (Adversarial)",
+            en: "Competitive & Adversarial Prompting Lab",
           },
           description: {
-            fa: "متن خلاصه یا یادداشت یک مصاحبه (بدون نام و شماره تماس واقعی) را وارد کنید تا پرامپت استخراج شواهد ساخته شود.",
-            en: "Paste anonymized interview notes to build a rigorous evidence-extraction prompt.",
+            fa: "دادهٔ دو رقیب یا فرضیهٔ متناقض را وارد کنید تا مدل نقاط ضعف تحلیل بازار شما را به چالش بکشد.",
+            en: "Stress-test your competitive thesis by feeding counter-evidence into an adversarial prompt.",
           },
           fields: [
             {
-              id: "role",
-              label: { fa: "سمت یا نوع کاربر مصاحبه‌شده", en: "Interviewee Segment" },
-              placeholder: {
-                fa: "مثلاً مدیر عملیات یک فروشگاه آنلاین با ۵۰ سفارش روزانه",
-                en: "e.g., Operations lead at a 50-orders/day online store",
-              },
+              id: "competitor",
+              label: { fa: "نام رقیب و حرکت اخیر یا تغییر قیمت", en: "Competitor & Strategic Move" },
+              placeholder: { fa: "مثلاً رقیب X پلن پایه را ۳۰٪ گران کرده اما فیچر گزارش‌گیری پیشرفته اضافه کرده است", en: "e.g., Competitor X raised base tier prices 30% while bundling advanced analytics" },
             },
             {
-              id: "transcript",
-              label: { fa: "یادداشت یا خلاصه مصاحبه", en: "Raw Notes / Excerpt" },
-              placeholder: {
-                fa: "گفت هر روز صبح ۲ ساعت اکسل سفارش‌ها را دستی چک می‌کند چون یک بار سیستم قبلی اشتباه فرستاده و جریمه شده‌اند...",
-                en: "Mentioned spending 2h every morning reconciling CSV orders because an old tool misrouted shipments once...",
-              },
+              id: "evidence",
+              label: { fa: "شواهد یا نظرات متناقض کاربران", en: "Conflicting Market Signals / Reviews" },
+              placeholder: { fa: "از طرفی برخی کاربران در توییتر از قیمت شاکی‌اند، اما نرخ ریزش سازمانی آن‌ها پایین مانده است", en: "Social users complain about pricing, yet enterprise churn stayed flat" },
               multiline: true,
             },
           ],
           template: {
-            fa: `به عنوان پژوهشگر UX و مدیر محصول، متن مصاحبه زیر با یک «{{role}}» را فقط بر اساس شواهد موجود تحلیل کن (هیچ فرضی از خودت اضافه نکن):
+            fa: `با رویکرد «پرامپت‌نویسی خصمانه (Adversarial Review)»، سناریوی رقابتی زیر را تحلیل کن:
 
-متن مصاحبه:
-"""
-{{transcript}}
-"""
+- حرکت رقیب: {{competitor}}
+- شواهد متناقض بازار: {{evidence}}
 
-خروجی را در جدول زیر بده:
-1. کار اصلی مشتری (Job to be Done)
-2. راه‌حل فعلی و هزینه آن (Workaround & Cost)
-3. ترس یا مانع تغییر (Anxiety / Friction)
-4. نقل‌قول کلیدی از متن
-5. کدام بخش هنوز مبهم است و باید در مصاحبه بعدی پرسیده شود؟`,
-            en: `Act as a senior UX researcher and PM. Analyze the following interview excerpt with a "{{role}}" strictly based on stated evidence (do not invent facts):
+وظیفه تو:
+1. استدلال کن چرا این حرکت ممکن است به نفع ما باشد (فرصت جذب کاربران ناراضی).
+2. برعکس، به عنوان منتقد سخت‌گیر توضیح بده چرا ممکن است تحلیل خوش‌بینانه ما غلط باشد و رقیب برنده شود.
+3. بر اساس این دو نگاه متضاد، ۳ دادهٔ عینی معرفی کن که باید همین هفته از بازار جمع کنیم تا واقعیت مشخص شود.`,
+            en: `Run an Adversarial Market Review on this competitive scenario:
 
-Transcript:
-"""
-{{transcript}}
-"""
+- Competitor Move: {{competitor}}
+- Conflicting Signals: {{evidence}}
 
-Extract:
-1. Underlying Job-to-be-Done
-2. Current workaround and measurable cost
-3. Switching anxiety or habit friction
-4. Exact supporting quote
-5. Open gaps to probe in the next interview.`,
+1. Argue the bull case for why this opens an opportunity for us.
+2. Argue the strict counter-case for why our optimistic thesis could be wrong.
+3. Identify 3 concrete market signals we must measure this week to resolve the contradiction.`,
           },
         },
       },
@@ -516,86 +552,135 @@ Extract:
         id: "lesson-06",
         number: 6,
         module: {
-          fa: "هفته دوم: کشف محصول، مصاحبه و تحلیل رفتار مشتری",
-          en: "Week 2: Discovery, Customer Interviews & Behavioral Analysis",
+          fa: "هفته دوم: بازار، تحقیقات کاربری و پیش‌بینی رفتار مشتری",
+          en: "Week 2: Market Intelligence, User Research & Predictive ML",
         },
         title: {
-          fa: "جلسه ۶: تحلیل دسته‌ای فیدبک‌ها، تیکت‌های پشتیبانی و نظرات کاربران",
-          en: "Lesson 6: Clustering Support Tickets, Reviews & Voice of Customer",
+          fa: "جلسه ۶: تحقیقات کاربری با هوش مصنوعی و سنتز داده‌های کیفی",
+          en: "Lesson 6: AI-Powered User Research & Qualitative Synthesis",
         },
         summary: {
-          fa: "تبدیل صدها تیکت و پیام پراکنده به دسته‌بندی موضوعی، شدت اثر و فرصت محصولی.",
-          en: "Turning hundreds of support tickets and user reviews into actionable themes and severity scores.",
+          fa: "حل مشکل سرعت و مقیاس در تحقیقات کیفی مشتری با AI، بدون جایگزین کردن مصاحبهٔ مستقیم با کاربران واقعی.",
+          en: "Accelerating qualitative synthesis with AI while keeping real human user interviews at the core of discovery.",
         },
         type: "hybrid",
-        durationMinutes: 30,
+        durationMinutes: 6,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-06.mp4",
         textContent: {
-          fa: `### پایپ‌لاین عملی VoC (صدای مشتری)
-1. خروجی CSV تیکت‌ها یا نظرات ۳۰ روز اخیر را بگیرید و ستون‌های هویتی (تلفن، نام، ایمیل) را حذف کنید.
-2. ابتدا ۵۰ نمونه را به مدل بدهید تا **تاکسونومی تگ‌ها (Tag Taxonomy)** را پیشنهاد دهد و خودتان تاییدش کنید.
-3. سپس دسته‌های ۵۰تایی را با همان تگ‌های ثابت برچسب‌گذاری کنید تا درصد تکرار واقعی هر درد مشخص شود.`,
-          en: `### Practical VoC Pipeline
-1. Export the last 30 days of tickets/reviews and strip all PII.
-2. Sample 50 items first so the LLM proposes a fixed **Tag Taxonomy** that you approve.
-3. Classify batches against that locked taxonomy to quantify real problem frequency.`,
+          fa: `### چرا مدیران محصول در تحقیقات سریع مشتری گیر می‌کنند؟
+جمع‌آوری نقطه‌داده‌های کیفی (یادداشت‌های مصاحبه، بازخوردها، تست‌های کاربری) زمان‌بر است و معمولاً به خاطر فشار اسپرینت‌ها نصفه‌کاره می‌ماند.
+
+#### قانون طلایی این جلسه
+- هوش مصنوعی برای **خوشه‌بندی سریع، کشف الگوها و استخراج نقل‌قول‌های پرتکرار** فوق‌العاده است.
+- اما هوش مصنوعی **هرگز جایگزین «مصاحبه با کاربران واقعی» نمی‌شود**؛ داده‌های مصنوعی (Synthetic Users) فقط مکمل آماده شدن راهنمای مصاحبه هستند، نه جایگزین حقیقت رفتار مشتری.`,
+          en: `### Breaking the Qualitative Research Bottleneck
+PMs often skip synthesis under sprint pressure. AI turns raw qualitative notes into structured themes in minutes—yet it must **complement, never replace, interviews with real users**.`,
         },
         attachments: [],
+        interactive: {
+          kind: "prompt-lab",
+          title: {
+            fa: "آزمایشگاه سنتز یادداشت‌های مصاحبه واقعی",
+            en: "Real User Interview Synthesis Lab",
+          },
+          description: {
+            fa: "یادداشت خام یک یا چند مصاحبهٔ واقعی (بدون اطلاعات هویتی) را وارد کنید تا شواهد رفتاری و موانع استخراج شوند.",
+            en: "Paste anonymized interview notes to extract behaviors, workarounds, and verbatim quotes.",
+          },
+          fields: [
+            {
+              id: "segment",
+              label: { fa: "گروه کاربر مصاحبه‌شده", en: "User Segment" },
+              placeholder: { fa: "مثلاً مدیران منابع انسانی شرکت‌های ۲۰ تا ۵۰ نفره", en: "e.g., HR leads at 20-50 person companies" },
+            },
+            {
+              id: "notes",
+              label: { fa: "خلاصه یا متن خام مصاحبه", en: "Anonymized Transcript / Notes" },
+              placeholder: { fa: "گفت هر ماه موقع محاسبه اضافه‌کاری، ۲ روز کامل اکسل‌ها را دستی تطبیق می‌دهد چون از خطای فرمول سیستم قبلی می‌ترسد...", en: "Spends 2 days every month manually auditing overtime spreadsheets due to distrust of prior software..." },
+              multiline: true,
+            },
+          ],
+          template: {
+            fa: `به عنوان پژوهشگر UX، متن مصاحبه با «{{segment}}» را فقط بر اساس شواهد زیر تحلیل کن و هیچ حدس غیرمستندی اضافه نکن:
+
+"""
+{{notes}}
+"""
+
+خروجی را در ۴ بخش دقیق بده:
+1. رفتار واقعی گذشته (نه قول آینده)
+2. راه‌حل دستی فعلی (Workaround) و هزینهٔ زمان/پول آن
+3. ترس یا مانع تغییر به ابزار جدید
+4. سوالی که اگر دوباره با این کاربر صحبت کنیم حتماً باید بپرسیم.`,
+            en: `As a UX researcher, synthesize this interview with "{{segment}}" strictly from the text below (no invented claims):
+
+"""
+{{notes}}
+"""
+
+Return:
+1. Observed past behavior
+2. Current manual workaround & time/cost
+3. Switching anxiety or trust blocker
+4. Follow-up question to probe in the next real user call.`,
+          },
+        },
       },
       {
         id: "lesson-07",
         number: 7,
         module: {
-          fa: "هفته دوم: کشف محصول، مصاحبه و تحلیل رفتار مشتری",
-          en: "Week 2: Discovery, Customer Interviews & Behavioral Analysis",
+          fa: "هفته دوم: بازار، تحقیقات کاربری و پیش‌بینی رفتار مشتری",
+          en: "Week 2: Market Intelligence, User Research & Predictive ML",
         },
         title: {
-          fa: "جلسه ۷: تحلیل داده‌های قیف و کشف دلایل ریزش و نگهداشت (Retention)",
-          en: "Lesson 7: Funnel Diagnostics & AI-Assisted Retention Analysis",
+          fa: "جلسه ۷: پیش‌بینی رفتار مشتری و ریزش کاربران با یادگیری ماشین (ML)",
+          en: "Lesson 7: Predicting Customer Behavior & Churn with Machine Learning",
         },
         summary: {
-          fa: "چطور آمارهای قیف و کوهورت را بدون اشتباه ریاضی با AI تفسیر کنیم و فرضیه نگهداشت بسازیم.",
-          en: "Interpreting funnel drop-offs and cohort curves with AI without math mistakes.",
+          fa: "خروج از بن‌بست مدیریت واکنشی، مطالعهٔ موردی IMVU در پیش‌بینی لحظه‌ای ریزش و هم‌راستایی تیم‌های فروش و مهندسی با نقشه راه داده-محور.",
+          en: "Escaping reactive management, the IMVU live-data churn prediction case study, and aligning Sales, Engineering, and Marketing around predictive insights.",
         },
         type: "hybrid",
-        durationMinutes: 36,
+        durationMinutes: 7,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-07.mp4",
         textContent: {
-          fa: `### اصل مهم در تحلیل داده با LLM
-- محاسبات عددی و کوئری SQL/پایتون را با ابزار تحلیلی یا کد اجرا کنید، و از LLM برای **تولید کوئری** و **تفسیر الگوها** استفاده کنید.
-- همیشه افت تبدیل را به **دو گروه کاربر** (کاربران برگشتی vs رهاکرده) تقسیم کنید و ببینید در ۴۸ ساعت اول چه تفاوتی دارند.`,
-          en: `### Data Analysis Principle with LLMs
-- Let SQL/Python execute exact aggregations; use the LLM to **generate queries** and **formulate behavioral hypotheses**.
-- Contrast retained vs. churned cohorts in their first 48 hours to spot the true Aha Moment.`,
+          fa: `### خروج از «بن‌بست مدیریت واکنشی»
+صبر کردن تا وقتی کاربر اشتراکش را لغو کند یعنی **خیلی دیر شده است**. با استفاده از مدل‌های یادگیری ماشین روی داده‌های زندهٔ رفتار کاربر (مانند مطالعهٔ موردی شبکهٔ **IMVU**)، می‌توان سیگنال‌های اولیهٔ ریزش را قبل از خروج کامل شناسایی کرد.
+
+#### اشتراک‌گذاری نقشه راه با ذی‌نفعان داخلی
+نتایج پیش‌بینی ML زمانی ارزش تجاری می‌سازند که مدیر محصول آن را به زبان قابل اقدام با **فروش (Sales)**، **مهندسی (Engineering)** و **بازاریابی (Marketing)** به اشتراک بگذارد.`,
+          en: `### Escaping Reactive Management
+Waiting until a user cancels is too late. As illustrated by **IMVU's live ML churn prediction**, behavioral signals can trigger proactive retention before churn occurs—provided PMs align Sales, Engineering, and Marketing on the action plan.`,
         },
         attachments: [],
         interactive: {
           kind: "worksheet",
           title: {
-            fa: "کاربرگ تشخیص ریزش و لحظه ارزش (Aha Moment)",
-            en: "Retention & Aha-Moment Diagnostic Worksheet",
+            fa: "کاربرگ پیش‌بینی پیش‌دستانهٔ ریزش (Proactive Churn Canvas)",
+            en: "Proactive Churn Prediction & Alignment Worksheet",
           },
           description: {
-            fa: "این بوم را برای محصول خودتان پر کنید و ذخیره نمایید تا در جلسه منتورشیپ بررسی کنیم.",
-            en: "Complete this diagnostic for your product and save it for your mentorship review.",
+            fa: "سیگنال زودهنگام ریزش و اقدام مشترک تیم‌ها را برای محصول خود تعریف و ذخیره کنید.",
+            en: "Map early churn signals and cross-functional interventions for your product.",
           },
           fields: [
             {
-              id: "dropoff",
-              label: { fa: "بزرگ‌ترین نقطه ریزش فعلی در قیف کجاست؟ (با عدد)", en: "Biggest Funnel Drop-Off (with %)" },
-              placeholder: { fa: "مثلاً ۶۲٪ کاربران بعد از ثبت‌نام، اولین پروژه را نمی‌سازند", en: "e.g., 62% of signups never create their first project" },
+              id: "early_signal",
+              label: { fa: "سیگنال پیش‌نگر ریزش (قبل از لغو اشتراک)", en: "Leading Churn Signal (before cancellation)" },
+              placeholder: { fa: "مثلاً افت ۵۰٪ ساخت پروژه در هفته دوم یا عدم دعوت هم‌تیمی در ۷ روز اول", en: "e.g., 50% drop in project creation in Week 2 or zero teammate invites in 7 days" },
             },
             {
-              id: "aha",
-              label: { fa: "کاربرانی که می‌مانند در ۲۴ ساعت اول چه کار مشترکی انجام داده‌اند؟", en: "Shared Action of Retained Users (first 24h)" },
-              placeholder: { fa: "مثلاً حداقل یک هم‌تیمی دعوت کرده و ۲ تسک ثبت کرده‌اند", en: "e.g., Invited at least 1 teammate and logged 2 tasks" },
+              id: "intervention",
+              label: { fa: "اقدام پیش‌دستانه محصول/مارکتینگ هنگام مشاهده این سیگنال", en: "Proactive Product / Marketing Intervention" },
+              placeholder: { fa: "مثلاً نمایش راهنمای آماده در محصول + ایمیل/پیام شخصی تیم موفقیت مشتری", en: "e.g., Trigger in-app quick-start template + proactive Customer Success check-in" },
             },
             {
-              id: "experiment",
-              label: { fa: "کم‌هزینه‌ترین آزمایش این هفته برای هدایت کاربر به آن نقطه", en: "Cheapest Experiment This Week" },
-              placeholder: { fa: "مثلاً جایگزینی صفحه خالی با یک تمپلیت آمادهٔ ۱-کلیکی هنگام ورود", en: "e.g., Replace empty state with a 1-click starter template" },
+              id: "stakeholders",
+              label: { fa: "نقش مهندسی، فروش و بازاریابی در این جریان", en: "How Engineering, Sales & Marketing Align" },
+              placeholder: { fa: "مهندسی ایونت‌ها را می‌سازد، مارکتینگ ایمیل رفتاری می‌فرستد و فروش اکانت‌های سازمانی را پیگیری می‌کند", en: "Engineering emits behavioral events, Marketing triggers lifecycle nudges, Sales contacts enterprise accounts" },
               rows: 3,
             },
           ],
@@ -605,193 +690,269 @@ Extract:
         id: "lesson-08",
         number: 8,
         module: {
-          fa: "هفته دوم: کشف محصول، مصاحبه و تحلیل رفتار مشتری",
-          en: "Week 2: Discovery, Customer Interviews & Behavioral Analysis",
+          fa: "هفته دوم: بازار، تحقیقات کاربری و پیش‌بینی رفتار مشتری",
+          en: "Week 2: Market Intelligence, User Research & Predictive ML",
         },
         title: {
-          fa: "جلسه ۸: طراحی جریان کاربری هوشمند (AI UX) و شخصی‌سازی تجربه",
-          en: "Lesson 8: Designing AI-Native UX & Meaningful Personalization",
+          fa: "جلسه ۸: قیف فرصت‌های هوش مصنوعی و استراتژی توقف پروژه‌های ناموفق",
+          en: "Lesson 8: The AI Opportunity Funnel & Portfolio Stop-Loss Strategy",
         },
         summary: {
-          fa: "چرا چت‌بات همیشه بهترین رابط کاربری نیست؟ الگوهای UX موفق مثل Copilot، Suggestion و Zero-State هوشمند.",
-          en: "Why a chatbot is rarely the best UI—proven AI UX patterns like inline suggestions and smart defaults.",
+          fa: "حرکت فراتر از بهینه‌سازی‌های جزئی، رهایی از تعهدات بوروکراتیک، تخصیص نخبگان به نوآوری و هنر متوقف کردن پروژه‌های بی‌بازده.",
+          en: "Moving beyond local optimization, freeing resources from legacy commitments, and rewarding fast stops on failing AI bets.",
         },
         type: "hybrid",
-        durationMinutes: 29,
+        durationMinutes: 10,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-08.mp4",
         textContent: {
-          fa: `### ۴ الگوی UX هوشمند که از چت‌بات بهتر کار می‌کنند
-1. **Smart Defaults:** پر کردن خودکار فرم‌ها و پیشنهاد اولیه به جای صفحه سفید.
-2. **Inline Copilot:** دکمه‌های زمینه-محور کنار کار واقعی کاربر (خلاصه‌سازی، اصلاح لحن، تشخیص خطا).
-3. **Human-in-the-Loop Preview:** نمایش پیش‌نمایش شفاف با امکان تایید/ویرایش یک‌کلیکی.
-4. **Graceful Degradation:** زمانی که مدل مطمئن نیست، نشان دادن میزان اطمینان یا بازگشت به حالت دستی.`,
-          en: `### 4 AI UX Patterns That Outperform Generic Chatbots
-1. **Smart Defaults:** Pre-fill forms and eliminate blank-canvas paralysis.
-2. **Inline Copilot:** Contextual actions right inside the user's workflow.
-3. **Human-in-the-Loop Preview:** Easy accept / edit / reject controls.
-4. **Graceful Degradation:** Clear uncertainty cues and fast manual fallback.`,
+          fa: `### فراتر از بهینه‌سازی جزئی
+مقاومت در برابر وضع موجود نیازمند یک **قیف فرصت ساختاریافته** است. سه اهرم برای اینکه ابتکارهای واقعی AI زیر کارهای روزمره له نشوند:
+1. **حذف تعهدات (Kill Legacy Commitments):** رهایی تیم از بوروکراسی و پروژه‌های کم‌ارزش سنتی.
+2. **تخصیص نخبگان:** قرار دادن بهترین استعدادها روی فرصت‌های نوآورانه به‌جای نگهداری صرف.
+3. **تامین منابع صبورانه:** بودجهٔ کافی برای کشف بدون فشار بازگشت سرمایهٔ فوری (ROI روز اول).
+
+> **استراتژی اقتصادی برتر:** پاداش دادن به **توقف به موقع پروژه‌های ناامیدکننده** بسیار سودآورتر از ادامهٔ مصنوعی پروژه‌های شکست‌خورده است.`,
+          en: `### Beyond Incremental Optimization
+Build an AI opportunity funnel using 3 levers:
+1. **Eliminate legacy commitments** that trap teams in bureaucracy.
+2. **Assign top talent** to breakthrough discovery.
+3. **Ring-fence exploration budget** without premature short-term ROI pressure.
+
+> **Superior Economic Strategy:** Reward teams for shutting down unpromising AI experiments early.`,
         },
         attachments: [],
+        interactive: {
+          kind: "checklist",
+          title: {
+            fa: "چک‌لیست بازبینی قیف فرصت‌های هوش مصنوعی سازمان",
+            en: "AI Opportunity Funnel Audit Checklist",
+          },
+          description: {
+            fa: "این ۴ معیار را روی ایده‌ها و پروژه‌های فعلی تیم خود بررسی کنید.",
+            en: "Audit your current AI backlog against these 4 portfolio discipline gates.",
+          },
+          items: [
+            {
+              id: "opp-1",
+              label: { fa: "حداقل یک کار کم‌بازده یا تعهد قدیمی برای آزادسازی زمان تیم متوقف شده است", en: "At least one low-value legacy task/commitment was retired to free capacity" },
+            },
+            {
+              id: "opp-2",
+              label: { fa: "برای پروژهٔ جدید AI معیار «توقف زودهنگام (Kill Criteria)» قبل از شروع نوشته شده است", en: "Clear early Kill Criteria are defined before scaling the experiment" },
+            },
+            {
+              id: "opp-3",
+              label: { fa: "بین «بهینه‌سازی وضع موجود» و «ایجاد ارزش جدید با AI» تفکیک شفاف وجود دارد", en: "Distinction made between incremental optimization and net-new AI value" },
+            },
+            {
+              id: "opp-4",
+              label: { fa: "تیم کشف بدون فشار فروش فوری در هفته اول، فضای تست فرضیه دارد", en: "Discovery team has protected runway to test hypotheses cleanly" },
+            },
+          ],
+        },
       },
       {
         id: "lesson-09",
         number: 9,
         module: {
-          fa: "هفته سوم: نگارش PRD، یوزراستوری و اتوماسیون فرآیندها",
-          en: "Week 3: PRD Authoring, User Stories & PM Workflow Automation",
+          fa: "هفته سوم: مستندسازی، اولویت‌بندی و کاهش ریسک",
+          en: "Week 3: Feature Specs, PRD Masterclass, Prioritization & De-Risking",
         },
         title: {
-          fa: "جلسه ۹: تبدیل ایده و شواهد کشف به PRD استاندارد در کمتر از ۱ ساعت",
-          en: "Lesson 9: Turning Discovery Evidence into a Crisp PRD in Under 1 Hour",
+          fa: "جلسه ۹: سفر یک ویژگی محصول؛ از چشم‌انداز تا معیارهای پذیرش",
+          en: "Lesson 9: The Journey of a Product Feature & Acceptance Criteria",
         },
         summary: {
-          fa: "ساخت پیش‌نویس PRD که مشکل، اهداف، خط قرمزهای اسکوپ (Non-Goals) و سنجه‌های موفقیت را شفاف کند.",
-          en: "Drafting a complete PRD covering problem framing, non-goals, edge cases, and success metrics.",
+          fa: "چگونه یک ایده از قیف چشم‌انداز عبور می‌کند، به معیارهای پذیرش قابل آزمایش (Accept/Reject) تبدیل می‌شود و وارد چرخهٔ رشد می‌گردد.",
+          en: "Moving a feature from high-level vision through measurable pass/fail Acceptance Criteria into post-launch iteration.",
         },
         type: "hybrid",
-        durationMinutes: 38,
+        durationMinutes: 7,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-09.mp4",
         textContent: {
-          fa: `### راز PRD خوب با کمک AI
-بزرگ‌ترین اشتباه این است که از AI بخواهید «یک PRD بنویسد» بدون اینکه **Out of Scope (آنچه نمی‌سازیم)** و **Success Metrics (سنجه شکست و موفقیت)** را تعیین کنید. همیشه از مدل بخواهید در انتهای PRD، **۱۰ سناریوی خرابی و لبهٔ مرزی (Edge Cases)** را خودش استخراج کند.`,
-          en: `### Secret to High-Signal AI-Drafted PRDs
-Never generate a PRD without defining **Non-Goals (Out of Scope)** and **Measurable Success Criteria**. Always ask the model to propose **10 failure modes & edge cases** before engineering review.`,
+          fa: `### معیارهای پذیرش (Acceptance Criteria) چه ویژگی‌ای دارند؟
+معیارهای پذیرش یعنی **حداقل الزامات قابل اندازه‌گیری و آزمایش** که به صورت شفاف به شکل **قبول یا رد (Pass / Fail)** بیان می‌شوند.
+
+#### چرخه کامل سفر ویژگی
+1. **چشم‌انداز و فیلتر اولیه:** آیا ایده واقعاً به هدف محصول می‌خورد؟
+2. **طراحی جریان و رفع ابهام:** مشخص کردن رفتار دقیق در حالت عادی و خطا.
+3. **نوشتن معیار پذیرش قابل تست:** شرط‌هایی که تیم فنی و QA بدون حدس و گمان تست کنند.
+4. **رشد و یادگیری پس از عرضه:** رصد رفتار واقعی و بهبود مستمر.`,
+          en: `### Writing Testable Acceptance Criteria
+Acceptance criteria define the **minimum measurable, verifiable requirements** expressed strictly as **Pass / Fail** conditions—turning vague vision into clean execution and continuous post-launch learning.`,
         },
         attachments: [],
         interactive: {
-          kind: "prompt-lab",
+          kind: "worksheet",
           title: {
-            fa: "آزمایشگاه نگارش سریع PRD",
-            en: "Rapid PRD Generator Prompt Lab",
+            fa: "کاربرگ تعریف سفر ویژگی و معیارهای پذیرش (Pass/Fail)",
+            en: "Feature Journey & Testable Acceptance Criteria Builder",
           },
           description: {
-            fa: "ورودی‌های فیچر جدید خود را وارد کنید تا پرامپت ساخت PRD همراه با Edge Caseها آماده شود.",
-            en: "Enter your feature brief to generate an engineering-ready PRD prompt with edge cases.",
+            fa: "یک ویژگی جدید را با معیارهای پذیرش عینی (قابل قبول/رد) مستند و ذخیره کنید.",
+            en: "Draft measurable Pass/Fail acceptance criteria for one upcoming feature.",
           },
           fields: [
             {
-              id: "problem",
-              label: { fa: "مسئله کاربر و شواهد کشف", en: "User Problem & Discovery Evidence" },
-              placeholder: { fa: "کاربران هنگام پرداخت اقساطی نمی‌دانند سقف اعتبارشان چقدر است...", en: "Buyers at checkout drop off when installment eligibility isn't visible..." },
-              multiline: true,
+              id: "feature_goal",
+              label: { fa: "نام ویژگی و نتیجهٔ مورد انتظار برای کاربر", en: "Feature Name & Expected User Outcome" },
+              placeholder: { fa: "مثلاً خلاصه‌سازی هوشمند کامنت‌های محصول برای تصمیم‌گیری سریع‌تر خریدار", en: "e.g., AI review summary helping shoppers decide faster" },
             },
             {
-              id: "metric",
-              label: { fa: "سنجه هدف (Success Metric)", en: "Target Success Metric" },
-              placeholder: { fa: "افزایش نرخ تکمیل پرداخت سبد از ۴۸٪ به ۵۸٪ طی ۴ هفته", en: "Increase checkout completion from 48% to 58% within 4 weeks" },
+              id: "ac_pass",
+              label: { fa: "۲ شرط پذیرش قابل تست (Given / When / Then)", en: "2 Testable Acceptance Criteria (Pass/Fail)" },
+              placeholder: { fa: "۱) اگر محصول بالای ۱۰ نظر دارد، خلاصه زیر ۲ ثانیه نمایش داده شود. ۲) اگر خطای API رخ داد، صفحه نظرات عادی بدون اخلال باز بماند.", en: "1) Given >=10 reviews, summary renders in <2s. 2) On AI failure, standard reviews remain accessible with zero error block." },
+              rows: 3,
             },
             {
-              id: "nongoals",
-              label: { fa: "موارد خارج از اسکوپ نسخه اول (Non-Goals)", en: "Explicit Non-Goals for V1" },
-              placeholder: { fa: "عدم تغییر طراحی سبد خرید و عدم اتصال به اعتبارسنجی بانک جدید در V1", en: "No full cart redesign and no new credit-bureau integration in V1" },
+              id: "growth_loop",
+              label: { fa: "سنجهٔ رصد پس از عرضه", en: "Post-Launch Learning Metric" },
+              placeholder: { fa: "مثلاً مقایسهٔ نرخ افزودن به سبد بین صفحاتی که خلاصه دیده‌اند با گروه کنترل", en: "e.g., Add-to-cart conversion lift vs. control group" },
             },
           ],
-          template: {
-            fa: `به عنوان مدیر محصول ارشد، بر اساس اطلاعات زیر یک PRD فشرده و اجرایی (حداکثر ۲ صفحه) بنویس:
-
-- مسئله و شواهد: {{problem}}
-- سنجه موفقیت: {{metric}}
-- خارج از محدوده نسخه اول (Non-Goals): {{nongoals}}
-
-ساختار خروجی:
-1. Problem Statement & Why Now
-2. Target User & Core Flow (قدم به قدم)
-3. Functional Requirements (با اولویت Must / Should)
-4. Non-Goals (تاکید مجدد روی آنچه فعلاً ساخته نمی‌شود)
-5. Edge Cases & Failure States (حداقل ۸ سناریوی خطا، اینترنت کند، داده ناقص و...)
-6. Analytics Events (دقیقاً چه ایونت‌هایی باید لاگ شوند)`,
-            en: `Act as a Staff Product Manager. Draft a concise, execution-ready PRD (max 2 pages) from:
-
-- Problem & Evidence: {{problem}}
-- Success Metric: {{metric}}
-- Explicit Non-Goals (V1): {{nongoals}}
-
-Include:
-1. Problem Statement & Why Now
-2. Core User Flow (step-by-step)
-3. Functional Requirements (Must vs Should)
-4. Non-Goals
-5. Edge Cases & Failure Modes (at least 8 scenarios)
-6. Exact Tracking Events needed to measure the target metric.`,
-          },
         },
       },
       {
         id: "lesson-10",
         number: 10,
         module: {
-          fa: "هفته سوم: نگارش PRD، یوزراستوری و اتوماسیون فرآیندها",
-          en: "Week 3: PRD Authoring, User Stories & PM Workflow Automation",
+          fa: "هفته سوم: مستندسازی، اولویت‌بندی و کاهش ریسک",
+          en: "Week 3: Feature Specs, PRD Masterclass, Prioritization & De-Risking",
         },
         title: {
-          fa: "جلسه ۱۰: شکستن PRD به اپیک، یوزراستوری و Acceptance Criteria دقیق",
-          en: "Lesson 10: Breaking PRDs into Epics, User Stories & Acceptance Criteria",
+          fa: "جلسه ۱۰: مسترکلاس PRD هوش مصنوعی و معیارهای نیابتی (Proxy Metrics)",
+          en: "Lesson 10: AI PRD Masterclass & Proxy Evaluation Metrics",
         },
         summary: {
-          fa: "تولید تسک‌های قابل تحویل برای تیم فنی و QA با فرمت Given / When / Then.",
-          en: "Generating developer- and QA-ready tickets using Given / When / Then acceptance criteria.",
+          fa: "نقش PRD در هم‌راستایی ذی‌نفعان، تعریف معیارهای نیابتی AI (دقت، صحت، بازیابی) و تقسیم کار هوشمند بین مدل زبانی و مدیر محصول.",
+          en: "Aligning stakeholders via PRDs, defining AI proxy metrics (Accuracy, Precision, Recall), and splitting drafting vs. critical judgment between AI and the PM.",
         },
         type: "hybrid",
-        durationMinutes: 31,
+        durationMinutes: 8,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-10.mp4",
         textContent: {
-          fa: `### تبدیل PRD به تسک‌های قابل توسعه
-از هوش مصنوعی بخواهید هر یوزراستوری را این‌گونه بنویسد:
-- **Vertical Slice:** هر تیکت ارزش مستقل قابل تست تحویل دهد (نه «تیکت دیتابیس» و «تیکت UI» جداگانه بدون خروجی).
-- **Acceptance Criteria (Given / When / Then):** سناریوی موفق، سناریوی خطا و دسترسی کاربری را شفاف کند.`,
-          en: `### Slicing PRDs into Deliverable Tickets
-Instruct AI to structure stories as **vertical slices** with explicit **Given / When / Then** acceptance criteria covering happy paths, error states, and permissions.`,
+          fa: `### تقسیم کار حرفه‌ای در نگارش PRD
+- **سهم هوش مصنوعی:** تولید پیش‌نویس، ایده‌پردازی اولیه و قالب‌بندی مستندات.
+- **سهم مدیر محصول:** **ارزیابی انتقادی، هم‌راستایی استراتژیک با KPIها و صیقل نهایی**.
+
+#### معیارهای نیابتی هوش مصنوعی (AI Proxy Metrics)
+در PRD محصولات هوشمند، علاوه بر KPI کسب‌وکار، شاخص‌های پایه الگوریتم مثل **دقت (Accuracy)**، **صحت (Precision)** و **بازیابی (Recall)** نیز باید مشخص شوند و نقشه راه برای هم‌راستایی ذی‌نفعان به اشتراک گذاشته شود.`,
+          en: `### Smart Division of Labor in PRD Writing
+- **AI owns:** First drafts, brainstorming edge cases, formatting structure.
+- **PM owns:** Critical evaluation, strategic alignment with KPIs, and final sign-off.
+
+#### AI Proxy Metrics in Your PRD
+Pair business KPIs with model-level evaluation metrics (**Accuracy, Precision, Recall**) so Engineering and Product align on what "good" looks like.`,
         },
         attachments: [],
+        interactive: {
+          kind: "prompt-lab",
+          title: {
+            fa: "آزمایشگاه مسترکلاس PRD هوش مصنوعی (همراه با Proxy Metrics)",
+            en: "AI PRD & Proxy Metrics Generator Lab",
+          },
+          description: {
+            fa: "اطلاعات فیچر هوشمند خود را وارد کنید تا پرامپت ساخت PRD همراه با معیارهای نیابتی و خط قرمزها آماده شود.",
+            en: "Generate a tailored AI PRD prompt combining business KPIs with Accuracy/Precision/Recall targets.",
+          },
+          fields: [
+            {
+              id: "feature",
+              label: { fa: "توضیح فیچر و مسئله کاربر", en: "Feature Scope & User Problem" },
+              placeholder: { fa: "تشخیص خودکار فاکتورهای تکراری یا مشکوک در پنل حسابداری شرکت‌ها", en: "Automated duplicate/suspicious invoice flagging in B2B accounting dashboard" },
+              multiline: true,
+            },
+            {
+              id: "kpi",
+              label: { fa: "KPI تجاری و معیار نیابتی AI (Precision / Recall)", en: "Business KPI & AI Proxy Metric Target" },
+              placeholder: { fa: "کاهش ۴۰٪ زمان بررسی حسابدار؛ اولویت با Recall بالای ۹۸٪ تا فاکتور مشکوک جا نماند", en: "Cut auditor review time 40%; prioritize >98% Recall so risky invoices aren't missed" },
+            },
+            {
+              id: "nongoals",
+              label: { fa: "موارد خارج از اسکوپ (Non-Goals)", en: "Explicit Non-Goals" },
+              placeholder: { fa: "پرداخت خودکار یا رد کردن فاکتور بدون تایید حسابدار انجام نشود", en: "No automated rejection or payout without human accountant approval" },
+            },
+          ],
+          template: {
+            fa: `به عنوان مدیر محصول ارشد، یک پیش‌نویس PRD ساختاریافته برای هم‌راستایی تیم فنی، طراحی و ذی‌نفعان بنویس:
+
+- فیچر و مسئله: {{feature}}
+- KPI تجاری و معیار نیابتی AI: {{kpi}}
+- خارج از محدوده (Non-Goals): {{nongoals}}
+
+بخش‌های خروجی:
+1. Problem & Strategic Alignment
+2. User Flow & Human-in-the-Loop Control
+3. Business KPI vs. AI Proxy Metrics (Accuracy / Precision / Recall)
+4. Acceptance Criteria (Pass/Fail) & Edge Cases
+5. نکاتی که مدیر محصول باید شخصاً قبل از تایید نهایی نقد و بررسی کند.`,
+            en: `Act as a Staff PM. Draft an alignment-ready AI PRD from:
+
+- Feature & Problem: {{feature}}
+- Business KPI & AI Proxy Targets: {{kpi}}
+- Non-Goals: {{nongoals}}
+
+Include:
+1. Problem & Strategic Alignment
+2. User Flow & Human-in-the-Loop Controls
+3. Business KPI vs. AI Proxy Metrics (Accuracy / Precision / Recall)
+4. Pass/Fail Acceptance Criteria & Failure Modes
+5. Critical Review Questions for the PM to validate before engineering kickoff.`,
+          },
+        },
       },
       {
         id: "lesson-11",
         number: 11,
         module: {
-          fa: "هفته سوم: نگارش PRD، یوزراستوری و اتوماسیون فرآیندها",
-          en: "Week 3: PRD Authoring, User Stories & PM Workflow Automation",
+          fa: "هفته سوم: مستندسازی، اولویت‌بندی و کاهش ریسک",
+          en: "Week 3: Feature Specs, PRD Masterclass, Prioritization & De-Risking",
         },
         title: {
-          fa: "جلسه ۱۱: اولویت‌بندی بک‌لاگ و بهینه‌سازی امتیازدهی RICE با AI",
-          en: "Lesson 11: Backlog Prioritization & AI-Assisted RICE Scoring",
+          fa: "جلسه ۱۱: اولویت‌بندی (ICE و RICE) و هم‌راستایی نقشه راه با AI",
+          en: "Lesson 11: AI Product Prioritization (ICE & RICE) & Roadmap Alignment",
         },
         summary: {
-          fa: "استفاده از AI برای تخمین فرض‌های Reach/Impact و به چالش کشیدن امتیازهای خوش‌بینانه.",
-          en: "Using AI to stress-test optimistic Reach/Impact estimates and combine them with the RICE calculator.",
+          fa: "محاسبهٔ عملی جدول ICE و فرمول استاندارد RICE، تحلیل سناریو و تنظیم لحظه‌ای اولویت‌ها بر اساس داده‌های واقعی.",
+          en: "Scoring initiatives with ICE and standard RICE `(R × I × C) / E`, plus dynamic AI-assisted prioritization across user insights.",
         },
         type: "hybrid",
-        durationMinutes: 27,
+        durationMinutes: 9,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-11.mp4",
         textContent: {
-          fa: `### ترکیب AI با ماشین‌حساب RICE
-هوش مصنوعی نباید جای فرمول تصمیم‌گیری شما را بگیرد؛ بلکه باید **Confidence (میزان اطمینان)** امتیازهای شما را به چالش بکشد!
-برای هر آیتم بک‌لاگ از مدل بپرسید: «اگر فرض Impact ما غلط از آب دربیاید، دلیلش چیست؟» و سپس اعداد واقعی را داخل ابزار تعاملی RICE سایت وارد کنید.`,
-          en: `### Combining AI with the RICE Calculator
-Use AI to stress-test your **Confidence** score by asking "what evidence would invalidate this Impact rating?", then score your items in the interactive RICE tool.`,
+          fa: `### مدل‌های اولویت‌بندی در این جلسه
+1. **مدل سریع ICE (Impact × Confidence × Ease):** مانند مقایسهٔ سه ایدهٔ ویدیو (تب جامعه با امتیاز ۱۱۲، جریان ثبت ۷۵ و پی‌پال ۴۰) برای انتخاب منطقی‌ترین نقطهٔ شروع.
+2. **فرمول استاندارد RICE:**
+   (Reach × Impact × Confidence) / Effort
+3. **قابلیت‌های هم‌راستایی با کمک AI:** تحلیل سناریو برای چالش‌ها، یکپارچه‌سازی بینش کاربران و تنظیم لحظه‌ای اولویت‌ها بر اساس داده.`,
+          en: `### Prioritization Frameworks Covered
+1. **ICE (Impact × Confidence × Ease):** Quick triage across competing ideas (e.g., Community Tab 112 vs. Onboarding Flow 75 vs. PayPal 40).
+2. **Standard RICE:** (Reach × Impact × Confidence) / Effort.
+3. **AI Alignment Capabilities:** Scenario stress-testing, unifying qualitative user insights, and updating priorities dynamically as new telemetry arrives.`,
         },
         attachments: [],
         interactive: {
           kind: "custom-embed",
-          widgetId: "rice-bridge",
+          widgetId: "ice-rice-lab",
           title: {
-            fa: "تمرین عملی با ابزار تعاملی RICE مدیرعامل کوچک",
-            en: "Hands-On Practice with TheMiniCEO RICE Calculator",
+            fa: "آزمایشگاه کدزده‌شده و تعاملی: ماشین‌حساب ICE و RICE",
+            en: "Custom Interactive Lab: Dual ICE & RICE Prioritizer",
           },
           description: {
-            fa: "۵ آیتم بک‌لاگ محصول خود را در ماشین‌حساب تعاملی RICE رتبه‌بندی کنید و سپس چک‌لیست زیر را تیک بزنید.",
-            en: "Score 5 backlog items in the interactive RICE tool, then check off your audit steps below.",
+            fa: "ایده‌های نقشه راه خودتان را مستقیم اینجا وارد کنید تا امتیازهای ICE و RICE هم‌زمان محاسبه و مرتب شوند و در پروفایل شما ذخیره گردند.",
+            en: "Score and rank your roadmap candidates right here using both ICE and RICE, saved directly to your course profile.",
           },
           actionUrl: {
             fa: "/frameworks/rice-scoring/",
             en: "/en/frameworks/rice-scoring/",
           },
           actionLabel: {
-            fa: "باز کردن ماشین‌حساب تعاملی RICE ↗",
-            en: "Open Interactive RICE Calculator ↗",
+            fa: "ماشین‌حساب مستقل RICE سایت ↗",
+            en: "Standalone Site RICE Calculator ↗",
           },
         },
       },
@@ -799,54 +960,77 @@ Use AI to stress-test your **Confidence** score by asking "what evidence would i
         id: "lesson-12",
         number: 12,
         module: {
-          fa: "هفته سوم: نگارش PRD، یوزراستوری و اتوماسیون فرآیندها",
-          en: "Week 3: PRD Authoring, User Stories & PM Workflow Automation",
+          fa: "هفته سوم: مستندسازی، اولویت‌بندی و کاهش ریسک",
+          en: "Week 3: Feature Specs, PRD Masterclass, Prioritization & De-Risking",
         },
         title: {
-          fa: "جلسه ۱۲: ساخت پروتوتایپ تعاملی توسط مدیر محصول (AI Prototyping)",
-          en: "Lesson 12: Rapid Interactive Prototyping for Product Managers",
+          fa: "جلسه ۱۲: کاهش ریسک توسعه محصول، تست درِ جعلی و ارزیابی ویژگی‌های احتمالی",
+          en: "Lesson 12: De-Risking Product Development & Fake Door Testing",
         },
         summary: {
-          fa: "تست جریان کاربری و دریافت بازخورد واقعی از ذی‌نفعان و مشتریان قبل از ورود به اسپرینت مهندسی.",
-          en: "Validating flows with clickable HTML/UI prototypes before committing engineering sprint capacity.",
+          fa: "اجرای تست درِ جعلی (Fake Door) پیش از ساخت کامل محصول، چالش ارزیابی ویژگی‌های احتمالی AI و مدیریت لیست کاندیداها و ایده‌های پارک‌شده.",
+          en: "Validating real demand with Fake Door tests before building, evaluating probabilistic AI features, and promoting/demoting Candidates vs. Parked ideas.",
         },
         type: "hybrid",
-        durationMinutes: 35,
+        durationMinutes: 8,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-12.mp4",
         textContent: {
-          fa: `### پروتوتایپ به جای توضیح صدکلمه‌ای
-وقتی با کمک ابزارهای تولید UI یک پیش‌نمایش تعاملی از صفحه جدید می‌سازید، ابهام تیم طراحی و فنی به یک‌دهم کاهش می‌یابد و در جلسه تست کاربردپذیری، کاربر روی دکمه‌های واقعی کلیک می‌کند نه تصور ذهنی.`,
-          en: `### Show, Don't Just Spec
-An interactive clickable prototype eliminates 90% of alignment ambiguity with engineering and gives usability test users something real to react to.`,
+          fa: `### تکنیک‌های کم‌هزینه برای کاهش ریسک
+- **تست درِ جعلی (Fake Door Testing):** ارائهٔ یک ویژگی یا دکمه در رابط کاربری (مثلاً *Join Waitlist*) برای سنجش علاقهٔ واقعی مشتری **پیش از صرف هزینهٔ ساخت واقعی**.
+- **ارزیابی ویژگی‌های احتمالی AI:** برخلاف A/B تست کلاسیک با رابط کاربری ثابت، خروجی‌های احتمالی هوش مصنوعی نیازمند سنجهٔ کیفیت و ارزیابی رفتار در سناریوهای متنوع هستند.
+- **مدیریت کاندیداها (Candidates vs. Parked):** ارتقا (Promote) و تنزل (Demote) پویای ایده‌ها بر اساس شواهد جدید.`,
+          en: `### Low-Cost De-Risking Techniques
+- **Fake Door Testing:** Surface a lightweight CTA/waitlist entry to measure real intent before writing backend AI pipelines.
+- **Evaluating Probabilistic Features:** Standard deterministic A/B splits aren't enough—track output quality distributions and recovery rates.
+- **Candidates vs. Parked Backlog:** Continuously promote or demote bets as real evidence arrives.`,
         },
         attachments: [],
         interactive: {
-          kind: "checklist",
+          kind: "quiz",
           title: {
-            fa: "چک‌لیست پروتوتایپ قبل از تحویل به تیم فنی",
-            en: "Pre-Handoff Prototype Checklist",
+            fa: "آزمون کاهش ریسک: تست درِ جعلی (Fake Door)",
+            en: "De-Risking Check: Fake Door Experimentation",
           },
           description: {
-            fa: "این ۴ وضعیت را در پروتوتایپ خود حتماً بسازید تا در توسعه غافلگیر نشوید.",
-            en: "Verify your prototype covers all 4 real-world UI states before sprint handoff.",
+            fa: "کدام سناریو بهترین کاربرد «تست درِ جعلی» را قبل از سرمایه‌گذاری سنگین روی مدل AI نشان می‌دهد؟",
+            en: "Identify the cleanest Fake Door validation design before committing heavy ML/AI engineering effort.",
           },
-          items: [
+          questions: [
             {
-              id: "pt-empty",
-              label: { fa: "حالت خالی (Empty State) برای کاربر جدید", en: "Empty state for first-time users" },
-            },
-            {
-              id: "pt-loading",
-              label: { fa: "حالت در حال بارگذاری / پردازش مدل AI", en: "Loading / AI processing state" },
-            },
-            {
-              id: "pt-error",
-              label: { fa: "حالت خطا و راه بازگشت کاربر (Retry / Fallback)", en: "Error state & user recovery fallback" },
-            },
-            {
-              id: "pt-mobile",
-              label: { fa: "نمایش تمیز در موبایل و RTL/LTR", en: "Clean mobile & RTL/LTR layout" },
+              id: "q-l12-1",
+              prompt: {
+                fa: "تیم قصد دارد یک دستیار صوتی AI گران‌قیمت برای ساخت گزارش در اپلیکیشن پیاده‌سازی کند، اما مطمئن نیست کاربران واقعاً از آن استفاده می‌کنند یا نه. بهترین اقدام اول چیست؟",
+                en: "Your team wants to build an expensive voice-to-report AI pipeline, but isn't sure users want it. What is the smartest first move?",
+              },
+              options: [
+                {
+                  id: "a",
+                  text: {
+                    fa: "۲ ماه صرف آموزش مدل و زیرساخت صوتی کنیم و بعد ببینیم چند نفر کلیک می‌کنند",
+                    en: "Spend 2 months building the full audio pipeline first and see who clicks later",
+                  },
+                },
+                {
+                  id: "b",
+                  text: {
+                    fa: "قرار دادن دکمهٔ «گزارش صوتی هوشمند (نسخه آزمایشی)» در منو + ثبت کلیک واقعی و هدایت به فرم لیست انتظار با یک پیام صادقانه",
+                    en: "Place a clean 'Voice Report (Beta)' entry in the UI, measure real click intent, and invite interested users to a transparent waitlist",
+                  },
+                },
+                {
+                  id: "c",
+                  text: {
+                    fa: "ارسال یک نظرسنجی عمومی که «آیا ویژگی صوتی را دوست دارید؟»",
+                    en: "Send an email poll asking 'Would you like a voice feature?'",
+                  },
+                },
+              ],
+              correctOptionId: "b",
+              explanation: {
+                fa: "دقیقاً! تست درِ جعلی رفتار واقعی کاربر (کلیک در لحظه نیاز) را به‌جای حدس یا نظرسنجی کلی با کمترین هزینه می‌سنجد و اگر تقاضا کم بود ایده به لیست Parked منتقل می‌شود.",
+                en: "Spot on! A Fake Door test measures real behavioral intent inside the workflow at near-zero cost, letting you promote or park the idea cleanly.",
+              },
             },
           ],
         },
@@ -855,60 +1039,66 @@ An interactive clickable prototype eliminates 90% of alignment ambiguity with en
         id: "lesson-13",
         number: 13,
         module: {
-          fa: "هفته چهارم: استراتژی، اخلاق، حکمرانی داده و پروژه نهایی",
-          en: "Week 4: AI Product Strategy, Governance & Capstone",
+          fa: "هفته چهارم: معماری هوشمند، پارادوکس ۹۹٪، مدل درآمدی و اخلاق",
+          en: "Week 4: Smart Architecture, Accuracy Paradox, Business Model & Ethics",
         },
         title: {
-          fa: "جلسه ۱۳: طراحی فیچرهای هوشمند در محصول و سنجش ROI واقعی",
-          en: "Lesson 13: Designing AI Product Features & Measuring True ROI",
+          fa: "جلسه ۱۳: معماری اپلیکیشن‌های هوشمند و شبکه‌های ایمنی رابط کاربری",
+          en: "Lesson 13: Intelligent App Architecture & Vital Frontend Safety Nets",
         },
         summary: {
-          fa: "هزینه توکن، تاخیر (Latency)، دقت مورد نیاز و تصمیم‌گیری بین قوانین ساده vs مدل زبانی.",
-          en: "Token economics, latency budgets, accuracy thresholds, and deciding between heuristics vs. LLMs.",
+          fa: "آشنایی با معماری کلان سیستم هوشمند (UI، جمع‌آوری داده، سرویس مدل و تحلیل محتوا) و ۴ شبکه ایمنی حیاتی در تجربه کاربری فرانت‌اند.",
+          en: "High-level AI system architecture (UI, telemetry, modeling/recommendation services) and 4 vital frontend UX safety nets.",
         },
         type: "hybrid",
-        durationMinutes: 34,
+        durationMinutes: 7,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-13.mp4",
         textContent: {
-          fa: `### هر مسئله‌ای را با LLM حل نکنید!
-قبل از افزودن فیچر AI به محصولتان این معادله را بررسی کنید:
-- آیا یک **قانون قطعی (Heuristic / Regex)** ۹۰٪ کار را با هزینه صفر و تاخیر ۵ میلی‌ثانیه حل می‌کند؟
-- هزینه هر ۱۰۰۰ درخواست کاربر چقدر روی حاشیه سود (Unit Economics) تاثیر می‌گذارد؟
-- اگر مدل ۱۰٪ خطا کند، هزینه اعتماد کاربر چقدر است؟`,
-          en: `### Don't Put an LLM Where a Rule Belongs
-Evaluate unit economics before shipping AI features:
-- Could simple deterministic logic solve 90% of the case at zero token cost?
-- What is the per-user token cost at 10x scale?
-- What happens to user trust when the model is wrong 10% of the time?`,
+          fa: `### معماری سطح بالای یک اپلیکیشن هوشمند
+یک محصول AI صرفاً یک درخواست API ساده نیست؛ شامل تعامل هماهنگ میان **رابط کاربری (Clean UI)**، **جمع‌آوری داده و بازخورد (Data Collection & Feedback)**، **سرویس مدل‌سازی/توصیه‌گر** و **تحلیل‌گر محتوا** است.
+
+#### ۴ شبکه ایمنی حیاتی در طراحی رابط کاربری هوشمند (Frontend)
+1. **حفظ وضعیت و پیشگیری از شروع مجدد کاربر:** اگر AI خطا داد، ورودی‌ها و زحمت کاربر پاک نشوند.
+2. **استفاده از زبان همدلانه هنگام عذرخواهی:** توضیح انسانی و شفاف به‌جای پیام‌های سرد فنی.
+3. **فراهم کردن امکان کنترل دستی:** کاربر همیشه بتواند خروجی AI را ویرایش یا رد کند.
+4. **پیش‌فرض‌های امن و راهکارهای جایگزین:** بازگشت روان به مسیر دستی هنگام اختلال مدل.`,
+          en: `### High-Level Intelligent System Architecture
+Beyond a raw LLM call, production AI apps connect a **Clean UI**, **Data & Feedback Collection**, **Modeling / Recommendation Services**, and **Content Analyzers**.
+
+#### 4 Vital UX Safety Nets in the Frontend
+1. **Preserve user state**—never wipe user work on AI errors.
+2. **Use empathetic error copy** instead of cryptic system codes.
+3. **Offer manual override controls** so users can always edit or reject AI outputs.
+4. **Provide safe defaults and fallbacks** so workflows keep moving even if the model degrades.`,
         },
         attachments: [],
         interactive: {
-          kind: "worksheet",
+          kind: "checklist",
           title: {
-            fa: "بوم ارزیابی توجیه فیچر هوشمند (AI Feature Canvas)",
-            en: "AI Feature Viability & ROI Canvas",
+            fa: "چک‌لیست شبکه‌های ایمنی حیاتی رابط کاربری AI",
+            en: "Vital AI Frontend Safety-Nets Checklist",
           },
           description: {
-            fa: "برای یک فیچر هوشمندی که قصد اضافه‌کردنش به محصول خود را دارید، این ۳ فیلد را تکمیل کنید.",
-            en: "Evaluate one AI capability you plan to ship in your product.",
+            fa: "پیش از عرضهٔ هر قابلیت هوشمند در محصول خودتان، هر ۴ شبکه ایمنی را تایید کنید.",
+            en: "Verify all 4 UX safety nets before shipping any AI-powered UI flow.",
           },
-          fields: [
+          items: [
             {
-              id: "value",
-              label: { fa: "چه کاری از کاربر حذف یا ۱۰ برابر سریع‌تر می‌شود؟", en: "Core User Value / 10x Speedup" },
-              placeholder: { fa: "مثلاً خلاصه‌سازی خودکار پرونده بیمار پیش از ویزیت در ۵ ثانیه", en: "e.g., Summarize patient intake notes in 5 seconds before consultation" },
+              id: "sn-1",
+              label: { fa: "حفظ وضعیت: در صورت تایم‌اوت یا خطای مدل، متن و تنظیمات کاربر از بین نمی‌رود", en: "State preserved: model errors or timeouts never erase user input" },
             },
             {
-              id: "cost_latency",
-              label: { fa: "سقف مجاز تاخیر و هزینه به ازای هر کاربر ماهانه", en: "Latency & Monthly Cost Ceiling per User" },
-              placeholder: { fa: "مثلاً تاخیر زیر ۳ ثانیه و هزینه زیر ۱۵ سنت برای هر کاربر فعال", en: "e.g., < 3s latency and < $0.15 per active user/month" },
+              id: "sn-2",
+              label: { fa: "زبان همدلانه: پیام خطای شفاف با راهنمای گام بعدی نمایش داده می‌شود", en: "Empathetic copy: clear, helpful recovery guidance on failure" },
             },
             {
-              id: "eval",
-              label: { fa: "چگونه کیفیت خروجی مدل را قبل و بعد از لانچ می‌سنجید؟ (Eval)", en: "How Will You Evaluate Accuracy (Evals)?" },
-              placeholder: { fa: "مثلاً تست ۳۰ کیس طلایی توسط متخصص + دکمه فیدبک مثبت/منفی کاربر", en: "e.g., 30-case golden test set reviewed by SMEs + inline thumbs feedback" },
-              rows: 3,
+              id: "sn-3",
+              label: { fa: "کنترل دستی: کاربر بدون مانع می‌تواند خروجی AI را ویرایش یا نادیده بگیرد", en: "Manual control: users can edit, override, or bypass AI suggestions freely" },
+            },
+            {
+              id: "sn-4",
+              label: { fa: "مسیر جایگزین امن: در قطعی سرویس AI، کار اصلی کاربر همچنان قابل انجام است", en: "Safe fallback: core user workflow remains usable when AI is unavailable" },
             },
           ],
         },
@@ -917,170 +1107,181 @@ Evaluate unit economics before shipping AI features:
         id: "lesson-14",
         number: 14,
         module: {
-          fa: "هفته چهارم: استراتژی، اخلاق، حکمرانی داده و پروژه نهایی",
-          en: "Week 4: AI Product Strategy, Governance & Capstone",
+          fa: "هفته چهارم: معماری هوشمند، پارادوکس ۹۹٪، مدل درآمدی و اخلاق",
+          en: "Week 4: Smart Architecture, Accuracy Paradox, Business Model & Ethics",
         },
         title: {
-          fa: "جلسه ۱۴: حریم خصوصی، امنیت پرامپت، Hallucination و حکمرانی داده",
-          en: "Lesson 14: Data Privacy, Prompt Security, Hallucinations & Governance",
+          fa: "جلسه ۱۴: چرا مدل‌های با دقت ۹۹٪ شکست می‌خورند؟ پایش مداوم و بازآموزی",
+          en: "Lesson 14: Why 99%-Accurate AI Products Fail (Precision, Recall & Retraining)",
         },
         summary: {
-          fa: "حفاظت از داده‌های حساس، جلوگیری از Prompt Injection و تعریف گاردریل‌های محصولی.",
-          en: "Protecting PII, mitigating prompt injection, and building product-level guardrails.",
+          fa: "پارادوکس دقت ۹۹٪، تفاوت Precision و Recall، مثال متریک کلیدی نتفلیکس و چرخهٔ «باغبان مراقب» (Monitor → Detect → Retrain).",
+          en: "The 99% accuracy trap, Precision vs. Recall trade-offs, Netflix's early retention metric, and the continuous Monitor → Detect → Retrain loop.",
         },
         type: "hybrid",
-        durationMinutes: 30,
+        durationMinutes: 11,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-14.mp4",
         textContent: {
-          fa: `### گاردریل‌های ضروری مدیر محصول در محصولات AI
-1. **عدم ارسال داده هویتی (PII Redaction):** شماره ملی، موبایل و توکن‌ها قبل از ارسال ماسک شوند.
-2. **استناد اجباری (Grounded Citations):** هرجا پاسخ به مستندات شرکت وابسته است، مدل فقط از روی کانتکست بازیابی‌شده (RAG) پاسخ دهد و منبع نشان دهد.
-3. **لاگ و پایش خطا:** نرخ رد پیشنهادهای AI توسط کاربر مهم‌ترین سنجه کیفیت عملیاتی است.`,
-          en: `### Essential Product Guardrails
-1. **PII Redaction:** Mask personal identifiers before calling external model APIs.
-2. **Grounded Citations:** Require RAG answers to cite retrieved source chunks or admit "not found."
-3. **Human Override Telemetry:** Track edit/reject rates as your primary live quality signal.`,
+          fa: `### چرا محصولات هوشمند با دقت ۹۹٪ هم شکست می‌خورند؟
+در داده‌های نامتوازن (مثلاً کشف تقلب که ۹۹٪ تراکنش‌ها سالم‌اند)، مدلی که همه چیز را «سالم» اعلام کند **دقت کلی ۹۹٪** می‌گیرد اما **۱۰۰٪ تقلب‌ها را از دست می‌دهد**!
+
+- **دقت (Precision):** تضمین صحت پیش‌بینی‌های مثبت و جلوگیری از مثبت کاذب (False Positive).
+- **یادآوری (Recall):** تضمین شناسایی تمام موارد واقعی و جلوگیری از منفی کاذب (False Negative).
+
+#### پیوند به نتیجهٔ تجاری و چرخهٔ «باغبان مراقب»
+- **مثال نتفلیکس:** تمرکز بر شاخصی که واقعاً نگهداشت و درآمد را می‌ساخت (*مشتریانی که در اولین جلسه ۳ دی‌وی‌دی یا بیشتر اضافه می‌کردند*).
+- **چرخهٔ پیوستهٔ پس از لانچ:** **پایش مداوم سنجه‌ها (Monitor) → تشخیص واگرایی/دریفت معنادار (Detect) → بازآموزی با داده‌های واقعی (Retrain)**.`,
+          en: `### Why 99% Accuracy Can Still Fail Users
+On imbalanced data (e.g., 1% fraud), predicting "no fraud" every time gives **99% accuracy** while missing **every actual fraud case**!
+
+- **Precision:** Avoid false alarms (false positives).
+- **Recall:** Catch every real target event (avoid false negatives).
+
+#### Business Outcomes & The Gardener Loop
+Anchor model tuning to real business metrics (like **Netflix's 3+ DVDs in the first session** driving retention), and run a continuous **Monitor → Detect Drift → Retrain** loop post-launch.`,
         },
         attachments: [],
         interactive: {
-          kind: "quiz",
+          kind: "custom-embed",
+          widgetId: "precision-recall-sim",
           title: {
-            fa: "سناریوی تصمیم‌گیری حکمرانی داده",
-            en: "Data Governance Decision Scenario",
+            fa: "آزمایشگاه کدزده‌شده: شبیه‌ساز پارادوکس دقت ۹۹٪ (Precision در برابر Recall)",
+            en: "Custom Interactive Simulator: The 99% Accuracy Paradox (Precision vs. Recall)",
           },
           description: {
-            fa: "در این سناریوی واقعی، بهترین تصمیم محصولی را انتخاب کنید.",
-            en: "Choose the safest, highest-trust product decision for this scenario.",
+            fa: "در سناریوهای واقعی (کشف تقلب مالی یا فیلتر اسپم)، آستانه حساسیت مدل را جابه‌جا کنید و اثر آن را روی Precision، Recall و هزینهٔ واقعی کسب‌وکار ببینید.",
+            en: "Adjust the model confidence threshold across real scenarios (Fraud Detection vs. Spam Filter) to observe live Precision, Recall, and business impact.",
           },
-          questions: [
-            {
-              id: "q-w4-1",
-              prompt: {
-                fa: "در دستیار پشتیبانی هوشمند محصول شما، مدل گاهی درباره قوانین بازگشت وجه جواب مطمئن اما اشتباه (Hallucination) می‌دهد. بهترین راه‌حل لایه محصول چیست؟",
-                en: "Your AI support assistant occasionally hallucinates confident but wrong refund policies. What is the best product-layer fix?",
-              },
-              options: [
-                {
-                  id: "a",
-                  text: {
-                    fa: "فقط در فوتر بنویسیم «هوش مصنوعی ممکن است اشتباه کند» و باقی را رها کنیم",
-                    en: "Add a small 'AI can make mistakes' disclaimer in the footer and keep everything else identical",
-                  },
-                },
-                {
-                  id: "b",
-                  text: {
-                    fa: "اتصال به RAG اسناد رسمی سیاست‌گذاری + الزام نمایش لینک قانون مرتبط + ارجاع به پشتیبان انسانی در موارد کم‌اطمینان",
-                    en: "Ground responses via RAG on official policy docs, require policy citations, and escalate low-confidence queries to humans",
-                  },
-                },
-                {
-                  id: "c",
-                  text: {
-                    fa: "افزایش Temperature مدل به ۱.۵ تا پاسخ‌ها خلاقانه‌تر شوند",
-                    en: "Increase model temperature to 1.5 for more creative answers",
-                  },
-                },
-              ],
-              correctOptionId: "b",
-              explanation: {
-                fa: "کاملاً درست است! در مسائل مالی و سیاست‌گذاری، ترکیب بازیابی اسناد رسمی (RAG)، نمایش استناد و مسیر ارجاع انسانی (Escalation) هم خطا را کم می‌کند و هم اعتماد را حفظ می‌کند.",
-                en: "Exactly right! Policy and financial answers need grounded retrieval (RAG), explicit citations, and a clean human-handoff path.",
-              },
-            },
-          ],
         },
       },
       {
         id: "lesson-15",
         number: 15,
         module: {
-          fa: "هفته چهارم: استراتژی، اخلاق، حکمرانی داده و پروژه نهایی",
-          en: "Week 4: AI Product Strategy, Governance & Capstone",
+          fa: "هفته چهارم: معماری هوشمند، پارادوکس ۹۹٪، مدل درآمدی و اخلاق",
+          en: "Week 4: Smart Architecture, Accuracy Paradox, Business Model & Ethics",
         },
         title: {
-          fa: "جلسه ۱۵: نقشه راه محصول در عصر ایجنت‌ها (AI Agents) و اتوماسیون چندمرحله‌ای",
-          en: "Lesson 15: Product Roadmaps for the AI Agent Era",
+          fa: "جلسه ۱۵: راهنمای جامع مدیر محصول AI؛ مدل درآمدی، مقیاس‌پذیری و همگرایی تیم‌ها",
+          en: "Lesson 15: The AI PM Playbook: Pricing Models, Scaling & Cross-Team Hub",
         },
         summary: {
-          fa: "تفاوت دستیار تک‌پاسخه با ایجنت‌های ابزار-محور (Tool-Using Agents) و مزیت رقابتی پایدار (Moat) در بازار AI.",
-          en: "Moving from single-turn assistants to tool-using workflows—and building defensible product moats.",
+          fa: "مقایسهٔ رویکرد بوم خالی با مقیاس‌پذیری ویژگی‌های تثبیت‌شده، روش‌های پرداخت مشتریان برای AI و نقش محوری مدیر محصول در اتصال تیم‌ها.",
+          en: "Blank-canvas exploration vs. scaling proven capabilities, how customers pay for AI value, and the PM's central role connecting all teams.",
         },
         type: "hybrid",
-        durationMinutes: 33,
+        durationMinutes: 8,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-15.mp4",
         textContent: {
-          fa: `### مزیت رقابتی پایدار در عصر هوش مصنوعی چیست؟
-دسترسی به مدل‌های قدرتمند امروز برای همه رقبا یکسان است. مزیت رقابتی واقعی محصول شما در این ۳ چیز شکل می‌گیرد:
-1. **جریان داده اختصاصی (Proprietary Feedback Loop):** داده‌ای که از کار واقعی کاربران در محصول شما جمع می‌شود.
-2. **ادغام عمیق با جریان کار (Workflow Integration):** جایی که ایجنت شما مستقیم روی ابزار کار روزانه اقدام انجام می‌دهد.
-3. **اعتماد و دقت تاییدشده (Domain Evals):** کیفیت تضمین‌شده در یک حوزه تخصصی.`,
-          en: `### Where Defensible Moats Live in the AI Era
-Everyone has access to the same foundation models. Durable product moats come from:
-1. **Proprietary Workflow Loops:** Real user outcome data nobody else sees.
-2. **Deep Action Integration:** Agents executing verified steps inside daily workflows.
-3. **Domain Evals & Trust:** Reliability tuned specifically to your vertical.`,
+          fa: `### مشتریان چگونه هزینهٔ محصولات AI را پرداخت می‌کنند؟
+در قیمت‌گذاری محصولات هوشمند باید تعادل میان **ارزش خلق‌شده برای کاربر (زمان صرفه‌جویی‌شده و افزایش کارایی)** و **محرک‌های هزینه (حجم داده و پردازش مدل)** را حفظ کنید.
+
+#### جایگاه محوری مدیر محصول AI
+- تشخیص تفاوت میان فاز **بوم خالی** (اکتشاف پرریسک) و فاز **مقیاس‌پذیری ویژگی‌های تثبیت‌شده** (زیرساخت محکم و پایدار).
+- مدیر محصول در مرکز قرار دارد و تیم‌های فنی، طراحی، داده و کسب‌وکار را به هم متصل نگه می‌دارد.`,
+          en: `### How Customers Pay for AI Products
+Connect pricing models to measurable **User Value** (time saved, efficiency lifted) while bounding unit-cost drivers (token/data volume & model tier). Know when you are exploring a blank canvas vs. hardening proven features for scale—with the PM acting as the central connector across teams.`,
         },
         attachments: [],
+        interactive: {
+          kind: "worksheet",
+          title: {
+            fa: "بوم مدل درآمدی و اقتصاد واحد (Unit Economics) محصول AI",
+            en: "AI Monetization & Unit Economics Canvas",
+          },
+          description: {
+            fa: "مدل پرداخت، ارزش زمانی/کیفی کاربر و سقف هزینه پردازش محصولتان را ثبت و ذخیره کنید.",
+            en: "Define how customers pay, the value delivered, and your per-user inference cost ceiling.",
+          },
+          fields: [
+            {
+              id: "value_metric",
+              label: { fa: "مشتری دقیقاً بابت چه نتیجه‌ای پول می‌دهد؟ (زمان، دقت، حجم کار)", en: "What Value Outcome Does the Customer Pay For?" },
+              placeholder: { fa: "مثلاً صرفه‌جویی ۱۰ ساعت در هفته برای هر تحلیل‌گر + اشتراک تیمی ماهانه", en: "e.g., Saving 10 hours/week per analyst billed as a per-seat monthly SaaS tier" },
+            },
+            {
+              id: "cost_driver",
+              label: { fa: "بزرگ‌ترین محرک هزینه مدل و راه مهار آن", en: "Primary AI Cost Driver & Mitigation" },
+              placeholder: { fa: "مثلاً خلاصه‌سازی اسناد طولانی؛ استفاده از کش و مدل سبک‌تر برای پیش‌پردازش", en: "e.g., Long-document summarization; mitigated via caching and smaller triage models" },
+            },
+            {
+              id: "scale_gate",
+              label: { fa: "آیا الان در فاز «بوم خالی» هستید یا «مقیاس‌پذیری ویژگی تثبیت‌شده»؟", en: "Current Phase: Blank Canvas vs. Scaling Proven Feature?" },
+              placeholder: { fa: "فاز اعتبارسنجی با ۲۰ مشتری اولیه قبل از بهینه‌سازی معماری مقیاس", en: "Blank-canvas validation with 20 design partners before full infra hardening" },
+            },
+          ],
+        },
       },
       {
         id: "lesson-16",
         number: 16,
         module: {
-          fa: "هفته چهارم: استراتژی، اخلاق، حکمرانی داده و پروژه نهایی",
-          en: "Week 4: AI Product Strategy, Governance & Capstone",
+          fa: "هفته چهارم: معماری هوشمند، پارادوکس ۹۹٪، مدل درآمدی و اخلاق",
+          en: "Week 4: Smart Architecture, Accuracy Paradox, Business Model & Ethics",
         },
         title: {
-          fa: "جلسه ۱۶: پروژه نهایی، چک‌لیست اجرا و آماده‌سازی ۳ جلسه منتورشیپ اختصاصی",
-          en: "Lesson 16: Final Capstone & Preparing Your 3 Private Mentorship Sessions",
+          fa: "جلسه ۱۶: ساخت هوش مصنوعی مسئولانه، مقررات و آماده‌سازی جلسات منتورشیپ",
+          en: "Lesson 16: Building Responsible AI, Regulations & 1-on-1 Capstone Prep",
         },
         summary: {
-          fa: "جمع‌بندی خروجی‌های ۱۶ جلسه و رزرو جلسات آنلاین ۱-به-۱ برای بررسی نقشه راه و چالش‌های محصول واقعی شما.",
-          en: "Packaging your course deliverables and booking your 1-on-1 mentorship calls via Zeeg.",
+          fa: "طراحی هوش مصنوعی مسئولانه از روز اول، آشنایی با GDPR / EU AI Act / CCPA، اعتماد و رضایت کاربر، پاسخگویی طراحان و رزرو ۳ جلسه منتورشیپ.",
+          en: "Responsible AI from Day One, navigating GDPR / EU AI Act / CCPA, Consent & Trust, builder accountability, and preparing your 3 private Zeeg sessions.",
         },
         type: "hybrid",
-        durationMinutes: 26,
+        durationMinutes: 6,
         storage: "arvan",
         videoKey: "courses/ai-for-pms/lesson-16.mp4",
         textContent: {
-          fa: `### تبریک! شما به پایان ۱۶ جلسه دوره رسیدید 🎉
+          fa: `### هوش مصنوعی مسئولانه از ابتدا (تغییر طرز فکر از روز اول)
+اخلاق، حریم خصوصی و اعتماد کاربر را نمی‌شود در پایان پروژه به محصول «اضافه» کرد؛ باید از روز اول در طراحی محصول و همکاری مدیر محصول با تیم توسعه حضور داشته باشند.
 
-برای گرفتن حداکثر بازدهی از **۳ جلسه آنلاین اختصاصی (۳۰ دقیقه‌ای)**، موارد چک‌لیست زیر را آماده کنید و سپس از دکمهٔ «رزرو جلسه ۱-به-۱» در سایدبار (Zeeg) اولین زمان خودتان را انتخاب کنید.
+#### چهارچوب مقررات و پاسخگویی
+- **GDPR (اروپا):** حفاظت از داده‌ها و حقوق شفافیت کاربر.
+- **EU AI Act (اروپا):** سطح‌بندی ریسک و نظارت بر سیستم‌های پرریسک.
+- **CCPA (کالیفرنیا):** کنترل داده‌های شخصی توسط کاربر.
+- **اصل پاسخگویی:** «طراحان سیستم هوش مصنوعی باید در قبال نحوهٔ عملکرد آن کاملاً پاسخگو باشند.»
 
-> در ایمیل تایید رزرو، بنویسید که از دانشجویان دوره **هوش مصنوعی برای مدیران محصول** هستید و روی کدام خروجی (تحقیق بازار، PRD، فیچر هوشمند یا نقشه راه) می‌خواهید تمرکز کنیم.`,
-          en: `### Congratulations on Reaching Lesson 16! 🎉
+---
 
-To get the most out of your **3 private 30-minute mentorship sessions**, complete the capstone checklist below and book your slot via the **Book 1-on-1 Session (Zeeg)** button in the sidebar.`,
+### 🎉 تبریک! آمادهٔ ۳ جلسه منتورشیپ اختصاصی خود هستید
+پس از تیک زدن چک‌لیست زیر، از دکمهٔ **«رزرو جلسه ۱-به-۱ منتورشیپ (Zeeg)»** در سایدبار استفاده کنید و خروجی‌های ذخیره‌شدهٔ خود در دوره را در جلسه با هم بررسی می‌کنیم.`,
+          en: `### Responsible AI From Day One
+Ethics, consent, and user trust cannot be bolted on after launch. Understand global guardrails (**GDPR**, **EU AI Act**, **CCPA**) and uphold builder **Accountability** from Day One.
+
+---
+
+### 🎉 Ready for Your 3 Private 1-on-1 Sessions
+Complete the capstone checklist below and click **Book 1-on-1 Mentorship (Zeeg)** in the sidebar to review your real product deliverables together.`,
         },
         attachments: [],
         interactive: {
           kind: "checklist",
           title: {
-            fa: "چک‌لیست خروجی نهایی دوره برای جلسه منتورشیپ",
-            en: "Capstone Deliverable Checklist for 1-on-1 Review",
+            fa: "چک‌لیست نهایی مسئولیت‌پذیری و آماده‌سازی جلسه منتورشیپ",
+            en: "Final Responsible AI & 1-on-1 Mentorship Readiness Checklist",
           },
           description: {
-            fa: "پس از تکمیل این ۴ مورد، آماده برگزاری جلسه اول منتورشیپ روی پروژه واقعی خود هستید.",
-            en: "Check off these 4 deliverables before booking your first 1-on-1 review call.",
+            fa: "پیش از رزرو جلسه اول منتورشیپ روی Zeeg، این ۴ مورد نهایی را تیک بزنید.",
+            en: "Check off these 4 final items before booking your first 1-on-1 call via Zeeg.",
           },
           items: [
             {
               id: "cap-1",
-              label: { fa: "سند تحلیل بازار و رقبا مبتنی بر شواهد واقعی", en: "Evidence-backed market & competitor brief" },
+              label: { fa: "رضایت آگاهانه و شفافیت (Consent & Trust) برای داده‌های ورودی کاربر تعریف شده است", en: "User consent & transparency boundaries defined for AI data flows" },
             },
             {
               id: "cap-2",
-              label: { fa: "حداقل ۲ سنتز مصاحبه یا خوشه‌بندی فیدبک کاربران", en: "At least 2 synthesized interviews or VoC clusters" },
+              label: { fa: "طرح محصول (PRD، اولویت‌های ICE/RICE و شبکه‌های ایمنی UI) آماده ارائه است", en: "Product brief (PRD, ICE/RICE priorities & UI safety nets) ready to review" },
             },
             {
               id: "cap-3",
-              label: { fa: "یک PRD کامل همراه با Edge Caseها و امتیازدهی RICE", en: "Complete PRD with edge cases & RICE prioritization" },
+              label: { fa: "معیار نیابتی (Precision/Recall) و طرح پایش پس از لانچ مشخص شده است", en: "AI proxy metrics (Precision/Recall) and post-launch monitor loop defined" },
             },
             {
               id: "cap-4",
-              label: { fa: "بوم ارزیابی ROI و ریسک‌های یک فیچر هوشمند", en: "AI Feature ROI & Governance canvas" },
+              label: { fa: "رزرو اولین جلسه ۳۰ دقیقه‌ای اختصاصی از طریق لینک Zeeg انجام شد", en: "First 30-minute private mentorship session booked on Zeeg" },
             },
           ],
         },
