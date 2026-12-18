@@ -1024,9 +1024,14 @@
         var videoEl = el("video", {
           className: "cp-video-player",
           controls: true,
+          controlsList: "nodownload",
+          disablePictureInPicture: true,
           playsInline: true,
           preload: "metadata",
           src: media.videoUrl,
+        });
+        videoEl.addEventListener("contextmenu", function (e) {
+          e.preventDefault();
         });
         var fallbackEl = el("div", {
           className: "cp-video-placeholder",
@@ -1039,21 +1044,11 @@
         });
         container.appendChild(videoEl);
         container.appendChild(fallbackEl);
-        if (media.downloadVideoUrl) {
-          container.appendChild(
-            el("div", { className: "cp-video-footer" }, [
-              el("span", { text: media.storage === "r2" ? "Cloudflare R2" : "ArvanCloud High-Speed Stream" }),
-              el("a", {
-                href: media.downloadVideoUrl,
-                target: "_blank",
-                rel: "noopener noreferrer",
-                className: "cp-btn cp-btn-secondary",
-                style: "padding:0.35rem 0.85rem;font-size:0.78rem;",
-                text: t.downloadVideo,
-              }),
-            ])
-          );
-        }
+        container.appendChild(
+          el("div", { className: "cp-video-footer" }, [
+            el("span", { text: media.storage === "r2" ? "Cloudflare R2" : "ArvanCloud High-Speed Stream" }),
+          ])
+        );
       } else {
         container.appendChild(el("div", { className: "cp-video-placeholder", text: t.videoUnavailable }));
       }
