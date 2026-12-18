@@ -596,10 +596,22 @@
   }
 
   var SHARE_LIMIT = 6000;
-  var TOOL_API = "https://theminiceo-paywall.ah-hosseini1372.workers.dev";
+  var DEFAULT_TOOL_API = "https://theminiceo.ir";
+  var TOOL_API = DEFAULT_TOOL_API;
   var SESSION_URL = "https://zeeg.me/amirhp/30min";
   var sharedMode = {};
   var latest = {};
+
+  function resolveToolApi(root) {
+    if (typeof window !== "undefined") {
+      if (window.TOOL_API_URL) return String(window.TOOL_API_URL).replace(/\/+$/, "");
+      if (window.location && (window.location.hostname === "theminiceo.ir" || window.location.hostname === "www.theminiceo.ir")) {
+        return "";
+      }
+    }
+    var attr = root && root.getAttribute ? root.getAttribute("data-api-base") : "";
+    return (attr || DEFAULT_TOOL_API).replace(/\/+$/, "");
+  }
 
   var OUT = {
     fa: {
@@ -833,6 +845,7 @@
 
   function decorateTool(root, name, lang) {
     if (root.querySelector(".fw-tool-out")) return;
+    TOOL_API = resolveToolApi(root);
     var out = outFor(lang);
     var cta = toolCta(name, lang);
     var box = el(

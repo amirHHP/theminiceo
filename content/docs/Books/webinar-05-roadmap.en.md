@@ -56,4 +56,4 @@ provides a durable competitive advantage for modern product practitioners and or
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/webinar-05-roadmap.pdf" title="Download Product Roadmaps Webinar (Full English Edition)" size="4.0 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/webinar-05-roadmap.pdf" title="Download Product Roadmaps Webinar (Full English Edition)" size="4.0 MB" format="PDF" lang="English" status="unavailable" >}}

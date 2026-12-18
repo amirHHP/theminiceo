@@ -49,6 +49,15 @@ export function sanitizeSlug(input) {
     return slugified || "book";
 }
 /**
+ * Sanitizes a download filename while preserving a safe alphanumeric extension (e.g. .mp4, .pdf).
+ */
+export function sanitizeDownloadFilename(filename) {
+    const match = filename.match(/(\.[a-zA-Z0-9]{1,8})$/);
+    const ext = match ? match[1].toLowerCase() : "";
+    const stem = ext ? filename.slice(0, -ext.length) : filename;
+    return `${sanitizeSlug(stem)}${ext}`;
+}
+/**
  * Builds RFC 6266 / RFC 5987 Content-Disposition header
  */
 export function buildContentDisposition(slug, title) {

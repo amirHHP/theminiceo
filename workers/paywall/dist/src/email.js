@@ -3,6 +3,12 @@
  * Sends backup download link and on-chain transaction receipt
  */
 import { DEFAULT_STORE_WALLET } from "./config.js";
+export function escapeHtml(value) {
+    return value.replace(/[&<>"']/g, (ch) => {
+        const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+        return map[ch];
+    });
+}
 /**
  * Builds responsive bilingual HTML and plaintext email payloads
  */
@@ -14,12 +20,20 @@ export function generateEmailPayload(options) {
     const networkName = options.network ? options.network.toUpperCase() : "EVM";
     const amount = options.amountUsdt || "1.00";
     const subject = `Your Book Download: ${title} (${options.bookId}) - TheMiniCEO`;
+    const safeSubject = escapeHtml(subject);
+    const safeTitle = escapeHtml(title);
+    const safeDownloadUrl = escapeHtml(options.downloadUrl);
+    const safeNetwork = escapeHtml(networkName);
+    const safeAmount = escapeHtml(amount);
+    const safeStoreWallet = escapeHtml(storeWallet);
+    const safeTxHash = escapeHtml(options.txHash);
+    const safeSupportEmail = escapeHtml(supportEmail);
     const html = `<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${subject}</title>
+  <title>${safeSubject}</title>
 </head>
 <body style="margin:0;padding:0;background-color:#0f172a;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#f8fafc;">
   <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color:#0f172a;padding:24px 12px;">
@@ -39,7 +53,7 @@ export function generateEmailPayload(options) {
             <td style="padding:24px 24px 12px;">
               <h2 style="margin:0 0 10px;font-size:18px;color:#38bdf8;font-weight:600;">Payment Verified Successfully!</h2>
               <p style="margin:0 0 12px;font-size:14px;line-height:1.6;color:#e2e8f0;">
-                Thank you for purchasing <strong>${title}</strong>. Your payment has been confirmed on-chain and your book is ready for download.
+                Thank you for purchasing <strong>${safeTitle}</strong>. Your payment has been confirmed on-chain and your book is ready for download.
               </p>
               <div style="direction:rtl;text-align:right;background-color:#0f172a;border-radius:8px;padding:12px 16px;margin-bottom:16px;border:1px solid #334155;">
                 <p style="margin:0;font-size:13px;line-height:1.6;color:#cbd5e1;">
@@ -54,7 +68,7 @@ export function generateEmailPayload(options) {
             <td style="padding:0 24px 16px;">
               <div style="background-color:#0f172a;border-radius:8px;padding:16px;border:1px solid #334155;">
                 <div style="font-size:12px;text-transform:uppercase;color:#94a3b8;font-weight:600;letter-spacing:0.5px;margin-bottom:6px;">Book Details</div>
-                <div style="font-size:16px;color:#f8fafc;font-weight:600;">${title}</div>
+                <div style="font-size:16px;color:#f8fafc;font-weight:600;">${safeTitle}</div>
                 <div style="font-size:13px;color:#94a3b8;margin-top:4px;">Format: PDF Digital Edition</div>
               </div>
             </td>
@@ -63,7 +77,7 @@ export function generateEmailPayload(options) {
           <!-- Download CTA Button -->
           <tr>
             <td style="padding:8px 24px 20px;text-align:center;">
-              <a href="${options.downloadUrl}" style="display:inline-block;background-color:#2563eb;color:#ffffff;font-size:15px;font-weight:600;text-decoration:none;padding:14px 32px;border-radius:8px;box-shadow:0 4px 12px rgba(37,99,235,0.35);">
+              <a href="${safeDownloadUrl}" style="display:inline-block;background-color:#2563eb;color:#ffffff;font-size:15px;font-weight:600;text-decoration:none;padding:14px 32px;border-radius:8px;box-shadow:0 4px 12px rgba(37,99,235,0.35);">
                 Download Book PDF / دریافت فایل کتاب
               </a>
             </td>
@@ -91,19 +105,19 @@ export function generateEmailPayload(options) {
                 <table width="100%" style="font-size:12px;color:#cbd5e1;line-height:1.8;">
                   <tr>
                     <td style="color:#94a3b8;">Network:</td>
-                    <td align="right" style="font-family:monospace;">${networkName}</td>
+                    <td align="right" style="font-family:monospace;">${safeNetwork}</td>
                   </tr>
                   <tr>
                     <td style="color:#94a3b8;">Amount:</td>
-                    <td align="right" style="font-family:monospace;font-weight:bold;color:#38bdf8;">${amount} USDT</td>
+                    <td align="right" style="font-family:monospace;font-weight:bold;color:#38bdf8;">${safeAmount} USDT</td>
                   </tr>
                   <tr>
                     <td style="color:#94a3b8;">Store Wallet:</td>
-                    <td align="right" style="font-family:monospace;word-break:break-all;">${storeWallet}</td>
+                    <td align="right" style="font-family:monospace;word-break:break-all;">${safeStoreWallet}</td>
                   </tr>
                   <tr>
                     <td style="color:#94a3b8;">Tx Hash:</td>
-                    <td align="right" style="font-family:monospace;word-break:break-all;">${options.txHash}</td>
+                    <td align="right" style="font-family:monospace;word-break:break-all;">${safeTxHash}</td>
                   </tr>
                 </table>
               </div>
@@ -114,10 +128,10 @@ export function generateEmailPayload(options) {
           <tr>
             <td style="padding:16px 24px 24px;background-color:#0f172a;border-top:1px solid #334155;text-align:center;font-size:12px;color:#64748b;line-height:1.6;">
               <p style="margin:0 0 6px;">
-                Did your link expire before saving? Contact <a href="mailto:${supportEmail}" style="color:#38bdf8;text-decoration:none;">${supportEmail}</a> with your transaction hash.
+                Did your link expire before saving? Contact <a href="mailto:${safeSupportEmail}" style="color:#38bdf8;text-decoration:none;">${safeSupportEmail}</a> with your transaction hash.
               </p>
               <p style="margin:0;direction:rtl;">
-                پشتیبانی: <a href="mailto:${supportEmail}" style="color:#38bdf8;text-decoration:none;">${supportEmail}</a>
+                پشتیبانی: <a href="mailto:${safeSupportEmail}" style="color:#38bdf8;text-decoration:none;">${safeSupportEmail}</a>
               </p>
             </td>
           </tr>

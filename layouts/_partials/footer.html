@@ -27,7 +27,11 @@
         <a href="{{ relLangURL "tools/" }}" class="tmc-link-item">{{ T "footerTools" }}</a>
         <a href="{{ relLangURL "docs/books/" }}" class="tmc-link-item">{{ T "footerLibrary" }}</a>
         <a href="{{ relLangURL "product-consultant/" }}" class="tmc-link-item">{{ T "footerConsulting" }}</a>
-        <a href="{{ relLangURL "research/" }}" class="tmc-link-item">{{ T "footerResearch" }}</a>
+        {{- $researchHref := "/en/research/" | relURL -}}
+        {{- with site.GetPage "/research" -}}
+          {{- $researchHref = .RelPermalink -}}
+        {{- end -}}
+        <a href="{{ $researchHref }}" class="tmc-link-item">{{ T "footerResearch" }}</a>
         <a href="{{ relLangURL "about/" }}" class="tmc-link-item">{{ T "footerAbout" }}</a>
       </nav>
 

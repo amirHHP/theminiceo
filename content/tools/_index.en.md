@@ -1,5 +1,6 @@
 ---
 title: "Product calculators and worksheets"
+date: 2026-10-29
 description: "RICE calculator, JTBD job-statement template, and the product opportunity worksheet. Share a link or email yourself the summary."
 layout: hextra-home
 toc: false

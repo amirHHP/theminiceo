@@ -264,6 +264,9 @@ defaultContentLanguageInSubdir = false
     # آدرس API پورتال دوره‌ها (متصل به route اختصاصی روی دامنه اصلی بدون نیاز به workers.dev)
     apiUrl = "https://theminiceo.ir"
 
+  [params.paywall]
+    apiUrl = "https://theminiceo.ir"
+
 [imaging]
   resampleFilter = "CatmullRom"
   [imaging.jpeg]

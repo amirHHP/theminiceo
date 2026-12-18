@@ -1,8 +1,10 @@
 ---
 title: "شمارش استفاده از ابزارها"
+date: 2026-10-29
 description: "چهار عدد ابزارهای تعاملی: باز شدن، رسیدن به نتیجه، کپی یا لینک، و ایمیل."
 layout: hextra-home
 toc: false
+noindex: true
 sidebar:
   exclude: true
 sitemap:
@@ -40,7 +42,11 @@ sitemap:
     return td;
   }
 
-  fetch("https://theminiceo-paywall.ah-hosseini1372.workers.dev/api/tool-stats")
+  var statsUrl = (window.location.hostname === "theminiceo.ir" || window.location.hostname === "www.theminiceo.ir")
+    ? "/api/tool-stats"
+    : "https://theminiceo.ir/api/tool-stats";
+
+  fetch(statsUrl)
     .then(function (res) { return res.json(); })
     .then(function (data) {
       if (!data || !data.ok) throw new Error("stats");

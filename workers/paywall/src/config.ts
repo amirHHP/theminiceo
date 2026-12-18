@@ -157,3 +157,25 @@ export function formatUsdtAmount(rawUnits: bigint, decimals: number): string {
   const fracStr = remainder.toString().padStart(decimals, "0").slice(0, 2);
   return `${whole}.${fracStr}`;
 }
+
+/**
+ * Parses a decimal USDT string (e.g. "1.00", "5.5") into atomic BigInt units
+ * without floating-point rounding errors. Returns null if invalid.
+ */
+export function parseUsdtToUnits(amountStr: string, decimals: number): bigint | null {
+  if (typeof amountStr !== "string") return null;
+  const trimmed = amountStr.trim();
+  const match = trimmed.match(/^(\d+)(?:\.(\d+))?$/);
+  if (!match) return null;
+
+  const whole = BigInt(match[1]);
+  const fracDigits = match[2] || "";
+  if (fracDigits.length > decimals) {
+    // Reject precision finer than token decimals unless trailing zeros
+    const extra = fracDigits.slice(decimals);
+    if (!/^0+$/.test(extra)) return null;
+  }
+  const paddedFrac = fracDigits.slice(0, decimals).padEnd(decimals, "0");
+  const frac = paddedFrac ? BigInt(paddedFrac) : 0n;
+  return whole * (10n ** BigInt(decimals)) + frac;
+}

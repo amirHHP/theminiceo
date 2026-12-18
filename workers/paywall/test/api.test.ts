@@ -540,4 +540,110 @@ describe("Worker API Endpoints & Router", () => {
     const res = await handleRequest(req, env);
     assert.equal(res.status, 404);
   });
+
+  test("POST /api/verify-payment resolves flagship books, reports, and NFC/NFD Persian slugs", async () => {
+    const slugsToTest = [
+      { bookId: "کتاب-inspired", expectedFilename: "INSPIRED_How_to_Create_Tech_Products_Customers_Love_by_Marty_Cagan.pdf" },
+      { bookId: "escaping-the-build-trap", expectedFilename: "Escaping_the_Build_Trap_How_Effective_Product_Management_Creates.pdf" },
+      { bookId: "گزارش-صنعت-پرداخت-ایران-نسخه-نهم", expectedFilename: "گزارش صنعت پرداخت ایران نسخه نهم.pdf" },
+      { bookId: "خلق-محصولات-آینده-راهنمای-هوش-مصنوعی-برای-مدیران-محصول", expectedFilename: "خلق_محصولات_آینده_راهنمای_هوش_مصنوعی_برای_مدیران_محصول.pdf" },
+    ];
+
+    for (let idx = 0; idx < slugsToTest.length; idx++) {
+      const { bookId, expectedFilename } = slugsToTest[idx];
+      const txHash = "0x" + String(idx + 1).padStart(2, "0") + "ab".repeat(31);
+      const mockRpcClient = {
+        async eth_getTransactionReceipt() {
+          return {
+            transactionHash: txHash,
+            blockNumber: "0x3000",
+            status: "0x1",
+            logs: [
+              {
+                address: NETWORKS.bsc.usdtContract,
+                topics: [
+                  ERC20_TRANSFER_TOPIC,
+                  topicAddress("0x" + "3".repeat(40)),
+                  topicAddress(DEFAULT_STORE_WALLET),
+                ],
+                data: dataValue(1000000000000000000n),
+              },
+            ],
+          };
+        },
+        async eth_blockNumber() {
+          return 0x3020n;
+        },
+      } as unknown as any;
+
+      const res = await handleRequest(
+        new Request("https://theminiceo.ir/api/verify-payment", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            network: "bsc",
+            txHash,
+            bookId,
+            email: "reader@example.com",
+          }),
+        }),
+        { ...env, CUSTOM_RPC_CLIENT: mockRpcClient, DB: createMockD1() }
+      );
+      assert.equal(res.status, 200, `Expected 200 for ${bookId}`);
+      const json = (await res.json()) as any;
+      assert.equal(json.book.filename, expectedFilename);
+    }
+  });
+
+  test("POST /api/verify-payment checks R2 head before redeeming and fails closed without HMAC secret", async () => {
+    const txHash = "0x" + "cc".repeat(32);
+    const db = createMockD1();
+    const mockBucket = {
+      async head() {
+        return null;
+      },
+      async get() {
+        return null;
+      },
+    } as unknown as R2Bucket;
+
+    const missingFileRes = await handleRequest(
+      new Request("https://theminiceo.ir/api/verify-payment", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          network: "bsc",
+          txHash,
+          bookId: "non-existent-book",
+          email: "reader@example.com",
+        }),
+      }),
+      { ...env, BOOKS_BUCKET: mockBucket, DB: db }
+    );
+    assert.equal(missingFileRes.status, 404);
+    const missingJson = (await missingFileRes.json()) as any;
+    assert.equal(missingJson.error, "FILE_NOT_FOUND");
+    assert.equal(await db.prepare("SELECT * FROM redeemed_transactions WHERE tx_hash = ?").bind(txHash).first(), null);
+
+    const noSecretRes = await handleRequest(
+      new Request("https://theminiceo.ir/api/download?token=a.b"),
+      { ...env, DOWNLOAD_HMAC_SECRET: "" }
+    );
+    assert.equal(noSecretRes.status, 503);
+    const noSecretJson = (await noSecretRes.json()) as any;
+    assert.equal(noSecretJson.error, "SERVER_MISCONFIGURED");
+  });
+
+  test("CORS allowlist echoes allowed origin and sets Vary: Origin", async () => {
+    const res = await handleRequest(
+      new Request("https://theminiceo.ir/api/config", {
+        method: "GET",
+        headers: { Origin: "https://www.theminiceo.ir" },
+      }),
+      { ...env, ALLOWED_ORIGIN: "https://theminiceo.ir,https://www.theminiceo.ir" }
+    );
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("Access-Control-Allow-Origin"), "https://www.theminiceo.ir");
+    assert.equal(res.headers.get("Vary"), "Origin");
+  });
 });

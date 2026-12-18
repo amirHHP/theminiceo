@@ -57,4 +57,4 @@ After three years of teamwork and one year managing a four-person team at a news
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/human-blockers.pdf" title="Download Human Blockers (Full English Edition)" size="5.2 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/human-blockers.pdf" title="Download Human Blockers (Full English Edition)" size="5.2 MB" format="PDF" lang="English" status="unavailable" >}}

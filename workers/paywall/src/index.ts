@@ -67,14 +67,33 @@ interface BookManifestEntry {
 }
 
 const manifest = manifestData as Record<string, BookManifestEntry>;
+const manifestByNormalizedKey = new Map<string, BookManifestEntry>();
+for (const [key, entry] of Object.entries(manifest)) {
+  const lower = key.trim().toLowerCase();
+  manifestByNormalizedKey.set(lower, entry);
+  manifestByNormalizedKey.set(lower.normalize("NFC"), entry);
+  manifestByNormalizedKey.set(lower.normalize("NFD"), entry);
+}
 
 /**
- * Builds standard CORS headers
+ * Builds standard CORS headers (supports "*" or comma-separated origin allowlist)
  */
 export function getCorsHeaders(origin?: string | null, allowedOriginSetting?: string): Headers {
   const headers = new Headers();
-  const allowOrigin = allowedOriginSetting || "*";
-  headers.set("Access-Control-Allow-Origin", origin && allowedOriginSetting === origin ? origin : allowOrigin);
+  const rawSetting = (allowedOriginSetting || "*").trim();
+
+  if (rawSetting === "*") {
+    headers.set("Access-Control-Allow-Origin", "*");
+  } else {
+    const allowed = rawSetting
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const matched = origin && allowed.includes(origin) ? origin : allowed[0] || "*";
+    headers.set("Access-Control-Allow-Origin", matched);
+    headers.set("Vary", "Origin");
+  }
+
   headers.set("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   headers.set("Access-Control-Allow-Headers", "Content-Type, Authorization, Accept");
   headers.set("Access-Control-Max-Age", "86400");
@@ -94,22 +113,26 @@ function jsonResponse(data: unknown, status = 200, extraHeaders?: HeadersInit): 
 }
 
 /**
- * Looks up book metadata from bundled manifest or creates fallback
+ * Looks up book metadata from bundled manifest (supporting NFC/NFD normalization) or creates fallback
  */
 function resolveBook(bookId: string): BookManifestEntry {
-  const normalizedId = bookId.trim().toLowerCase();
-  if (manifest[normalizedId]) {
-    return manifest[normalizedId];
+  const trimmed = bookId.trim();
+  const lower = trimmed.toLowerCase();
+  const fromMap =
+    manifestByNormalizedKey.get(lower) ||
+    manifestByNormalizedKey.get(lower.normalize("NFC")) ||
+    manifestByNormalizedKey.get(lower.normalize("NFD"));
+  if (fromMap) {
+    return fromMap;
   }
-  // Check without hyphens or exact match
-  if (manifest[bookId]) {
-    return manifest[bookId];
+  if (manifest[trimmed]) {
+    return manifest[trimmed];
   }
   // Fallback representation
   return {
-    id: bookId,
-    title: bookId.replace(/[-_]/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
-    filename: `${bookId}.pdf`,
+    id: trimmed,
+    title: trimmed.replace(/[-_]/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
+    filename: `${trimmed}.pdf`,
     format: "PDF",
     sizeStr: "2.0 MB",
   };
@@ -165,7 +188,18 @@ export async function handleRequest(request: Request, env: Env, ctx?: ExecutionC
       );
     }
 
-    const hmacSecret = env.DOWNLOAD_HMAC_SECRET || "paywall-secret-key-theminiceo-2026-prod";
+    const hmacSecret = env.DOWNLOAD_HMAC_SECRET?.trim();
+    if (!hmacSecret) {
+      return jsonResponse(
+        {
+          success: false,
+          error: "SERVER_MISCONFIGURED",
+          message: "Download signing secret is not configured.",
+        },
+        503,
+        corsHeaders
+      );
+    }
     const verification = await verifyDownloadToken(token, hmacSecret);
 
     if (!verification.valid || !verification.payload) {
@@ -371,6 +405,36 @@ export async function handleRequest(request: Request, env: Env, ctx?: ExecutionC
 
     const email = rawEmail.trim();
 
+    const hmacSecret = env.DOWNLOAD_HMAC_SECRET?.trim();
+    if (!hmacSecret) {
+      return jsonResponse(
+        {
+          success: false,
+          error: "SERVER_MISCONFIGURED",
+          message: "Download signing secret is not configured.",
+        },
+        503,
+        corsHeaders
+      );
+    }
+
+    // Resolve Book Metadata & Verify File Availability BEFORE Redeeming Transaction
+    const book = resolveBook(bookId);
+    if (env.BOOKS_BUCKET && typeof env.BOOKS_BUCKET.head === "function") {
+      const headObj = await env.BOOKS_BUCKET.head(book.filename);
+      if (!headObj) {
+        return jsonResponse(
+          {
+            success: false,
+            error: "FILE_NOT_FOUND",
+            message: "The requested book file is currently unavailable in storage. Your transaction was not redeemed.",
+          },
+          404,
+          corsHeaders
+        );
+      }
+    }
+
     // Execute On-Chain Verification
     const storeWallet = env.STORE_WALLET_ADDRESS || DEFAULT_STORE_WALLET;
     const verification = await verifyPaymentOnChain(
@@ -421,9 +485,7 @@ export async function handleRequest(request: Request, env: Env, ctx?: ExecutionC
       );
     }
 
-    // Resolve Book Metadata & Generate Expiring Download Token
-    const book = resolveBook(bookId);
-    const hmacSecret = env.DOWNLOAD_HMAC_SECRET || "paywall-secret-key-theminiceo-2026-prod";
+    // Generate Expiring Download Token
     const baseUrl = env.BASE_URL || "https://theminiceo.ir";
 
     const { token, expiresAt } = await generateDownloadToken(

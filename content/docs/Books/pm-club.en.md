@@ -57,4 +57,4 @@ provides a durable competitive advantage for modern product practitioners and or
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/pm-club-guide.pdf" title="Download Product Managers Club (Full English Edition)" size="2.5 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/pm-club-guide.pdf" title="Download Product Managers Club (Full English Edition)" size="2.5 MB" format="PDF" lang="English" status="unavailable" >}}

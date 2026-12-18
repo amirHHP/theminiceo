@@ -67,4 +67,4 @@ If you have trouble paying, please transfer the purchase amount to card number 6
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/survival-guide-for-product-managers.pdf" title="Download Survival Guide for Product Managers (Full English Edition)" size="4.5 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/survival-guide-for-product-managers.pdf" title="Download Survival Guide for Product Managers (Full English Edition)" size="4.5 MB" format="PDF" lang="English" status="unavailable" >}}

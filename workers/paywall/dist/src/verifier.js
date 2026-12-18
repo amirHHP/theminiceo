@@ -2,7 +2,7 @@
  * Payment Verification Engine
  * Direct On-Chain EVM Payment Verification against Public RPC Nodes
  */
-import { DEFAULT_STORE_WALLET, ERC20_TRANSFER_TOPIC, formatUsdtAmount, getNetworkConfig, isValidTxHash, } from "./config.js";
+import { DEFAULT_STORE_WALLET, DEFAULT_USDT_PRICE, ERC20_TRANSFER_TOPIC, formatUsdtAmount, getNetworkConfig, isValidTxHash, parseUsdtToUnits, } from "./config.js";
 import { isTransactionRedeemed } from "./replay.js";
 import { EvmRpcClient, RpcConnectionError } from "./rpc.js";
 /**
@@ -62,7 +62,7 @@ export const DIAGNOSTIC_ERRORS = {
     INSUFFICIENT_AMOUNT: {
         status: 400,
         code: "INSUFFICIENT_AMOUNT",
-        message: (actualUsdt) => `Payment amount is insufficient. Received ${actualUsdt} USDT; required amount is 1.00 USDT.`,
+        message: (actualUsdt, expectedUsdt = DEFAULT_USDT_PRICE) => `Payment amount is insufficient. Received ${actualUsdt} USDT; required amount is ${expectedUsdt} USDT.`,
     },
     RPC_CONNECTION_FAILURE: {
         status: 503,
@@ -196,6 +196,8 @@ export async function verifyPaymentOnChain(req, env, options) {
             message: DIAGNOSTIC_ERRORS.INSUFFICIENT_CONFIRMATIONS.message(confirmations, networkConfig.minConfirmations),
         };
     }
+    const configuredPrice = env.USDT_PRICE?.trim() || DEFAULT_USDT_PRICE;
+    const requiredMinUnits = parseUsdtToUnits(configuredPrice, networkConfig.decimals) ?? networkConfig.minUnits;
     // 9. Multi-Log Traversal: Parse and Validate ERC-20 Transfer Event
     const logs = Array.isArray(receipt.logs) ? receipt.logs : [];
     const normalizedTransferTopic = ERC20_TRANSFER_TOPIC.toLowerCase();
@@ -238,7 +240,7 @@ export async function verifyPaymentOnChain(req, env, options) {
             continue;
         }
         // From here, log IS canonical USDT AND sent to store wallet
-        if (value < networkConfig.minUnits) {
+        if (value < requiredMinUnits) {
             detectedInsufficientAmountUnits = value;
             continue;
         }
@@ -254,7 +256,7 @@ export async function verifyPaymentOnChain(req, env, options) {
                 success: false,
                 status: DIAGNOSTIC_ERRORS.INSUFFICIENT_AMOUNT.status,
                 error: DIAGNOSTIC_ERRORS.INSUFFICIENT_AMOUNT.code,
-                message: DIAGNOSTIC_ERRORS.INSUFFICIENT_AMOUNT.message(actualUsdtStr),
+                message: DIAGNOSTIC_ERRORS.INSUFFICIENT_AMOUNT.message(actualUsdtStr, configuredPrice),
             };
         }
         if (detectedWrongRecipient !== null) {

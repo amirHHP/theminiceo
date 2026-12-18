@@ -68,4 +68,4 @@ provides a durable competitive advantage for modern product practitioners and or
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/Roadmap_The_Get-It-Together_Guide.pdf" title="Download Roadmap: The Get-It-Together Guide (Full English Edition)" size="12.0 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/Roadmap_The_Get-It-Together_Guide.pdf" title="Download Roadmap: The Get-It-Together Guide (Full English Edition)" size="12.0 MB" format="PDF" lang="English" status="unavailable" >}}

@@ -3,6 +3,7 @@
  * Kept off the payment routes. Emails are stored in D1; the public stats
  * response has counts only.
  */
+import { escapeHtml } from "./email.js";
 export const TOOL_NAMES = [
     "jtbd",
     "sprint",
@@ -100,12 +101,6 @@ async function bumpEvent(db, tool, event, now = Date.now()) {
        ON CONFLICT(day, tool, event) DO UPDATE SET count = count + 1`)
         .bind(utcDay(now), tool, event)
         .run();
-}
-function escapeHtml(value) {
-    return value.replace(/[&<>"']/g, (ch) => {
-        const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
-        return map[ch];
-    });
 }
 async function sendSummaryEmail(env, to, tool, lang, summary, shareUrl) {
     const fa = lang !== "en";

@@ -77,4 +77,4 @@ provides a durable competitive advantage for modern product practitioners and or
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/pm-workshop-syllabus.pdf" title="Download Fast-Track PM Workshop (Full English Edition)" size="3.0 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/pm-workshop-syllabus.pdf" title="Download Fast-Track PM Workshop (Full English Edition)" size="3.0 MB" format="PDF" lang="English" status="unavailable" >}}

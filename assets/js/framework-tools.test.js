@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const tools = require("../../static/js/framework-tools.js");
+const tools = require("./framework-tools.js");
 
 test("buildJobStory returns empty when all fields are blank", () => {
   assert.equal(tools.buildJobStory({ lang: "fa" }), "");

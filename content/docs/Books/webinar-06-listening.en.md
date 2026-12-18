@@ -57,4 +57,4 @@ provides a durable competitive advantage for modern product practitioners and or
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/webinar-06-listening.pdf" title="Download Lean Listening Webinar (Full English Edition)" size="3.5 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/webinar-06-listening.pdf" title="Download Lean Listening Webinar (Full English Edition)" size="3.5 MB" format="PDF" lang="English" status="unavailable" >}}

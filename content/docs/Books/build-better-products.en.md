@@ -70,4 +70,4 @@ provides a durable competitive advantage for modern product practitioners and or
 
 ### 📥 Download Book File
 
-{{< book-download url="https://dl.theminiceo.ir/build-better-products.pdf" title="Download Build Better Products (Full English Edition)" size="15.3 MB" format="PDF" lang="English" >}}
+{{< book-download url="https://dl.theminiceo.ir/build-better-products.pdf" title="Download Build Better Products (Full English Edition)" size="15.3 MB" format="PDF" lang="English" status="unavailable" >}}

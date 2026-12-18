@@ -14,10 +14,73 @@
 {{ $bookId := .Get "id" | default (.Page.File.TranslationBaseName | default "book") }}
 {{ $storeWallet := "0x4370D6c7A90A2f1d57C9788233792152A95204C7" }}
 {{ $price := .Get "price" | default "1.00" }}
+{{ $apiBase := .Site.Params.paywall.apiUrl | default .Site.Params.coursePortal.apiUrl | default "https://theminiceo.ir" }}
+{{ $status := .Get "status" | default "" }}
+{{ $isExternal := and $url (strings.HasPrefix $url "http") (not (strings.Contains $url "dl.theminiceo.ir")) }}
 
+{{ if eq $status "unavailable" }}
+<div class="paywall-wrapper not-prose">
+  <div class="paywall-header">
+    <div class="paywall-title-group">
+      <div class="paywall-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" class="hx:w-6 hx:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+        </svg>
+      </div>
+      <div>
+        <div class="paywall-title">{{ $title }}</div>
+        <div class="paywall-meta">
+          <span class="paywall-badge paywall-badge-blue">{{ $format }}</span>
+          {{ if $size }}<span>•</span><span>{{ $sizePrefix }}{{ $size }}</span>{{ end }}
+          {{ if $lang }}<span>•</span><span>{{ $langPrefix }}{{ $lang }}</span>{{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hx:p-5">
+    <div class="paywall-notice paywall-notice-warning">
+      <div>
+        {{ if $isEn }}
+          This page contains an editorial overview and study notes only; no standalone PDF download file is attached for this title.
+        {{ else }}
+          این صفحه شامل خلاصه و یادداشت‌های تحلیلی است و فایل PDF مستقلی برای دانلود ثبت نشده است.
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</div>
+{{ else if $isExternal }}
+<div class="paywall-wrapper not-prose">
+  <div class="paywall-header">
+    <div class="paywall-title-group">
+      <div class="paywall-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" class="hx:w-6 hx:h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg>
+      </div>
+      <div>
+        <div class="paywall-title">{{ $title }}</div>
+        <div class="paywall-meta">
+          <span class="paywall-badge paywall-badge-blue">{{ $format }}</span>
+          {{ if $size }}<span>•</span><span>{{ $sizePrefix }}{{ $size }}</span>{{ end }}
+          {{ if $lang }}<span>•</span><span>{{ $langPrefix }}{{ $lang }}</span>{{ end }}
+          <span>•</span>
+          <span class="paywall-badge paywall-badge-green">{{ cond $isEn "Free External Source" "منبع آزاد خارجی" }}</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <a href="{{ $url }}" target="_blank" rel="noopener noreferrer" class="paywall-download-cta">
+        <span>{{ $btnText }}</span>
+      </a>
+    </div>
+  </div>
+</div>
+{{ else }}
 <div class="paywall-wrapper not-prose js-paywall-container"
      data-paywall-container="true"
      data-paywall-url="{{ $url }}"
+     data-api-base="{{ $apiBase }}"
      data-book-id="{{ $bookId }}"
      data-book-title="{{ $title }}"
      data-book-size="{{ $size }}"
@@ -179,3 +242,4 @@
     </div>
   </div>
 </div>
+{{ end }}

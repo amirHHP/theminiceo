@@ -4,6 +4,8 @@
  * response has counts only.
  */
 
+import { escapeHtml } from "./email.js";
+
 export const TOOL_NAMES = [
   "jtbd",
   "sprint",
@@ -125,13 +127,6 @@ async function bumpEvent(db: D1Database, tool: string, event: string, now = Date
     )
     .bind(utcDay(now), tool, event)
     .run();
-}
-
-function escapeHtml(value: string): string {
-  return value.replace(/[&<>"']/g, (ch) => {
-    const map: Record<string, string> = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
-    return map[ch];
-  });
 }
 
 async function sendSummaryEmail(

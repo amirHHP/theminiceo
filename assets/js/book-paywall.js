@@ -8,6 +8,30 @@
 
   const STORE_WALLET = "0x4370D6c7A90A2f1d57C9788233792152A95204C7";
   const DEFAULT_PRICE = "1.00";
+  const DEFAULT_API_BASE = "https://theminiceo.ir";
+
+  function parsePriceToUnits(priceStr, decimals) {
+    const clean = String(priceStr || DEFAULT_PRICE).trim();
+    const match = clean.match(/^(\d+)(?:\.(\d+))?$/);
+    if (!match) {
+      return 10n ** BigInt(decimals);
+    }
+    const whole = BigInt(match[1]);
+    const fracDigits = (match[2] || "").slice(0, decimals).padEnd(decimals, "0");
+    const frac = fracDigits ? BigInt(fracDigits) : 0n;
+    return whole * (10n ** BigInt(decimals)) + frac;
+  }
+
+  function resolveVerifyEndpoint(container) {
+    if (window.PAYWALL_API_URL) {
+      return window.PAYWALL_API_URL;
+    }
+    if (window.location && (window.location.hostname === "theminiceo.ir" || window.location.hostname === "www.theminiceo.ir")) {
+      return "/api/verify-payment";
+    }
+    const base = (container.dataset.apiBase || DEFAULT_API_BASE).replace(/\/+$/, "");
+    return `${base}/api/verify-payment`;
+  }
 
   const NETWORKS = {
     bsc: {
@@ -45,7 +69,8 @@
       copyAddr: "کپی آدرس",
       verifying: "در حال استعلام از گره‌های بلاکچین...",
       pending: "تراکنش روی شبکه ارسال شده و در انتظار ثبت در بلاک است. سیستم تا چند ثانیه دیگر مجدداً وضعیت را بررسی می‌کند...",
-      confirmed: "پرداخت ۱ تتر با موفقیت تأیید شد! فایل برای دانلود آماده است و نسخه پشتیبان به ایمیل ارسال شد.",
+      pendingTimeout: "تراکنش هنوز در حال دریافت تاییدیه شبکه است. لطفاً حدود ۳۰ ثانیه دیگر دوباره روی دکمه تأیید کلیک کنید.",
+      confirmed: "پرداخت {price} تتر با موفقیت تأیید شد! فایل برای دانلود آماده است و نسخه پشتیبان به ایمیل ارسال شد.",
       downloadNow: "دانلود نسخه کامل کتاب (PDF)",
       invalidEmail: "لطفاً یک آدرس ایمیل معتبر وارد کنید.",
       invalidTxHash: "شناسه تراکنش باید یک هش معتبر هگزادسیمال با فرمت 0x باشد (۶۶ کاراکتر).",
@@ -55,12 +80,13 @@
         TRANSACTION_NOT_FOUND: "تراکنش روی این شبکه یافت نشد. لطفاً از نهایی شدن تراکنش و انتخاب شبکه درست اطمینان حاصل کنید.",
         TRANSACTION_FAILED: "تراکنش در بلاکچین ناموفق (Reverted) شده است.",
         TRANSACTION_ALREADY_REDEEMED: "این تراکنش قبلاً مصرف شده است و امکان استفاده مجدد ندارد.",
-        INSUFFICIENT_AMOUNT: "مبلغ دریافتی کمتر از ۱ تتر است.",
+        INSUFFICIENT_AMOUNT: "مبلغ دریافتی کمتر از {price} تتر است.",
         WRONG_RECIPIENT: "آدرس کیف‌پول مقصد با آدرس فروشگاه مطابقت ندارد.",
         INVALID_TOKEN_CONTRACT: "توکن انتقال یافته، قرارداد رسمی تتر (USDT) روی این شبکه نیست.",
         UNSUPPORTED_NETWORK: "شبکه انتخاب شده پشتیبانی نمی‌شود.",
         RATE_LIMIT_EXCEEDED: "تعداد درخواست‌های شما بیش از حد مجاز است. لطفاً کمی بعد تلاش کنید.",
-        RPC_CONNECTION_FAILURE: "اختلال موقت در اتصال به نودهای شبکه بلاکچین. سیستم مجدداً تلاش خواهد کرد.",
+        RPC_CONNECTION_FAILURE: "اختلال موقت در اتصال به نودهای شبکه بلاکچین. لطفاً چند لحظه بعد دوباره تلاش کنید.",
+        FILE_NOT_FOUND: "فایل این کتاب در حال حاضر روی سرور موجود نیست؛ تراکنش شما مصرف نشده است.",
       },
     },
     en: {
@@ -68,7 +94,8 @@
       copyAddr: "Copy Address",
       verifying: "Querying blockchain RPC nodes...",
       pending: "Transaction detected. Waiting for block confirmations (auto-retrying in seconds)...",
-      confirmed: "Payment of 1 USDT verified successfully! File is ready for download and a backup link was emailed.",
+      pendingTimeout: "Transaction is still awaiting block confirmations. Please wait ~30 seconds and click Verify again with the same TxHash.",
+      confirmed: "Payment of {price} USDT verified successfully! File is ready for download and a backup link was emailed.",
       downloadNow: "Download Full Book (PDF)",
       invalidEmail: "Please provide a valid email address.",
       invalidTxHash: "Transaction hash must be a valid 0x-prefixed 66-character hex string.",
@@ -78,12 +105,13 @@
         TRANSACTION_NOT_FOUND: "Transaction not found on this chain. Ensure the transaction is mined and correct network is chosen.",
         TRANSACTION_FAILED: "Transaction was reverted on-chain.",
         TRANSACTION_ALREADY_REDEEMED: "This transaction hash has already been redeemed.",
-        INSUFFICIENT_AMOUNT: "Transferred amount is less than 1 USDT.",
+        INSUFFICIENT_AMOUNT: "Transferred amount is less than {price} USDT.",
         WRONG_RECIPIENT: "Recipient address does not match the store wallet.",
         INVALID_TOKEN_CONTRACT: "Transferred token is not genuine USDT on this network.",
         UNSUPPORTED_NETWORK: "The selected network is not supported.",
         RATE_LIMIT_EXCEEDED: "Too many requests. Please wait a moment.",
-        RPC_CONNECTION_FAILURE: "Temporary RPC connectivity issue. Retrying...",
+        RPC_CONNECTION_FAILURE: "Temporary RPC connectivity issue. Please try again in a moment.",
+        FILE_NOT_FOUND: "This book file is not currently available in storage; your transaction was not redeemed.",
       },
     },
   };
@@ -96,6 +124,8 @@
     const t = I18N[lang];
     const bookId = container.dataset.bookId || "book";
     const storeWallet = container.dataset.storeWallet || STORE_WALLET;
+
+    const bookPrice = container.dataset.bookPrice || DEFAULT_PRICE;
 
     const networkSelect = container.querySelector(".js-paywall-network");
     const walletDisplay = container.querySelector(".js-paywall-wallet");
@@ -125,17 +155,40 @@
 
     updateQr();
 
-    // Copy Wallet Address
+    // Copy Wallet Address (preserves SVG icon and supports fallback)
     if (copyBtn) {
       copyBtn.addEventListener("click", function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(storeWallet).then(() => {
-            const originalText = copyBtn.innerText;
-            copyBtn.innerText = t.copied;
+        const labelSpan = copyBtn.querySelector("span");
+        const setCopiedState = () => {
+          if (labelSpan) {
+            const original = labelSpan.textContent;
+            labelSpan.textContent = t.copied;
             setTimeout(() => {
-              copyBtn.innerText = originalText;
+              labelSpan.textContent = original;
             }, 2000);
-          });
+          } else {
+            const originalText = copyBtn.textContent;
+            copyBtn.textContent = t.copied;
+            setTimeout(() => {
+              copyBtn.textContent = originalText;
+            }, 2000);
+          }
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(storeWallet).then(setCopiedState).catch(() => {});
+        } else {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = storeWallet;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            setCopiedState();
+          } catch {}
         }
       });
     }
@@ -180,12 +233,9 @@
             console.warn("Chain switch note:", switchErr);
           }
 
-          // 3. Encode ERC20 transfer(address, uint256)
-          // Selector for transfer(address,uint256) is 0xa9059cbb
+          // 3. Encode ERC20 transfer(address, uint256) using exact BigInt decimal math
           const cleanRecipient = storeWallet.toLowerCase().replace("0x", "").padStart(64, "0");
-          // Calculate raw amount dynamically based on book price (default 1.00 USDT)
-          const priceNum = parseFloat(container.dataset.bookPrice || DEFAULT_PRICE) || 1.0;
-          const rawAmount = (BigInt(Math.round(priceNum * (10 ** net.decimals)))).toString(16).padStart(64, "0");
+          const rawAmount = parsePriceToUnits(bookPrice, net.decimals).toString(16).padStart(64, "0");
           const callData = "0xa9059cbb" + cleanRecipient + rawAmount;
 
           showNotice(t.verifying, "warning");
@@ -241,8 +291,7 @@
       }
 
       try {
-        const workerBase = "https://theminiceo-paywall.ah-hosseini1372.workers.dev";
-        const verifyEndpoint = window.PAYWALL_API_URL || (window.location.pathname.startsWith("/api") ? "/api/verify-payment" : `${workerBase}/api/verify-payment`);
+        const verifyEndpoint = resolveVerifyEndpoint(container);
         const res = await fetch(verifyEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -259,13 +308,14 @@
         if (res.status === 200 && data.success) {
           // Success!
           isPolling = false;
+          pollAttempts = 0;
           clearNotice();
           if (noticeBox) noticeBox.style.display = "none";
 
           if (successBox) {
             successBox.style.display = "block";
             const msgEl = successBox.querySelector(".js-paywall-success-msg");
-            if (msgEl) msgEl.innerText = t.confirmed;
+            if (msgEl) msgEl.innerText = t.confirmed.replace("{price}", bookPrice);
           }
 
           if (downloadCta && data.downloadUrl) {
@@ -283,25 +333,30 @@
         }
 
         if (res.status === 202) {
-          // Pending confirmations -> auto poll
-          showNotice(
-            `<span class="paywall-spinner" style="border-top-color:#d97706;border-color:rgba(217,119,6,0.3)"></span> <span>${t.pending}</span>`,
-            "warning"
-          );
-
+          // Pending confirmations -> auto poll up to MAX_POLLS
           if (pollAttempts < MAX_POLLS) {
+            showNotice(
+              `<span class="paywall-spinner" style="border-top-color:#d97706;border-color:rgba(217,119,6,0.3)"></span> <span>${t.pending}</span>`,
+              "warning"
+            );
             isPolling = true;
             pollAttempts++;
             setTimeout(handleVerification, 4000);
             return;
           }
+
+          isPolling = false;
+          pollAttempts = 0;
+          showNotice(t.pendingTimeout, "warning");
+          return;
         }
 
         // Error handling
         isPolling = false;
         pollAttempts = 0;
         const errKey = data.error;
-        const errMsg = (t.errors && t.errors[errKey]) || data.message || `Error (${res.status})`;
+        const rawErrMsg = (t.errors && t.errors[errKey]) || data.message || `Error (${res.status})`;
+        const errMsg = rawErrMsg.replace("{price}", bookPrice);
         showNotice(errMsg, "error");
       } catch (networkErr) {
         console.error("Payment verification network error:", networkErr);

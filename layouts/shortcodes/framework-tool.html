@@ -1,6 +1,7 @@
 {{- $name := .Get "name" -}}
 {{- $lang := .Page.Language.Lang | default "fa" -}}
-<div class="fw-tool not-prose" data-fw-tool="{{ $name }}" data-lang="{{ $lang }}"></div>
+{{- $apiUrl := .Site.Params.paywall.apiUrl | default .Site.Params.coursePortal.apiUrl | default "https://theminiceo.ir" -}}
+<div class="fw-tool not-prose" data-fw-tool="{{ $name }}" data-lang="{{ $lang }}" data-api-base="{{ $apiUrl }}"></div>
 <noscript>
   {{- if eq $lang "en" }}
   <p>Turn on JavaScript to use the interactive tool on this page.</p>

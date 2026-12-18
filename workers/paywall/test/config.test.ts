@@ -7,6 +7,7 @@ import {
   isValidTxHash,
   isValidEthAddress,
   formatUsdtAmount,
+  parseUsdtToUnits,
   DEFAULT_STORE_WALLET,
   DEFAULT_USDT_PRICE,
   ERC20_TRANSFER_TOPIC,
@@ -89,6 +90,15 @@ describe("Multi-Chain Network Configuration", () => {
     assert.equal(formatUsdtAmount(1000000n, 6), "1.00");
     assert.equal(formatUsdtAmount(10000000n, 6), "10.00");
     assert.equal(formatUsdtAmount(4990000n, 6), "4.99");
+  });
+
+  test("parseUsdtToUnits converts decimal price strings to exact BigInt units", () => {
+    assert.equal(parseUsdtToUnits("1.00", 18), 1000000000000000000n);
+    assert.equal(parseUsdtToUnits("1.15", 18), 1150000000000000000n);
+    assert.equal(parseUsdtToUnits("5", 6), 5000000n);
+    assert.equal(parseUsdtToUnits("0.99", 6), 990000n);
+    assert.equal(parseUsdtToUnits("invalid", 6), null);
+    assert.equal(parseUsdtToUnits("-1.00", 6), null);
   });
 
   test("Constants integrity", () => {
