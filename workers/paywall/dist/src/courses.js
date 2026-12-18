@@ -5,8 +5,8 @@
  */
 import { base64UrlDecode, base64UrlEncode } from "./token.js";
 import { createS3PresignedGetUrl } from "./s3-presign.js";
-import { sendGenericEmail } from "./email.js";
-import { parseRangeHeader, sanitizeSlug } from "./storage.js";
+import { sendGenericEmail, escapeHtml } from "./email.js";
+import { parseRangeHeader, sanitizeDownloadFilename } from "./storage.js";
 import { COURSE_CATALOG, getCourseDefinition, getCourseLesson, } from "./courses-data.js";
 const enc = new TextEncoder();
 const courseSchemaReady = new WeakMap();
@@ -32,9 +32,8 @@ function isValidEmail(email) {
     return email.length > 3 && email.length <= 200 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
 function getCourseSecret(env) {
-    return (env.COURSE_SESSION_SECRET?.trim() ||
-        env.DOWNLOAD_HMAC_SECRET?.trim() ||
-        "paywall-secret-key-theminiceo-2026-prod");
+    const secret = env.COURSE_SESSION_SECRET?.trim() || env.DOWNLOAD_HMAC_SECRET?.trim();
+    return secret || null;
 }
 function constantTimeEqual(a, b) {
     const aBytes = enc.encode(a);
@@ -263,7 +262,12 @@ function buildLoginUrl(baseUrl, magicToken, lang) {
 }
 async function sendCourseLoginEmail(params) {
     const fa = params.lang !== "en";
-    const greeting = params.studentName ? (fa ? `${params.studentName} عزیز،` : `Hi ${params.studentName},`) : fa ? "سلام،" : "Hello,";
+    const safeName = escapeHtml(params.studentName || "");
+    const safeCourseTitle = escapeHtml(params.courseTitle || "");
+    const safeMagicUrl = escapeHtml(params.magicUrl);
+    const safeZeegUrl = params.zeegUrl ? escapeHtml(params.zeegUrl) : "";
+    const safeOtp = params.otpCode ? escapeHtml(params.otpCode) : "";
+    const greeting = safeName ? (fa ? `${safeName} عزیز،` : `Hi ${safeName},`) : fa ? "سلام،" : "Hello,";
     const subject = params.isWelcome
         ? fa
             ? `دسترسی دوره «${params.courseTitle || "مدیرعامل کوچک"}» فعال شد — مدیرعامل کوچک`
@@ -271,17 +275,17 @@ async function sendCourseLoginEmail(params) {
         : fa
             ? `کد ورود به پورتال دوره‌های مدیرعامل کوچک${params.otpCode ? `: ${params.otpCode}` : ""}`
             : `Your TheMiniCEO Learning Portal Sign-In${params.otpCode ? `: ${params.otpCode}` : ""}`;
-    const otpSectionHtml = params.otpCode
+    const otpSectionHtml = safeOtp
         ? `<div style="margin:18px 0;padding:14px 18px;border-radius:10px;background:#0f172a;border:1px solid #334155;text-align:center;">
          <div style="font-size:12px;color:#94a3b8;margin-bottom:6px;">${fa ? "کد یک‌بارمصرف ورود (اعتبار ۱۵ دقیقه)" : "One-Time Sign-In Code (valid 15 min)"}</div>
-         <div style="font-size:28px;font-weight:800;letter-spacing:6px;color:#38bdf8;font-family:monospace;">${params.otpCode}</div>
+         <div style="font-size:28px;font-weight:800;letter-spacing:6px;color:#38bdf8;font-family:monospace;">${safeOtp}</div>
        </div>`
         : "";
-    const zeegSectionHtml = params.isWelcome && params.zeegUrl
+    const zeegSectionHtml = params.isWelcome && safeZeegUrl
         ? `<p style="margin:14px 0 0;font-size:13px;line-height:1.7;color:#cbd5e1;">
            ${fa
-            ? `برای هماهنگی جلسات ۱-به-۱ منتورشیپ می‌توانید از <a href="${params.zeegUrl}" style="color:#38bdf8;">لینک تقویم Zeeg</a> زمان دلخواه‌تان را رزرو کنید.`
-            : `You can schedule your private 1-on-1 mentorship calls anytime via <a href="${params.zeegUrl}" style="color:#38bdf8;">our Zeeg calendar</a>.`}
+            ? `برای هماهنگی جلسات ۱-به-۱ منتورشیپ می‌توانید از <a href="${safeZeegUrl}" style="color:#38bdf8;">لینک تقویم Zeeg</a> زمان دلخواه‌تان را رزرو کنید.`
+            : `You can schedule your private 1-on-1 mentorship calls anytime via <a href="${safeZeegUrl}" style="color:#38bdf8;">our Zeeg calendar</a>.`}
          </p>`
         : "";
     const html = `<!DOCTYPE html>
@@ -299,22 +303,22 @@ async function sendCourseLoginEmail(params) {
           <p style="margin:0 0 16px;font-size:14px;line-height:1.75;color:#cbd5e1;">
             ${params.isWelcome
         ? fa
-            ? `دسترسی شما به دوره <strong>${params.courseTitle || ""}</strong> در پورتال آموزشی فعال شد. از دکمه زیر می‌توانید مستقیم وارد جلسات دوره شوید:`
-            : `Your enrollment in <strong>${params.courseTitle || ""}</strong> is now active. Click below to enter your course workspace:`
+            ? `دسترسی شما به دوره <strong>${safeCourseTitle}</strong> در پورتال آموزشی فعال شد. از دکمه زیر می‌توانید مستقیم وارد جلسات دوره شوید:`
+            : `Your enrollment in <strong>${safeCourseTitle}</strong> is now active. Click below to enter your course workspace:`
         : fa
             ? "برای ورود به پنل دوره‌های آموزشی خود، روی دکمه زیر کلیک کنید یا کد ۶ رقمی زیر را در صفحه ورود وارد نمایید:"
             : "Click the button below to sign in to your Learning Portal, or enter the 6-digit code on the login page:"}
           </p>
           ${otpSectionHtml}
           <div style="text-align:center;margin:20px 0;">
-            <a href="${params.magicUrl}" style="display:inline-block;background:#059669;color:#ffffff;font-weight:700;font-size:15px;padding:13px 28px;border-radius:10px;text-decoration:none;">
+            <a href="${safeMagicUrl}" style="display:inline-block;background:#059669;color:#ffffff;font-weight:700;font-size:15px;padding:13px 28px;border-radius:10px;text-decoration:none;">
               ${fa ? "ورود مستقیم به دوره ←" : "Open Learning Portal →"}
             </a>
           </div>
           ${zeegSectionHtml}
           <p style="margin:18px 0 0;font-size:12px;color:#94a3b8;line-height:1.6;">
             ${fa ? "اگر دکمه باز نشد، این لینک را در مرورگر کپی کنید:" : "If the button does not work, copy this link:"}<br>
-            <span style="word-break:break-all;color:#38bdf8;">${params.magicUrl}</span>
+            <span style="word-break:break-all;color:#38bdf8;">${safeMagicUrl}</span>
           </p>
         </td></tr>
       </table>
@@ -322,8 +326,15 @@ async function sendCourseLoginEmail(params) {
   </table>
 </body>
 </html>`;
+    const textGreeting = params.studentName
+        ? fa
+            ? `${params.studentName} عزیز،`
+            : `Hi ${params.studentName},`
+        : fa
+            ? "سلام،"
+            : "Hello,";
     const textLines = [
-        greeting,
+        textGreeting,
         "",
         params.isWelcome
             ? fa
@@ -358,6 +369,10 @@ async function resolveStorageUrl(params) {
         if (!r2) {
             return { url: null, reason: "R2_NOT_CONFIGURED" };
         }
+        const secret = getCourseSecret(params.env);
+        if (!secret) {
+            return { url: null, reason: "SECRET_NOT_CONFIGURED" };
+        }
         const nowSec = Math.floor(Date.now() / 1000);
         const token = await signToken({
             purpose: "course-r2-media",
@@ -369,7 +384,7 @@ async function resolveStorageUrl(params) {
             download: params.download,
             exp: nowSec + MEDIA_TTL_SECONDS,
             nonce: randomHex(8),
-        }, getCourseSecret(params.env));
+        }, secret);
         const cleanBase = params.baseUrl.replace(/\/+$/, "");
         return { url: `${cleanBase}/api/courses/r2-media?token=${encodeURIComponent(token)}` };
     }
@@ -383,7 +398,7 @@ async function resolveStorageUrl(params) {
     if (!accessKeyId || !secretAccessKey) {
         return { url: null, reason: "ARVAN_NOT_CONFIGURED" };
     }
-    const safeName = sanitizeSlug(params.filename.replace(/\.[^.]+$/, "")) + (params.filename.match(/\.[^.]+$/)?.[0] || "");
+    const safeName = sanitizeDownloadFilename(params.filename);
     const url = await createS3PresignedGetUrl({
         endpoint,
         bucket,
@@ -399,8 +414,15 @@ async function resolveStorageUrl(params) {
     return { url };
 }
 async function requireStudentSession(request, env, cors) {
+    const secret = getCourseSecret(env);
+    if (!secret) {
+        return {
+            ok: false,
+            response: json({ ok: false, error: "SECRET_NOT_CONFIGURED" }, 503, cors),
+        };
+    }
     const token = getBearerToken(request);
-    const verified = await verifyToken(token, "course-session", getCourseSecret(env));
+    const verified = await verifyToken(token, "course-session", secret);
     if (!verified.valid) {
         return {
             ok: false,
@@ -409,7 +431,7 @@ async function requireStudentSession(request, env, cors) {
     }
     const email = normalizeEmail(verified.payload.email);
     if (!isValidEmail(email)) {
-        return { ok: false, error: "INVALID_SESSION", response: json({ ok: false, error: "INVALID_SESSION" }, 401, cors) };
+        return { ok: false, response: json({ ok: false, error: "INVALID_SESSION" }, 401, cors) };
     }
     return { ok: true, email };
 }
@@ -454,9 +476,13 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
     }
     // 1. Stream R2-backed course media (if any lesson uses storage: "r2")
     if (request.method === "GET" && pathname === "/api/courses/r2-media") {
+        const secret = getCourseSecret(env);
+        if (!secret) {
+            return json({ ok: false, error: "SECRET_NOT_CONFIGURED" }, 503, cors);
+        }
         const reqUrl = new URL(request.url);
         const token = reqUrl.searchParams.get("token") || "";
-        const verified = await verifyToken(token, "course-r2-media", getCourseSecret(env));
+        const verified = await verifyToken(token, "course-r2-media", secret);
         if (!verified.valid) {
             return json({ ok: false, error: verified.error }, verified.status, cors);
         }
@@ -475,7 +501,7 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
         headers.set("Accept-Ranges", "bytes");
         headers.set("Cache-Control", "private, no-transform, max-age=0");
         if (verified.payload.download) {
-            const safeName = sanitizeSlug(verified.payload.filename);
+            const safeName = sanitizeDownloadFilename(verified.payload.filename);
             headers.set("Content-Disposition", `attachment; filename="${safeName}"`);
         }
         let status = 200;
@@ -513,6 +539,9 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
     }
     const baseUrl = env.BASE_URL || "https://theminiceo.ir";
     const secret = getCourseSecret(env);
+    if (!secret) {
+        return json({ ok: false, error: "SECRET_NOT_CONFIGURED" }, 503, cors);
+    }
     const nowSec = Math.floor(Date.now() / 1000);
     // 2. POST /api/courses/auth/request-code
     if (request.method === "POST" && pathname === "/api/courses/auth/request-code") {
@@ -727,6 +756,21 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
                 .run();
             return json({ ok: true, email, courseId, status: "revoked" }, 200, cors);
         }
+        if (request.method === "GET" && pathname === "/api/courses/admin/courses") {
+            const courses = Object.values(COURSE_CATALOG).map((c) => ({
+                id: c.id,
+                title: c.title,
+                subtitle: c.subtitle,
+                lessons: c.lessons.map((l) => ({
+                    id: l.id,
+                    number: l.number,
+                    title: l.title,
+                    storage: l.storage,
+                    videoKey: l.videoKey || "",
+                })),
+            }));
+            return json({ ok: true, courses }, 200, cors);
+        }
         if (request.method === "GET" && pathname === "/api/courses/admin/enrollments") {
             const reqUrl = new URL(request.url);
             const courseId = reqUrl.searchParams.get("courseId")?.trim().toLowerCase();
@@ -822,6 +866,9 @@ export async function handleCourseRoutes(request, env, pathname, cors, ctx) {
                 completedLessons,
                 percent: totalLessons > 0 ? Math.round((completedLessons / totalLessons) * 100) : 0,
                 grantedAt: enr.granted_at,
+                paymentRef: enr.payment_ref || "",
+                zeegUrl: env.COURSE_ZEEG_URL || def.zeegUrl,
+                loyaltyCouponHint: def.loyaltyCouponHint || null,
             };
         })
             .filter(Boolean);

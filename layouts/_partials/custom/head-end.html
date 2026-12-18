@@ -62,8 +62,29 @@
     {{- if hugo.IsProduction -}}
       {{- $cpJs = $cpJs | minify | fingerprint -}}
     {{- end -}}
-    <script src="{{ $cpJs.RelPermalink }}" integrity="{{ $cpJs.Data.Integrity }}" defer></script>
+    <script src="{{ $cpJs.RelPermalink }}" integrity="{{ $cpJs.Data.Integrity }}" async></script>
   {{- else -}}
-    <script src="{{ "js/course-portal.js" | relURL }}" defer></script>
+    <script src="{{ "js/course-portal.js" | relURL }}" async></script>
+  {{- end -}}
+{{- end -}}
+{{- if .HasShortcode "course-admin" -}}
+  {{- $cpCss := resources.Get "css/course-portal.css" -}}
+  {{- if $cpCss -}}
+    {{- if hugo.IsProduction -}}
+      {{- $cpCss = $cpCss | minify | fingerprint -}}
+    {{- end -}}
+    <link rel="stylesheet" href="{{ $cpCss.RelPermalink }}" integrity="{{ $cpCss.Data.Integrity }}" />
+  {{- else -}}
+    <link rel="stylesheet" href="{{ "css/course-portal.css" | relURL }}" />
+  {{- end -}}
+
+  {{- $adminJs := resources.Get "js/course-admin.js" -}}
+  {{- if $adminJs -}}
+    {{- if hugo.IsProduction -}}
+      {{- $adminJs = $adminJs | minify | fingerprint -}}
+    {{- end -}}
+    <script src="{{ $adminJs.RelPermalink }}" integrity="{{ $adminJs.Data.Integrity }}" defer></script>
+  {{- else -}}
+    <script src="{{ "js/course-admin.js" | relURL }}" defer></script>
   {{- end -}}
 {{- end -}}

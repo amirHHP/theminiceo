@@ -109,7 +109,7 @@ Traditional software is **deterministic**, whereas modern AI models are **probab
                 id: "lesson-02",
                 number: 2,
                 module: {
-                    fa: "هفته اول: مبانی هوش مصنوعی و مهندسی پرامپت",
+                    fa: "هفته اول: مبانی مدیریت محصول در عصر هوش مصنوعی و مهندسی پرامپت",
                     en: "Week 1: AI Product Foundations & Prompt Engineering",
                 },
                 title: {
@@ -199,7 +199,7 @@ Traditional software is **deterministic**, whereas modern AI models are **probab
                 id: "lesson-03",
                 number: 3,
                 module: {
-                    fa: "هفته اول: مبانی هوش مصنوعی و مهندسی پرامپت",
+                    fa: "هفته اول: مبانی مدیریت محصول در عصر هوش مصنوعی و مهندسی پرامپت",
                     en: "Week 1: AI Product Foundations & Prompt Engineering",
                 },
                 title: {
@@ -273,7 +273,7 @@ Traditional software is **deterministic**, whereas modern AI models are **probab
                 id: "lesson-04",
                 number: 4,
                 module: {
-                    fa: "هفته اول: مبانی هوش مصنوعی و مهندسی پرامپت",
+                    fa: "هفته اول: مبانی مدیریت محصول در عصر هوش مصنوعی و مهندسی پرامپت",
                     en: "Week 1: AI Product Foundations & Prompt Engineering",
                 },
                 title: {

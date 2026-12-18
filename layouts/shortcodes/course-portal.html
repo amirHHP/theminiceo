@@ -1,17 +1,44 @@
 {{- $lang := .Page.Language.Lang | default "fa" -}}
-{{- $apiUrl := .Site.Params.coursePortal.apiUrl | default "https://theminiceo-paywall.ah-hosseini1372.workers.dev" -}}
+{{- $isEn := eq $lang "en" -}}
+{{- $apiUrl := .Site.Params.coursePortal.apiUrl | default "https://theminiceo.ir" -}}
 <div class="cp-root not-prose"
      data-course-portal="true"
      data-lang="{{ $lang }}"
      data-api-base="{{ $apiUrl }}"
      data-default-course="{{ .Get "course" | default "" }}">
-  <div class="cp-loading-card">
+  <div class="cp-auth-card" id="cp-ssr-login">
+    <span class="cp-badge">{{ if $isEn }}Student Learning Portal{{ else }}پورتال اختصاصی دانشجویان{{ end }}</span>
+    <h2 class="cp-auth-title">{{ if $isEn }}Sign In to Your Courses{{ else }}ورود به دوره‌های آموزشی شما{{ end }}</h2>
+    <p class="cp-auth-sub">{{ if $isEn }}Enter the email address used during checkout to receive a 6-digit verification code and 1-click sign-in link.{{ else }}ایمیل خود را (همان ایمیلی که هنگام خرید در زرین‌پال ثبت کرده‌اید) وارد کنید تا کد ۶ رقمی و لینک ورود برایتان ارسال شود.{{ end }}</p>
+    <div class="cp-field-group">
+      <label class="cp-label">{{ if $isEn }}Registered Email{{ else }}ایمیل ثبت‌نامی{{ end }}</label>
+      <input type="email" class="cp-input cp-input-ltr js-cp-ssr-email" placeholder="name@example.com" />
+    </div>
+    <button type="button" class="cp-btn cp-btn-primary cp-btn-full js-cp-ssr-btn" disabled>
+      {{ if $isEn }}Send Sign-In Code &amp; Link{{ else }}ارسال کد و لینک ورود{{ end }}
+    </button>
+  </div>
+  <div class="cp-loading-card" id="cp-ssr-loading" style="display:none;">
     <span class="cp-spinner"></span>
-    <span>{{ if eq $lang "en" }}Loading learning portal…{{ else }}در حال بارگذاری پورتال یادگیری…{{ end }}</span>
+    <span>{{ if $isEn }}Loading your courses…{{ else }}در حال بارگذاری دوره‌های شما…{{ end }}</span>
   </div>
 </div>
+<script>
+(function(){
+  try {
+    var hasTok = window.location.search.indexOf("token=") !== -1;
+    var raw = window.localStorage.getItem("tmc_course_session_v1");
+    if (hasTok || raw) {
+      var l = document.getElementById("cp-ssr-login");
+      var s = document.getElementById("cp-ssr-loading");
+      if (l) l.style.display = "none";
+      if (s) s.style.display = "flex";
+    }
+  } catch (e) {}
+})();
+</script>
 <noscript>
-  {{- if eq $lang "en" }}
+  {{- if $isEn }}
   <p>Please enable JavaScript to access your courses and interactive modules.</p>
   {{- else }}
   <p>برای دسترسی به جلسات دوره و ابزارهای تعاملی، جاوااسکریپت مرورگر را فعال کنید.</p>

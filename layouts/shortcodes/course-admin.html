@@ -1,0 +1,15 @@
+{{- $lang := .Page.Language.Lang | default "fa" -}}
+{{- $isEn := eq $lang "en" -}}
+{{- $apiUrl := .Site.Params.coursePortal.apiUrl | default "https://theminiceo.ir" -}}
+<div class="cp-root not-prose"
+     data-course-admin="true"
+     data-lang="{{ $lang }}"
+     data-api-base="{{ $apiUrl }}">
+  <div class="cp-loading-card">
+    <span class="cp-spinner"></span>
+    <span>{{ if $isEn }}Loading admin console…{{ else }}در حال بارگذاری پنل مدیریت دوره‌ها…{{ end }}</span>
+  </div>
+</div>
+<noscript>
+  <p>{{ if $isEn }}JavaScript is required for the course admin console.{{ else }}برای استفاده از پنل مدیریت دوره‌ها، جاوااسکریپت مرورگر را فعال کنید.{{ end }}</p>
+</noscript>

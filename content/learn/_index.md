@@ -4,6 +4,7 @@ description: "ورود به پنل دوره‌های آموزشی مدیرعام
 date: 2026-12-07
 layout: hextra-home
 toc: false
+skipSearch: true
 sidebar:
   exclude: true
 ---

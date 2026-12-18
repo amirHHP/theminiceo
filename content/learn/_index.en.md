@@ -4,6 +4,7 @@ description: "Sign in to your TheMiniCEO courses to watch lesson videos, read st
 date: 2026-12-07
 layout: hextra-home
 toc: false
+skipSearch: true
 sidebar:
   exclude: true
 ---

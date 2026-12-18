@@ -117,6 +117,16 @@ defaultContentLanguageInSubdir = false
     badge = 'دوره جدید'
     featured = true
 [[languages.fa.menu.main]]
+  identifier = 'my-courses'
+  parent = 'products'
+  name = '🎓 پورتال دوره‌های من'
+  pageRef = '/learn/'
+  weight = 3
+  [languages.fa.menu.main.params]
+    description = 'ورود به جلسات دوره، ویدیوها و آزمایشگاه‌های تعاملی'
+    badge = 'ورود دانشجو'
+    featured = true
+[[languages.fa.menu.main]]
   identifier = 'search'
   name = 'جستجو'
   weight = 10
@@ -193,6 +203,16 @@ defaultContentLanguageInSubdir = false
   [languages.en.menu.main.params]
     description = 'Build MVP in 14 days with AI'
     badge = 'New'
+    featured = true
+[[languages.en.menu.main]]
+  identifier = 'my-courses'
+  parent = 'products'
+  name = '🎓 My Courses Portal'
+  pageRef = '/learn/'
+  weight = 3
+  [languages.en.menu.main.params]
+    description = 'Sign in to course videos, notes & interactive labs'
+    badge = 'Student Login'
     featured = true
 [[languages.en.menu.main]]
   identifier = 'search'

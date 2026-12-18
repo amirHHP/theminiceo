@@ -34,7 +34,9 @@
     {{- $currentPage := . -}}
     {{- range .Site.Menus.main -}}
       {{- if eq .Params.type "search" -}}
-        {{- partial "search.html" (dict "icon" .Params.icon) -}}
+        {{- if not $currentPage.Params.skipSearch -}}
+          {{- partial "search.html" (dict "icon" .Params.icon) -}}
+        {{- end -}}
       {{- else if eq .Params.type "products" -}}
         {{- partial "nav-products.html" (dict "menu" .) -}}
       {{- else -}}

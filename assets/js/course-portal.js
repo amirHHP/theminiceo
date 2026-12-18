@@ -10,10 +10,9 @@
   }
   if (typeof window !== "undefined") {
     window.CoursePortal = api;
+    api.mountAll();
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", api.mountAll);
-    } else {
-      api.mountAll();
     }
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
@@ -36,7 +35,14 @@
       verifying: "در حال تایید…",
       changeEmail: "تغییر ایمیل",
       logout: "خروج",
-      myCourses: "دوره‌های من",
+      myCourses: "👤 پروفایل و دوره‌های من",
+      profileTitle: "پروفایل دانشجو و دوره‌های من",
+      activeCoursesCount: "دوره فعال",
+      totalCompletedLbl: "جلسه تکمیل‌شده",
+      purchasedCoursesTitle: "دوره‌های خریداری‌شده شما",
+      orderRefLbl: "کد پیگیری:",
+      enrolledOnLbl: "تاریخ دسترسی:",
+      exploreMore: "مشاهده سایر دوره‌های آموزشی",
       openCourse: "ورود به کلاس ←",
       progressLabel: "پیشرفت دوره",
       sessionsDone: "جلسه تکمیل شده",
@@ -92,7 +98,14 @@
       verifying: "Verifying…",
       changeEmail: "Change email",
       logout: "Sign out",
-      myCourses: "My Courses",
+      myCourses: "👤 Profile & My Courses",
+      profileTitle: "Student Profile & My Courses",
+      activeCoursesCount: "Active Courses",
+      totalCompletedLbl: "Lessons Completed",
+      purchasedCoursesTitle: "Your Enrolled Courses",
+      orderRefLbl: "Order Ref:",
+      enrolledOnLbl: "Enrolled:",
+      exploreMore: "Browse More Courses",
       openCourse: "Continue Learning →",
       progressLabel: "Course Progress",
       sessionsDone: "lessons completed",
@@ -383,9 +396,10 @@
     var t = COPY[lang];
     var apiBase = (window.COURSE_API_URL || rootEl.dataset.apiBase || "").replace(/\/+$/, "");
 
+    var ssrEmailEl = rootEl.querySelector(".js-cp-ssr-email");
     var state = {
       session: loadStoredSession(),
-      emailInput: "",
+      emailInput: ssrEmailEl && ssrEmailEl.value ? ssrEmailEl.value.trim() : "",
       otpSent: false,
       courses: [],
       activeCourseId: rootEl.dataset.defaultCourse || "",
@@ -542,18 +556,38 @@
     }
 
     function renderTopBar(titleText) {
-      var backToCoursesBtn =
-        state.courseData && state.courses.length > 1
-          ? el("button", {
-              type: "button",
-              className: "cp-btn cp-btn-secondary",
-              text: t.myCourses,
-              onClick: function () {
-                state.courseData = null;
-                renderCourseList();
-              },
-            })
-          : null;
+      var switcherSelect = null;
+      if (state.courseData && state.courses && state.courses.length > 1) {
+        switcherSelect = el(
+          "select",
+          {
+            className: "cp-course-select",
+            "aria-label": t.myCourses,
+            onChange: function (ev) {
+              if (ev.target.value && ev.target.value !== state.courseData.course.id) {
+                openCourse(ev.target.value);
+              }
+            },
+          },
+          state.courses.map(function (c) {
+            var opt = el("option", { value: c.id, text: pickLoc(c.title, lang) });
+            if (c.id === state.courseData.course.id) opt.selected = true;
+            return opt;
+          })
+        );
+      }
+
+      var backToCoursesBtn = state.courseData
+        ? el("button", {
+            type: "button",
+            className: "cp-btn cp-btn-secondary",
+            text: t.myCourses,
+            onClick: function () {
+              state.courseData = null;
+              renderCourseList();
+            },
+          })
+        : null;
 
       var logoutBtn = el("button", {
         type: "button",
@@ -569,21 +603,84 @@
         },
       });
 
+      var studentLabel = "";
+      if (state.session && state.session.student) {
+        studentLabel = state.session.student.name
+          ? state.session.student.name + " • " + state.session.student.email
+          : state.session.student.email;
+      }
+
       return el("div", { className: "cp-topbar" }, [
         el("div", null, [
           el("div", { className: "cp-topbar-title", text: titleText }),
-          el("div", {
-            className: "cp-topbar-meta",
-            text: state.session && state.session.student ? state.session.student.email : "",
-          }),
+          el("div", { className: "cp-topbar-meta", text: studentLabel }),
         ]),
-        el("div", { style: "display:flex;gap:0.5rem;flex-wrap:wrap;" }, [backToCoursesBtn, logoutBtn]),
+        el("div", { style: "display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;" }, [
+          switcherSelect,
+          backToCoursesBtn,
+          logoutBtn,
+        ]),
       ]);
+    }
+
+    function formatEnrolledDate(epochSec) {
+      if (!epochSec) return "";
+      try {
+        return new Date(epochSec * 1000).toLocaleDateString(lang === "en" ? "en-US" : "fa-IR");
+      } catch {
+        return "";
+      }
     }
 
     function renderCourseList() {
       rootEl.textContent = "";
-      rootEl.appendChild(renderTopBar(t.myCourses));
+      rootEl.appendChild(renderTopBar(t.profileTitle));
+
+      var student = (state.session && state.session.student) || { email: "", name: "" };
+      var initial = (student.name || student.email || "U").trim().charAt(0);
+      var totalDone = 0;
+      var totalAll = 0;
+      var zeegLink = "";
+      (state.courses || []).forEach(function (c) {
+        totalDone += Number(c.completedLessons || 0);
+        totalAll += Number(c.totalLessons || 0);
+        if (!zeegLink && c.zeegUrl) zeegLink = c.zeegUrl;
+      });
+
+      var profileCard = el("div", { className: "cp-profile-card" }, [
+        el("div", { className: "cp-profile-identity" }, [
+          el("div", { className: "cp-avatar", text: initial }),
+          el("div", null, [
+            el("div", { style: "font-weight:800;font-size:1.08rem;", text: student.name || student.email }),
+            student.name
+              ? el("div", { style: "font-size:0.84rem;color:#64748b;direction:ltr;text-align:start;", text: student.email })
+              : null,
+            zeegLink
+              ? el("div", { style: "margin-top:0.45rem;" }, [
+                  el("a", {
+                    href: zeegLink,
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                    className: "cp-btn cp-btn-outline-green",
+                    style: "padding:0.35rem 0.85rem;font-size:0.78rem;",
+                    text: t.bookMentorship,
+                  }),
+                ])
+              : null,
+          ]),
+        ]),
+        el("div", { className: "cp-profile-stats" }, [
+          el("div", { className: "cp-stat-pill" }, [
+            el("div", { className: "cp-stat-num", text: String((state.courses || []).length) }),
+            el("div", { className: "cp-stat-lbl", text: t.activeCoursesCount }),
+          ]),
+          el("div", { className: "cp-stat-pill" }, [
+            el("div", { className: "cp-stat-num", text: totalDone + " / " + totalAll }),
+            el("div", { className: "cp-stat-lbl", text: t.totalCompletedLbl }),
+          ]),
+        ]),
+      ]);
+      rootEl.appendChild(profileCard);
 
       if (!state.courses || state.courses.length === 0) {
         var empty = el("div", { className: "cp-auth-card" }, [
@@ -599,8 +696,16 @@
         return;
       }
 
+      rootEl.appendChild(
+        el("h3", { style: "font-size:1.1rem;font-weight:800;margin:0 0 0.85rem;", text: t.purchasedCoursesTitle })
+      );
+
       var grid = el("div", { className: "cp-courses-grid" });
       state.courses.forEach(function (c) {
+        var metaBits = [];
+        if (c.grantedAt) metaBits.push(t.enrolledOnLbl + " " + formatEnrolledDate(c.grantedAt));
+        if (c.paymentRef) metaBits.push(t.orderRefLbl + " " + c.paymentRef);
+
         var card = el("div", { className: "cp-course-card" }, [
           c.coverImage
             ? el("img", { src: c.coverImage, alt: pickLoc(c.title, lang), className: "cp-course-card-img" })
@@ -608,6 +713,9 @@
           el("div", { className: "cp-course-card-body" }, [
             el("div", { style: "font-weight:800;font-size:1.05rem;", text: pickLoc(c.title, lang) }),
             el("div", { style: "font-size:0.82rem;color:#64748b;", text: pickLoc(c.subtitle, lang) }),
+            metaBits.length > 0
+              ? el("div", { style: "font-size:0.75rem;color:#64748b;", text: metaBits.join(" • ") })
+              : null,
             el("div", { className: "cp-progress-box", style: "margin-bottom:0;" }, [
               el("div", { className: "cp-progress-row" }, [
                 el("span", { text: c.completedLessons + " / " + c.totalLessons + " " + t.sessionsDone }),
@@ -630,10 +738,21 @@
         grid.appendChild(card);
       });
       rootEl.appendChild(grid);
+
+      rootEl.appendChild(
+        el("div", { style: "margin-top:1.25rem;text-align:center;" }, [
+          el("a", {
+            href: lang === "en" ? "/en/course/" : "/course/",
+            className: "cp-btn cp-btn-secondary",
+            text: t.exploreMore,
+          }),
+        ])
+      );
     }
 
     async function saveLessonProgress(lessonId, patch) {
-      var data = await apiFetch("/api/courses/" + encodeURIComponent(state.courseData.course.id) + "/progress", {
+      var cid = state.courseData.course.id;
+      var data = await apiFetch("/api/courses/" + encodeURIComponent(cid) + "/progress", {
         method: "POST",
         body: JSON.stringify(Object.assign({ lessonId: lessonId }, patch)),
       });
@@ -643,6 +762,14 @@
         state: data.state || {},
       };
       state.courseData.summary = data.summary;
+      if (state.courses) {
+        state.courses.forEach(function (c) {
+          if (c.id === cid && data.summary) {
+            c.completedLessons = data.summary.completedLessons;
+            c.percent = data.summary.percent;
+          }
+        });
+      }
       return data;
     }
 
@@ -1154,10 +1281,12 @@
       rootEl.appendChild(workspace);
     }
 
-    async function openCourse(courseId) {
+    function hydrateCourseData(courseId, data) {
       state.activeCourseId = courseId;
-      var data = await apiFetch("/api/courses/" + encodeURIComponent(courseId));
       state.courseData = data;
+      try {
+        window.localStorage.setItem("tmc_course_last_course", courseId);
+      } catch {}
       var lastId = "";
       try {
         lastId = window.localStorage.getItem("tmc_course_last_" + courseId) || "";
@@ -1166,13 +1295,38 @@
       renderWorkspace();
     }
 
+    async function openCourse(courseId) {
+      var data = await apiFetch("/api/courses/" + encodeURIComponent(courseId));
+      hydrateCourseData(courseId, data);
+    }
+
     async function loadDashboard() {
-      var me = await apiFetch("/api/courses/me");
-      state.courses = me.courses || [];
-      if (state.activeCourseId && state.courses.some(function (c) { return c.id === state.activeCourseId; })) {
-        await openCourse(state.activeCourseId);
-        return;
+      var hintedCourseId = state.activeCourseId;
+      if (!hintedCourseId) {
+        try {
+          hintedCourseId = window.localStorage.getItem("tmc_course_last_course") || "";
+        } catch {}
       }
+
+      if (hintedCourseId) {
+        var results = await Promise.all([
+          apiFetch("/api/courses/me"),
+          apiFetch("/api/courses/" + encodeURIComponent(hintedCourseId)).catch(function () { return null; }),
+        ]);
+        var me = results[0];
+        var preloaded = results[1];
+        state.courses = me.courses || [];
+        if (me.student && state.session) state.session.student = me.student;
+        if (preloaded && state.courses.some(function (c) { return c.id === hintedCourseId; })) {
+          hydrateCourseData(hintedCourseId, preloaded);
+          return;
+        }
+      } else {
+        var meOnly = await apiFetch("/api/courses/me");
+        state.courses = meOnly.courses || [];
+        if (meOnly.student && state.session) state.session.student = meOnly.student;
+      }
+
       if (state.courses.length === 1) {
         await openCourse(state.courses[0].id);
         return;

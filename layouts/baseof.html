@@ -12,7 +12,9 @@
     {{- if or (eq .Site.Params.footer.enable nil) (.Site.Params.footer.enable) }}
       {{ partial "footer.html" . }}
     {{ end }}
-    {{ partial "components/search-dialog.html" . }}
+    {{- if not .Params.skipSearch -}}
+      {{ partial "components/search-dialog.html" . }}
+    {{- end -}}
     {{ partial "scripts.html" . }}
   </body>
 </html>
