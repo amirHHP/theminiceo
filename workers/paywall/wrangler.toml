@@ -20,7 +20,7 @@ ARVAN_ENDPOINT = "https://s3.ir-thr-at1.arvanstorage.ir"
 ARVAN_COURSES_BUCKET = "tmc-pdfs"
 ARVAN_REGION = "us-east-1"
 ARVAN_ADDRESSING_STYLE = "path"
-COURSE_ZEEG_URL = "https://zeeg.me/amirhp/30min"
+COURSE_ZEEG_URL = "https://calendar.app.google/qQxuGGbvHCY1DmpP8"
 
 [[d1_databases]]
 binding = "DB"

@@ -120,7 +120,7 @@ description: "Expert product advisory for startups and businesses — from idea 
 <div class="lp-badge">🎯 First 30 minutes free</div>
 <h1 class="lp-title">Build and grow your product with confidence</h1>
 <p class="lp-subtitle">The TMC Product Advisory team stands by you from idea stage through growth and scaling, with a custom-tailored proposal. Over 7 years of hands-on experience building and growing digital products.</p>
-<div><a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">Book a free consultation →</a></div>
+<div><a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">Book a free consultation →</a></div>
 <div style="margin-top:.75rem"><a href="#pricing" class="lp-btn lp-btn-ghost">View advisory packages ↓</a></div>
 <div class="lp-stats">
 <div><div class="lp-stat-num">50+</div><div class="lp-stat-lbl">Advisory projects</div></div>
@@ -175,7 +175,7 @@ description: "Expert product advisory for startups and businesses — from idea 
 <li>Don't need a technical backlog</li>
 </ul>
 </div>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">Start with a free consultation</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">Start with a free consultation</a>
 </div>
 <div class="lp-price-card pop">
 <div class="lp-price-badge">⭐ Most Popular</div>
@@ -195,7 +195,7 @@ description: "Expert product advisory for startups and businesses — from idea 
 <li>Need a backlog for implementation</li>
 </ul>
 </div>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-pcta lp-pcta-p">Book a free consultation →</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-pcta lp-pcta-p">Book a free consultation →</a>
 </div>
 <div class="lp-price-card">
 <div class="lp-price-name">Global Special Pack</div>
@@ -215,7 +215,7 @@ description: "Expert product advisory for startups and businesses — from idea 
 <li>Need a technical backlog</li>
 </ul>
 </div>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">Start with a free consultation</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">Start with a free consultation</a>
 </div>
 </div>
 </div>
@@ -223,7 +223,7 @@ description: "Expert product advisory for startups and businesses — from idea 
 <div class="lp-section" style="padding-top:0">
 <div class="lp-mid-cta">
 <p>Not sure which package is right for you? We'll guide you in a free consultation.</p>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">Book a free session →</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">Book a free session →</a>
 </div>
 
 <div style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(59, 130, 246, 0.08) 100%); border: 1.5px solid rgba(16, 185, 129, 0.35); border-radius: 1.25rem; padding: 1.75rem 1.5rem; text-align: center; margin-top: 1.5rem;">
@@ -425,7 +425,7 @@ description: "Expert product advisory for startups and businesses — from idea 
 <div class="lp-final">
 <h2>Ready to change your product's growth trajectory?</h2>
 <p>Book a free 30-minute consultation right now and talk to our team about your product challenges.</p>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn-w">Book a free consultation →</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-btn-w">Book a free consultation →</a>
 <div class="lp-final-email">Or email us: <code dir="ltr">hi [at] theminiceo.ir</code></div>
 </div>
 </div>

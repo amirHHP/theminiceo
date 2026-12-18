@@ -409,8 +409,8 @@ async function sendCourseLoginEmail(params: {
       ? `<p style="margin:14px 0 0;font-size:13px;line-height:1.7;color:#cbd5e1;">
            ${
              fa
-               ? `برای هماهنگی جلسات ۱-به-۱ منتورشیپ می‌توانید از <a href="${safeZeegUrl}" style="color:#38bdf8;">لینک تقویم Zeeg</a> زمان دلخواه‌تان را رزرو کنید.`
-               : `You can schedule your private 1-on-1 mentorship calls anytime via <a href="${safeZeegUrl}" style="color:#38bdf8;">our Zeeg calendar</a>.`
+               ? `برای هماهنگی جلسات ۱-به-۱ منتورشیپ می‌توانید از <a href="${safeZeegUrl}" style="color:#38bdf8;">لینک تقویم گوگل</a> زمان دلخواه‌تان را رزرو کنید.`
+               : `You can schedule your private 1-on-1 mentorship calls anytime via <a href="${safeZeegUrl}" style="color:#38bdf8;">our Google Calendar</a>.`
            }
          </p>`
       : "";
@@ -477,7 +477,7 @@ async function sendCourseLoginEmail(params: {
     params.otpCode ? (fa ? `کد ورود: ${params.otpCode}` : `Code: ${params.otpCode}`) : "",
     `${fa ? "لینک ورود" : "Login Link"}: ${params.magicUrl}`,
     params.isWelcome && params.zeegUrl
-      ? `${fa ? "رزرو جلسه منتورشیپ (Zeeg)" : "Book 1-on-1 Session (Zeeg)"}: ${params.zeegUrl}`
+      ? `${fa ? "رزرو جلسه منتورشیپ (تقویم گوگل)" : "Book 1-on-1 Session (Google Calendar)"}: ${params.zeegUrl}`
       : "",
   ].filter(Boolean);
 

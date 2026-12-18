@@ -240,7 +240,7 @@ sidebar:
       </p>
     </div>
     <div class="hx:flex hx:flex-wrap hx:gap-3 hx:shrink-0">
-      <a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noreferrer" class="not-prose hx:px-6 hx:py-3 hx:rounded-xl hx:bg-emerald-500 hx:hover:bg-emerald-600 hx:text-white hx:font-bold hx:shadow-lg hx:transition-all">
+      <a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noreferrer" class="not-prose hx:px-6 hx:py-3 hx:rounded-xl hx:bg-emerald-500 hx:hover:bg-emerald-600 hx:text-white hx:font-bold hx:shadow-lg hx:transition-all">
         Book a free 30-minute session ↗
       </a>
       <a href="/en/product-consultant/" class="not-prose hx:px-6 hx:py-3 hx:rounded-xl hx:bg-slate-700 hx:hover:bg-slate-600 hx:text-white hx:font-semibold hx:border hx:border-slate-500 hx:transition-all">

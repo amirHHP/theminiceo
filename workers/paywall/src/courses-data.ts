@@ -116,7 +116,7 @@ export const COURSE_CATALOG: Record<string, CourseDefinition> = {
       en: "A practical, end-to-end curriculum for AI Product Managers: from probabilistic models, RAG vs. agents, and prompt engineering to market research, PRDs, ICE/RICE prioritization, Fake Door tests, smart UI safety nets, and responsible AI.",
     },
     coverImage: "/images/10910771-c7b7-40fb-90fb-213709bde742.jpeg",
-    zeegUrl: "https://zeeg.me/amirhp/30min",
+    zeegUrl: "https://calendar.app.google/qQxuGGbvHCY1DmpP8",
     loyaltyCouponHint: {
       fa: "برای دریافت کد تخفیف ۵۰٪ وفاداری روی دوره‌های بعدی، کافی است از طریق ایمیل پشتیبانی شماره پیگیری خود را ارسال کنید.",
       en: "Reply to support@theminiceo.ir with your order reference anytime to claim your 50% loyalty discount for future courses.",
@@ -1227,7 +1227,7 @@ Connect pricing models to measurable **User Value** (time saved, efficiency lift
         },
         summary: {
           fa: "طراحی هوش مصنوعی مسئولانه از روز اول، آشنایی با GDPR / EU AI Act / CCPA، اعتماد و رضایت کاربر، پاسخگویی طراحان و رزرو ۳ جلسه منتورشیپ.",
-          en: "Responsible AI from Day One, navigating GDPR / EU AI Act / CCPA, Consent & Trust, builder accountability, and preparing your 3 private Zeeg sessions.",
+          en: "Responsible AI from Day One, navigating GDPR / EU AI Act / CCPA, Consent & Trust, builder accountability, and preparing your 3 private mentorship sessions.",
         },
         type: "hybrid",
         durationMinutes: 6,
@@ -1246,14 +1246,14 @@ Connect pricing models to measurable **User Value** (time saved, efficiency lift
 ---
 
 ### 🎉 تبریک! آمادهٔ ۳ جلسه منتورشیپ اختصاصی خود هستید
-پس از تیک زدن چک‌لیست زیر، از دکمهٔ **«رزرو جلسه ۱-به-۱ منتورشیپ (Zeeg)»** در سایدبار استفاده کنید و خروجی‌های ذخیره‌شدهٔ خود در دوره را در جلسه با هم بررسی می‌کنیم.`,
+پس از تیک زدن چک‌لیست زیر، از دکمهٔ **«رزرو جلسه ۱-به-۱ منتورشیپ (تقویم گوگل)»** در سایدبار استفاده کنید و خروجی‌های ذخیره‌شدهٔ خود در دوره را در جلسه با هم بررسی می‌کنیم.`,
           en: `### Responsible AI From Day One
 Ethics, consent, and user trust cannot be bolted on after launch. Understand global guardrails (**GDPR**, **EU AI Act**, **CCPA**) and uphold builder **Accountability** from Day One.
 
 ---
 
 ### 🎉 Ready for Your 3 Private 1-on-1 Sessions
-Complete the capstone checklist below and click **Book 1-on-1 Mentorship (Zeeg)** in the sidebar to review your real product deliverables together.`,
+Complete the capstone checklist below and click **Book 1-on-1 Mentorship (Google Calendar)** in the sidebar to review your real product deliverables together.`,
         },
         attachments: [],
         interactive: {
@@ -1263,8 +1263,8 @@ Complete the capstone checklist below and click **Book 1-on-1 Mentorship (Zeeg)*
             en: "Final Responsible AI & 1-on-1 Mentorship Readiness Checklist",
           },
           description: {
-            fa: "پیش از رزرو جلسه اول منتورشیپ روی Zeeg، این ۴ مورد نهایی را تیک بزنید.",
-            en: "Check off these 4 final items before booking your first 1-on-1 call via Zeeg.",
+            fa: "پیش از رزرو جلسه اول منتورشیپ در تقویم گوگل، این ۴ مورد نهایی را تیک بزنید.",
+            en: "Check off these 4 final items before booking your first 1-on-1 call via Google Calendar.",
           },
           items: [
             {
@@ -1281,7 +1281,7 @@ Complete the capstone checklist below and click **Book 1-on-1 Mentorship (Zeeg)*
             },
             {
               id: "cap-4",
-              label: { fa: "رزرو اولین جلسه ۳۰ دقیقه‌ای اختصاصی از طریق لینک Zeeg انجام شد", en: "First 30-minute private mentorship session booked on Zeeg" },
+              label: { fa: "رزرو اولین جلسه ۳۰ دقیقه‌ای اختصاصی از طریق تقویم گوگل انجام شد", en: "First 30-minute private mentorship session booked on Google Calendar" },
             },
           ],
         },

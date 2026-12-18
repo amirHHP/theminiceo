@@ -598,7 +598,7 @@
   var SHARE_LIMIT = 6000;
   var DEFAULT_TOOL_API = "https://theminiceo.ir";
   var TOOL_API = DEFAULT_TOOL_API;
-  var SESSION_URL = "https://zeeg.me/amirhp/30min";
+  var SESSION_URL = "https://calendar.app.google/qQxuGGbvHCY1DmpP8";
   var sharedMode = {};
   var latest = {};
 

@@ -60,6 +60,6 @@ This 16-lesson specialist course equips product managers, project leads, and fou
 
 💻 **Dedicated Learning Portal with lifetime access**: All 16 HD videos, study guides, prompt labs, and interactive modules with cloud-saved progress remain available anytime inside the [Learning Portal](/en/learn/).
 
-👥 **3 private online sessions**: Three 30-minute 1-on-1 sessions (booked via Zeeg) with the instructor to review your real product deliverables, troubleshoot, and mentor.
+👥 **3 private online sessions**: Three 30-minute 1-on-1 sessions (booked via Google Calendar) with the instructor to review your real product deliverables, troubleshoot, and mentor.
 
 🎁 **50% loyalty discount**: After you enroll, you receive a 50% discount code for every later course.

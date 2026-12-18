@@ -121,7 +121,7 @@ description: "مشاوره تخصصی محصول برای استارتاپ‌ه�
 <div class="lp-badge">🎯 ۳۰ دقیقه مشاوره اول رایگان</div>
 <h1 class="lp-title">محصولتان را با اطمینان بسازید و رشد دهید</h1>
 <p class="lp-subtitle">تیم مشاوره محصول TMC از مرحله ایده تا رشد و مقیاس‌پذیری، با طراحی پروپوزال اختصاصی، کنار شما خواهد بود. بیش از ۷ سال تجربه تخصصی در ساخت و رشد محصولات دیجیتال.</p>
-<div><a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">رزرو مشاوره رایگان ←</a></div>
+<div><a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">رزرو مشاوره رایگان ←</a></div>
 <div style="margin-top:.75rem"><a href="#pricing" class="lp-btn lp-btn-ghost">مشاهده بسته‌های مشاوره ↓</a></div>
 <div class="lp-stats">
 <div><div class="lp-stat-num">+۵۰</div><div class="lp-stat-lbl">پروژه مشاوره</div></div>
@@ -176,7 +176,7 @@ description: "مشاوره تخصصی محصول برای استارتاپ‌ه�
 <li>نیازی به بک‌لاگ فنی ندارد</li>
 </ul>
 </div>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">شروع با مشاوره رایگان</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">شروع با مشاوره رایگان</a>
 </div>
 <div class="lp-price-card pop">
 <div class="lp-price-badge">⭐ پرطرفدارترین</div>
@@ -196,7 +196,7 @@ description: "مشاوره تخصصی محصول برای استارتاپ‌ه�
 <li>به بک‌لاگ برای پیاده‌سازی فنی نیاز است</li>
 </ul>
 </div>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-pcta lp-pcta-p">رزرو مشاوره رایگان ←</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-pcta lp-pcta-p">رزرو مشاوره رایگان ←</a>
 </div>
 <div class="lp-price-card">
 <div class="lp-price-name">بسته ویژه جهانی</div>
@@ -216,7 +216,7 @@ description: "مشاوره تخصصی محصول برای استارتاپ‌ه�
 <li>به بک‌لاگ فنی نیاز است</li>
 </ul>
 </div>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">شروع با مشاوره رایگان</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-pcta lp-pcta-s">شروع با مشاوره رایگان</a>
 </div>
 </div>
 </div>
@@ -224,7 +224,7 @@ description: "مشاوره تخصصی محصول برای استارتاپ‌ه�
 <div class="lp-section" style="padding-top:0">
 <div class="lp-mid-cta">
 <p>مطمئن نیستید کدام بسته برای شماست؟ در جلسه مشاوره رایگان راهنماییتان می‌کنیم.</p>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">رزرو جلسه رایگان ←</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-btn lp-btn-primary">رزرو جلسه رایگان ←</a>
 </div>
 
 <div style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(59, 130, 246, 0.08) 100%); border: 1.5px solid rgba(16, 185, 129, 0.35); border-radius: 1.25rem; padding: 1.75rem 1.5rem; text-align: center; margin-top: 1.5rem;">
@@ -426,7 +426,7 @@ description: "مشاوره تخصصی محصول برای استارتاپ‌ه�
 <div class="lp-final">
 <h2>آماده‌اید مسیر رشد محصولتان را تغییر دهید؟</h2>
 <p>همین حالا ۳۰ دقیقه وقت مشاوره رایگان رزرو کنید و با تیم ما درباره چالش‌های محصولتان صحبت کنید.</p>
-<a href="https://zeeg.me/amirhp/30min" target="_blank" rel="noopener" class="lp-btn-w">رزرو مشاوره رایگان ←</a>
+<a href="https://calendar.app.google/qQxuGGbvHCY1DmpP8" target="_blank" rel="noopener" class="lp-btn-w">رزرو مشاوره رایگان ←</a>
 <div class="lp-final-email">یا از طریق ایمیل: <code dir="ltr">hi [at] theminiceo.ir</code></div>
 </div>
 </div>
