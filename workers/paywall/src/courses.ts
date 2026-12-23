@@ -234,10 +234,23 @@ export async function ensureCourseSchema(db: D1Database): Promise<void> {
             status TEXT NOT NULL DEFAULT 'active',
             granted_at INTEGER NOT NULL,
             expires_at INTEGER,
+            email_sent_count INTEGER NOT NULL DEFAULT 0,
+            last_emailed_at INTEGER,
             UNIQUE (email, course_id)
           )`
         )
         .run();
+      // Safe migrations for existing course_enrollments tables
+      for (const alterSql of [
+        `ALTER TABLE course_enrollments ADD COLUMN email_sent_count INTEGER NOT NULL DEFAULT 0`,
+        `ALTER TABLE course_enrollments ADD COLUMN last_emailed_at INTEGER`,
+      ]) {
+        try {
+          await db.prepare(alterSql).run();
+        } catch {
+          // Column already exists
+        }
+      }
       await db
         .prepare(
           `CREATE TABLE IF NOT EXISTS course_login_codes (
@@ -968,7 +981,16 @@ export async function handleCourseRoutes(
           zeegUrl,
         });
         emailed = emailResult.success;
-        if (!emailResult.success) {
+        if (emailed) {
+          await env.DB.prepare(
+            `UPDATE course_enrollments
+             SET email_sent_count = COALESCE(email_sent_count, 0) + 1,
+                 last_emailed_at = ?
+             WHERE email = ? AND course_id = ?`
+          )
+            .bind(nowSec, email, course.id)
+            .run();
+        } else {
           emailError = emailResult.error;
         }
       }
@@ -1018,6 +1040,7 @@ export async function handleCourseRoutes(
       const rows = courseId
         ? await env.DB.prepare(
             `SELECT e.email, e.course_id, e.student_name, e.payment_ref, e.source, e.status, e.granted_at,
+                    COALESCE(e.email_sent_count, 0) AS email_sent_count, e.last_emailed_at,
                     COALESCE(SUM(CASE WHEN p.completed = 1 THEN 1 ELSE 0 END), 0) AS completed_lessons
              FROM course_enrollments e
              LEFT JOIN course_progress p ON p.email = e.email AND p.course_id = e.course_id
@@ -1029,6 +1052,7 @@ export async function handleCourseRoutes(
             .all()
         : await env.DB.prepare(
             `SELECT e.email, e.course_id, e.student_name, e.payment_ref, e.source, e.status, e.granted_at,
+                    COALESCE(e.email_sent_count, 0) AS email_sent_count, e.last_emailed_at,
                     COALESCE(SUM(CASE WHEN p.completed = 1 THEN 1 ELSE 0 END), 0) AS completed_lessons
              FROM course_enrollments e
              LEFT JOIN course_progress p ON p.email = e.email AND p.course_id = e.course_id

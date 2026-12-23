@@ -447,7 +447,7 @@
         var table = el("table", { className: "cp-table" });
         var thead = el("thead");
         var hr = el("tr");
-        [t.colEmail, t.colCourse, t.colProgress, t.colStatus, t.colActions].forEach(function (h) {
+        [t.colEmail, t.colCourse, t.colProgress, lang === "en" ? "Emails" : "ایمیل ارسالی", t.colStatus, t.colActions].forEach(function (h) {
           hr.appendChild(el("th", { text: h }));
         });
         thead.appendChild(hr);
@@ -469,6 +469,29 @@
             ])
           );
           tr.appendChild(el("td", { text: String(row.completed_lessons || 0) }));
+          var sentCount = Number(row.email_sent_count || 0);
+          var lastEmailLabel = "";
+          if (row.last_emailed_at) {
+            try {
+              lastEmailLabel = new Date(Number(row.last_emailed_at) * 1000).toLocaleString(lang === "en" ? "en-US" : "fa-IR", {
+                month: "short",
+                day: "numeric",
+                hour: "2-digit",
+                minute: "2-digit",
+              });
+            } catch (_e) {}
+          }
+          tr.appendChild(
+            el("td", null, [
+              el("div", {
+                style: "font-weight:700;color:" + (sentCount > 0 ? "#059669" : "#64748b") + ";",
+                text: String(sentCount) + (lang === "en" ? " sent" : " بار"),
+              }),
+              lastEmailLabel
+                ? el("div", { style: "font-size:0.72rem;color:#64748b;white-space:nowrap;", text: lastEmailLabel })
+                : null,
+            ])
+          );
           tr.appendChild(
             el("td", null, [
               el("span", {
@@ -518,6 +541,7 @@
                           t.emailSentNo +
                           (out.emailError ? " (" + out.emailError + ")" : "");
                       }
+                      await loadData();
                       renderDashboard();
                     } catch (err) {
                       state.lastLoginUrl = "";
@@ -529,6 +553,7 @@
                         (err && (err.message || err.code) ? err.message || err.code : "NETWORK_ERROR");
                       btn.disabled = false;
                       btn.textContent = originalText;
+                      await loadData();
                       renderDashboard();
                     }
                   },
@@ -545,7 +570,8 @@
                           body: JSON.stringify({ email: row.email, courseId: row.course_id }),
                         });
                         await loadData();
-                        renderDashboard();
+                        await loadData();
+                      renderDashboard();
                       },
                     })
                   : null,
