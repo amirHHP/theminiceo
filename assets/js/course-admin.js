@@ -398,6 +398,49 @@
 
       // Right column: Enrolled Students Table
       var rightCard = el("div", { className: "cp-card", style: "overflow-x:auto;" });
+      if (state.lastEnrollNotice) {
+        var topAlert = el("div", {
+          className: "cp-notice " + (state.lastEnrollOk ? "cp-notice-ok" : "cp-notice-err"),
+          style: "margin-bottom:1rem;",
+        });
+        topAlert.appendChild(el("div", { style: "font-weight:700;font-size:0.86rem;", text: state.lastEnrollNotice }));
+        if (state.lastLoginUrl) {
+          var topUrlBox = el("div", {
+            style: "display:flex;gap:0.5rem;align-items:center;margin-top:0.55rem;flex-wrap:wrap;",
+          });
+          var topUrlInput = el("input", {
+            type: "text",
+            readOnly: true,
+            value: state.lastLoginUrl,
+            className: "cp-input",
+            style: "flex:1;min-width:180px;font-size:0.75rem;padding:0.35rem 0.55rem;direction:ltr;",
+            onClick: function () {
+              topUrlInput.select();
+            },
+          });
+          var topCopyBtn = el("button", {
+            type: "button",
+            className: "cp-btn cp-btn-secondary",
+            style: "padding:0.35rem 0.65rem;font-size:0.75rem;",
+            text: lang === "en" ? "Copy Link" : "کپی لینک",
+            onClick: function () {
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(state.lastLoginUrl).catch(function () {});
+              } else {
+                topUrlInput.select();
+                try {
+                  document.execCommand("copy");
+                } catch (_e) {}
+              }
+              topCopyBtn.textContent = lang === "en" ? "Copied ✓" : "کپی شد ✓";
+            },
+          });
+          topUrlBox.appendChild(topUrlInput);
+          topUrlBox.appendChild(topCopyBtn);
+          topAlert.appendChild(topUrlBox);
+        }
+        rightCard.appendChild(topAlert);
+      }
       if (!state.enrollments || state.enrollments.length === 0) {
         rightCard.appendChild(el("div", { text: t.noStudents }));
       } else {
@@ -442,20 +485,52 @@
                   className: "cp-btn cp-btn-secondary",
                   style: "padding:0.3rem 0.55rem;font-size:0.74rem;",
                   text: t.resendLinkBtn,
-                  onClick: async function () {
-                    var out = await adminFetch("/api/courses/admin/enroll", {
-                      method: "POST",
-                      body: JSON.stringify({
-                        email: row.email,
-                        courseId: row.course_id,
-                        sendWelcomeEmail: true,
-                        lang: lang,
-                      }),
-                    });
-                    state.lastLoginUrl = out.loginUrl || "";
-                    state.lastEnrollOk = true;
-                    state.lastEnrollNotice = out.emailed ? t.enrolledOk + " " + t.emailSentYes : t.emailSentNo;
-                    renderDashboard();
+                  onClick: async function (ev) {
+                    var btn = ev.currentTarget;
+                    var originalText = btn.textContent;
+                    btn.disabled = true;
+                    btn.textContent = lang === "en" ? "Sending…" : "در حال ارسال…";
+                    try {
+                      var out = await adminFetch("/api/courses/admin/enroll", {
+                        method: "POST",
+                        body: JSON.stringify({
+                          email: row.email,
+                          courseId: row.course_id,
+                          studentName: row.student_name || undefined,
+                          paymentRef: row.payment_ref || undefined,
+                          sendWelcomeEmail: true,
+                          lang: lang,
+                        }),
+                      });
+                      state.lastLoginUrl = out.loginUrl || "";
+                      state.lastEnrollOk = !!out.emailed;
+                      if (out.emailed) {
+                        state.lastEnrollNotice =
+                          (lang === "en" ? "Email sent to " : "ایمیل مجدد ارسال شد به ") +
+                          row.email +
+                          " — " +
+                          t.emailSentYes;
+                      } else {
+                        state.lastEnrollNotice =
+                          (lang === "en" ? "Link generated for " : "لینک ساخته شد برای ") +
+                          row.email +
+                          " — " +
+                          t.emailSentNo +
+                          (out.emailError ? " (" + out.emailError + ")" : "");
+                      }
+                      renderDashboard();
+                    } catch (err) {
+                      state.lastLoginUrl = "";
+                      state.lastEnrollOk = false;
+                      state.lastEnrollNotice =
+                        (lang === "en" ? "Failed for " : "خطا در ارسال برای ") +
+                        row.email +
+                        ": " +
+                        (err && (err.message || err.code) ? err.message || err.code : "NETWORK_ERROR");
+                      btn.disabled = false;
+                      btn.textContent = originalText;
+                      renderDashboard();
+                    }
                   },
                 }),
                 row.status === "active"
