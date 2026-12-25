@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Play Bigger How Pirates, Dreamers, and Innovators Create and Dominate by Al Ramadan & Dave Peterson & Christopher Lochhead & Kevin Maney. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

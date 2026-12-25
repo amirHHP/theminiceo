@@ -4,6 +4,7 @@ date: 2019-02-02
 categories:
   - product-strategy
 coverImage: maze.jpg
+description: "Practical guidance for navigating product uncertainty across the lifecycle—when to double down, iterate, or pivot based on real signals."
 ---
 ![](images/maze.jpg)
 Early in my product career I relied mostly on my own guesses and knowledge. Most ideas started in my mind with: **“Wouldn’t it be great if…?”** and I usually did not go deeper. As you can guess, **the products I built either grew very well or crashed hard, and I always felt lost—as if I were running inside a maze and never reaching my goal. There was no product navigation.**

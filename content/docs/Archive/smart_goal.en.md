@@ -11,6 +11,7 @@ tags:
   - smart-goal-setting
   - smart-goal-model
   - goal
+description: "Learn the SMART goal-setting framework (Specific, Measurable, Achievable, Relevant, Time-bound) with clear criteria and practical examples."
 ---
 
 ![SMART](images/SMART.jpg)

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to 100 Things Every Designer Needs To Know About People by Susan M. Weinschenk. Master core frameworks in UX & Design, product leadership, and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

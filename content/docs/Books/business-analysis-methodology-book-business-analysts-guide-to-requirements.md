@@ -15,7 +15,6 @@ categories: ["کتاب‌ها"]
 | **حجم فایل** | 2.7 مگابایت |
 | **سطح مخاطب** | تخصصی • مدیران محصول و نوآوران |
 
-
 ---
 
 ### 📖 درباره کتاب و پیام محوری
@@ -28,11 +27,11 @@ categories: ["کتاب‌ها"]
 
 ### 🔑 سرفصل‌ها و آموزه‌های کلیدی
 
-* **تحلیل سازوکارها و اصول بنیادین در Lean Principles to Achieve Innovation and Faster Time to Market:** واکاوی مفاهیم ساختاری این بخش و استخراج الگوهای کاربردی برای تیم‌های محصول و مهندسی.
-* **ابزارها و متدولوژی‌های پیاده‌سازی Lean Enterprise Architecture Management:** ارائه چارچوب‌های استاندارد، چک‌لیست‌ها و روش‌های گام‌به‌گام برای اجرای موفق در سازمان.
-* **بررسی تجربیات عملیاتی و چالش‌های Lean Strategic Analysis and Product Scope Definition:** تحلیل خطاهای رایج در پیاده‌سازی، روش‌های تصمیم‌گیری در شرایط ابهام و مدیریت ریسک.
-* **سنجه‌های سنجش موفقیت و پایش در Which Methodology is Best for the Lean Approach: Waterfall or Agile?:** تعریف شاخص‌های کلیدی عملکرد و الگوهای کمی جهت ارزیابی خروجی و بهبود مستمر.
-* **راهبردهای پیشرفته و بهینه‌سازی Lean Requirements Gathering:** تکنیک‌های توسعه‌یافته برای مقیاس‌پذیری فرآیندها و افزایش بهره‌وری تیمی.
+* **Lean Principles to Achieve Innovation and Faster Time to Market:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **Lean Enterprise Architecture Management:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **Lean Strategic Analysis and Product Scope Definition:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **Which Methodology is Best for the Lean Approach: Waterfall or Agile?:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **Lean Requirements Gathering:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
 
 ---
 

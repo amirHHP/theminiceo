@@ -3,6 +3,7 @@ title: "Yadiz Startup: Enterprise Collaboration Case Study"
 date: 2020-12-18
 categories:
   - product-articles
+description: "Field lessons on startup collaboration with large enterprises: procurement reality, longer sales cycles, and aligning B2B stakeholders."
 ---
 
 _Small teams always face many obstacles when they enter large companies. In this article I try to share one of my personal experiences of a startup entering a very large organization and how we interacted with its different parts._

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Why Startups Fail A New Roadmap for Entrepreneurial Success by Tom by Tom Eisenmann. Master core frameworks in Engineering & Tech, product leadership, and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

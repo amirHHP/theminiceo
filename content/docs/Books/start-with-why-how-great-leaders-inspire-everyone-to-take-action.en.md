@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Start with Why How Great Leaders Inspire Everyone to Take Action by Simon Sinek. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

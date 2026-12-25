@@ -3,6 +3,7 @@ title: Product management tools
 date: 2020-03-30
 categories:
   - product-skills
+description: "Overview of essential product management tools for roadmapping, backlog tracking, UX prototyping, product analytics, and team collaboration."
 ---
 
 If you are looking for an article that teaches you every product-management tool, I will be honest: this article cannot help you. No single article can cover all product-management tools. This piece is a summary, or better, an introduction to the tools managers use in businesses that have a software product. So experienced product managers can close this page without guilt and go back to the product they manage.

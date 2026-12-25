@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to The 7 habits of highly effective people restoring the character by BBMUKHERJEE. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

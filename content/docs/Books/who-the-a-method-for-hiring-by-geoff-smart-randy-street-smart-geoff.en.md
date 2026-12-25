@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Who The A Method for Hiring by Geoff Smart Randy Street Smart, Geoff by Geoff Smart & Randy Street. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

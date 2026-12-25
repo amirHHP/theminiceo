@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Decisive How to Make Better Choices in Life and Work by Chip Heath by Chip Heath & Dan Heath. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

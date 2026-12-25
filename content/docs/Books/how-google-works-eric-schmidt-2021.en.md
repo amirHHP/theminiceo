@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to How Google Works (Eric Schmidt 2021) by Eric Schmidt. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

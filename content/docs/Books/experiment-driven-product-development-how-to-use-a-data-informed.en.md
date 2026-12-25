@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Experiment Driven Product Development How to Use a Data Informed by Paul McKie / ProductPlan. Master core frameworks in Product Discovery and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

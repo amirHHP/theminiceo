@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The Lean Mindset Ask the Right Questions Mary Poppendieck, Tom Poppendieck by Mary & Tom Poppendieck. Master core frameworks in Agile & Delivery and outcome-driven execution."
 tags: ["Library", "Agile & Delivery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

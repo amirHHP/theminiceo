@@ -3,6 +3,7 @@ title: "How to be a good product manager at competitive analysis"
 date: 2020-03-15
 categories:
   - product-skills
+description: "Practical competitive analysis framework for product managers: mapping direct and indirect rivals, value propositions, and market gaps."
 ---
 
 To be successful and stand out at competitive analysis you need long, solid experience, but there are also specific techniques that, once learned, improve your skill. Let’s walk through some competitive-analysis techniques for a product manager.

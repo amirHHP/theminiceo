@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to The Coming Wave Technology, Power, and the Twenty first Centurys by Mustafa Suleyman. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -4,6 +4,7 @@ date: 2019-02-16
 categories:
   - product-discovery
 coverImage: product-0-to-100.jpeg
+description: "A practical 4-stage guide to building a product from zero to scale: human outcomes, product-market fit, refinement, and sustainable growth."
 ---
 ![](images/product-0-to-100.jpeg)
 In previous roles I worked on products that already existed, and my job was to help them grow and continue. Recently I joined a team that had no product and wanted to build something entirely new from scratch. **Managing a mature product is very different from managing a product that does not yet exist.** Below we talk about building a product from zero. In practice the product manager is responsible for building the product, but how they do it matters a great deal.

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The Brand Called You Make Your Business Stand Out in a Crowded Marketplace by Peter Montoya. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

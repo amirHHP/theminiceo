@@ -8,6 +8,7 @@ hasCJKLanguage = true
 relativeURLs = false
 
 ignoreFiles = ['content/pdfs/.*']
+defaultContentLanguageInSubdir = false
 
 [minify]
   [minify.tdewolff]
@@ -17,8 +18,6 @@ ignoreFiles = ['content/pdfs/.*']
 [taxonomies]
   category = "categories"
   tag = "tags"
-
-defaultContentLanguageInSubdir = false
 
 [languages]
   [languages.fa]
@@ -266,6 +265,13 @@ defaultContentLanguageInSubdir = false
 
   [params.paywall]
     apiUrl = "https://theminiceo.ir"
+
+  [params.support]
+    email = "hi@theminiceo.ir"
+    booking_url = "https://calendar.app.google/qQxuGGbvHCY1DmpP8"
+    # Optional: set real support links below to show Telegram / WhatsApp buttons on course pages
+    telegram_url = ""
+    whatsapp_url = ""
 
 [imaging]
   resampleFilter = "CatmullRom"

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Product Operations How successful companies build better products by Melissa Perri & Denise Tilles. Master core frameworks in UX & Design and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

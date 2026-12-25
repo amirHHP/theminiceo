@@ -5,6 +5,7 @@ categories:
   - product-strategy
 coverImage: projectaccounting.jpg
 aliases: /product-strategy/product-metrics
+description: "چگونه متریک‌های محصول را انتخاب و پایش کنیم؟ راهنمای اتصال شاخص‌های رفتار کاربر به رشد، نگهداری و تصمیم‌گیری‌های نقشه راه."
 ---
 ![](images/projectaccounting.jpg)
 اگر یک مدیر محصول هستید بدون شک اهمیت داده-محور بودن در کار خود را می‌دانید. داده-محوری پایه و اساس تمامی محصولات موفق در دنیا بوده است و شاخص‌های محصول هم بخش مهمی از این داده محوری است.

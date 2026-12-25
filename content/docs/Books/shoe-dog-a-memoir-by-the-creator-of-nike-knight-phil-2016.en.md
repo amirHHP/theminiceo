@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Shoe Dog A Memoir by the Creator of Nike Knight, Phil 2016 by Phil Knight. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

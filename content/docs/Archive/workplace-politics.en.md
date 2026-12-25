@@ -3,6 +3,7 @@ title: Workplace politics, and how to deal with politics
 date: 2022-06-17
 categories:
   - product-skills
+description: "Understand healthy vs. toxic workplace politics, common organizational tactics, and practical ways to navigate office dynamics and grow your career."
 ---
 
 <script type="text/JavaScript" src="https://www.aparat.com/embed/l5Ksw?data[rnddiv]=83192623237&amp;data[responsive]=yes"></script>

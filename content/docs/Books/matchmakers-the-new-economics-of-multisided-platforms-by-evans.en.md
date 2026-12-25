@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Matchmakers The New Economics of Multisided Platforms by Evans, by David S. Evans & Richard Schmalensee. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

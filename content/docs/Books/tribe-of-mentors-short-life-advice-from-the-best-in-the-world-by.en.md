@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Tribe of Mentors Short Life Advice from the Best in the World by by Tim Ferriss. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

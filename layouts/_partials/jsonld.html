@@ -1,0 +1,194 @@
+{{/* JSON-LD Structured Data (Course, Book, Article, FAQPage, BreadcrumbList) */}}
+{{- if not .Params.noindex -}}
+  {{- $isEn := eq .Language.Lang "en" -}}
+  {{- $langCode := cond $isEn "en" "fa-IR" -}}
+  {{- $siteName := .Site.Title -}}
+  {{- $homeUrl := .Site.Home.Permalink -}}
+  {{- $desc := partial "utils/page-description.html" . -}}
+  {{- $img := "images/og-default.png" | absURL -}}
+  {{- with .Params.images -}}
+    {{- $img = index . 0 | absURL -}}
+  {{- else with .Params.coverImage -}}
+    {{- if strings.HasPrefix . "http" -}}
+      {{- $img = . -}}
+    {{- else if strings.HasPrefix . "/images/" -}}
+      {{- $img = strings.TrimPrefix "/" . | absURL -}}
+    {{- else if strings.HasPrefix . "images/" -}}
+      {{- $img = . | absURL -}}
+    {{- else -}}
+      {{- $img = printf "images/%s" . | absURL -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $provider := dict "@type" "Organization" "name" $siteName "url" $homeUrl "logo" ("images/logo.svg" | absURL) -}}
+  {{- $graphs := slice -}}
+
+  {{/* 1. Home WebSite */}}
+  {{- if .IsHome -}}
+    {{- $graphs = $graphs | append (dict
+      "@type" "WebSite"
+      "name" $siteName
+      "url" $homeUrl
+      "inLanguage" $langCode
+      "description" $desc
+      "publisher" $provider
+    ) -}}
+  {{- end -}}
+
+  {{/* 2. Course Single Pages */}}
+  {{- if and .IsPage (eq .Section "course") -}}
+    {{- $rawPrice := .Params.discount_price | default .Params.price | default "" -}}
+    {{- $asciiDigits := replaceRE "۰" "0" $rawPrice -}}
+    {{- $asciiDigits = replaceRE "۱" "1" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۲" "2" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۳" "3" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۴" "4" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۵" "5" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۶" "6" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۷" "7" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۸" "8" $asciiDigits -}}
+    {{- $asciiDigits = replaceRE "۹" "9" $asciiDigits -}}
+    {{- $numericStr := replaceRE "[^0-9]" "" $asciiDigits -}}
+    {{- $courseDict := dict
+      "@type" "Course"
+      "name" .Title
+      "description" $desc
+      "url" .Permalink
+      "image" $img
+      "inLanguage" $langCode
+      "provider" $provider
+      "hasCourseInstance" (dict
+        "@type" "CourseInstance"
+        "courseMode" "online"
+        "inLanguage" $langCode
+      )
+    -}}
+    {{- if $numericStr -}}
+      {{- $toman := int $numericStr -}}
+      {{- $irr := mul $toman 10 -}}
+      {{- $offerUrl := .Params.zarinpal_link | default .Permalink -}}
+      {{- $courseDict = merge $courseDict (dict "offers" (dict
+        "@type" "Offer"
+        "category" "Paid"
+        "priceCurrency" "IRR"
+        "price" $irr
+        "availability" "https://schema.org/InStock"
+        "url" $offerUrl
+      )) -}}
+    {{- end -}}
+    {{- $graphs = $graphs | append $courseDict -}}
+    {{- $graphs = $graphs | append (dict
+      "@type" "BreadcrumbList"
+      "itemListElement" (slice
+        (dict "@type" "ListItem" "position" 1 "name" (cond $isEn "Home" "خانه") "item" $homeUrl)
+        (dict "@type" "ListItem" "position" 2 "name" (cond $isEn "Courses" "دوره‌های آموزشی") "item" (absLangURL "course/"))
+        (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)
+      )
+    ) -}}
+  {{- end -}}
+
+  {{/* 3. Book Single Pages */}}
+  {{- if and .IsPage (strings.Contains .File.Dir "books") -}}
+    {{- $raw := .RawContent -}}
+    {{- $author := "" -}}
+    {{- $am := findRESubmatch `\|\s*\*\*(?:Author|پدیدآور / نویسنده)\*\*\s*\|\s*([^|\n]+?)\s*\|` $raw 1 -}}
+    {{- with $am -}}
+      {{- $author = index (index . 0) 1 | strings.TrimSpace -}}
+    {{- end -}}
+    {{- $pagesCount := 0 -}}
+    {{- $pm := findRESubmatch `\|\s*\*\*(?:Page Count|تعداد صفحات)\*\*\s*\|\s*([0-9۰-۹]+)` $raw 1 -}}
+    {{- with $pm -}}
+      {{- $ps := index (index . 0) 1 -}}
+      {{- $ps = replaceRE "۰" "0" $ps -}}
+      {{- $ps = replaceRE "۱" "1" $ps -}}
+      {{- $ps = replaceRE "۲" "2" $ps -}}
+      {{- $ps = replaceRE "۳" "3" $ps -}}
+      {{- $ps = replaceRE "۴" "4" $ps -}}
+      {{- $ps = replaceRE "۵" "5" $ps -}}
+      {{- $ps = replaceRE "۶" "6" $ps -}}
+      {{- $ps = replaceRE "۷" "7" $ps -}}
+      {{- $ps = replaceRE "۸" "8" $ps -}}
+      {{- $ps = replaceRE "۹" "9" $ps -}}
+      {{- $pagesCount = int (replaceRE "[^0-9]" "" $ps) -}}
+    {{- end -}}
+    {{- $bookDict := dict
+      "@type" "Book"
+      "name" .Title
+      "description" $desc
+      "url" .Permalink
+      "image" $img
+      "bookFormat" "https://schema.org/EBook"
+      "inLanguage" $langCode
+    -}}
+    {{- with $author -}}
+      {{- $bookDict = merge $bookDict (dict "author" (dict "@type" "Person" "name" .)) -}}
+    {{- end -}}
+    {{- if gt $pagesCount 0 -}}
+      {{- $bookDict = merge $bookDict (dict "numberOfPages" $pagesCount) -}}
+    {{- end -}}
+    {{- $graphs = $graphs | append $bookDict -}}
+    {{- $graphs = $graphs | append (dict
+      "@type" "BreadcrumbList"
+      "itemListElement" (slice
+        (dict "@type" "ListItem" "position" 1 "name" (cond $isEn "Home" "خانه") "item" $homeUrl)
+        (dict "@type" "ListItem" "position" 2 "name" (cond $isEn "Library" "کتابخانه") "item" (absLangURL "docs/books/"))
+        (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)
+      )
+    ) -}}
+  {{- end -}}
+
+  {{/* 4. Articles (docs/archive, docs/1-6, frameworks) */}}
+  {{- if and .IsPage (eq .Section "docs") (not (strings.Contains .File.Dir "books")) (not (strings.Contains .File.Dir "reports")) -}}
+    {{- $artDict := dict
+      "@type" "Article"
+      "headline" .Title
+      "description" $desc
+      "url" .Permalink
+      "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+      "image" $img
+      "inLanguage" $langCode
+      "author" $provider
+      "publisher" $provider
+    -}}
+    {{- if not .PublishDate.IsZero -}}
+      {{- $artDict = merge $artDict (dict "datePublished" (.PublishDate.Format "2006-01-02T15:04:05Z07:00")) -}}
+    {{- end -}}
+    {{- if not .Lastmod.IsZero -}}
+      {{- $artDict = merge $artDict (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+    {{- end -}}
+    {{- $graphs = $graphs | append $artDict -}}
+    {{- $graphs = $graphs | append (dict
+      "@type" "BreadcrumbList"
+      "itemListElement" (slice
+        (dict "@type" "ListItem" "position" 1 "name" (cond $isEn "Home" "خانه") "item" $homeUrl)
+        (dict "@type" "ListItem" "position" 2 "name" (cond $isEn "Articles & Docs" "مقالات و مستندات") "item" (absLangURL "docs/"))
+        (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)
+      )
+    ) -}}
+  {{- end -}}
+
+  {{/* 5. FAQPage (on ANY page defining frontmatter .Params.faq) */}}
+  {{- with .Params.faq -}}
+    {{- $faqItems := slice -}}
+    {{- range . -}}
+      {{- if and .q .a -}}
+        {{- $faqItems = $faqItems | append (dict
+          "@type" "Question"
+          "name" .q
+          "acceptedAnswer" (dict "@type" "Answer" "text" .a)
+        ) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if gt (len $faqItems) 0 -}}
+      {{- $graphs = $graphs | append (dict
+        "@type" "FAQPage"
+        "mainEntity" $faqItems
+      ) -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- if gt (len $graphs) 0 -}}
+    {{- $payload := dict "@context" "https://schema.org" "@graph" $graphs -}}
+    <script type="application/ld+json">{{ $payload | jsonify | safeJS }}</script>
+  {{- end -}}
+{{- end -}}

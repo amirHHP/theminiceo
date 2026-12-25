@@ -4,6 +4,7 @@ date: 2019-03-03
 categories:
   - product-skills
 coverImage: Screen-Shot-2017-09-05-at-2.55.24-PM.png
+description: "Seven core hard and soft skills every product manager needs, from data analysis and strategy to cross-functional stakeholder alignment."
 ---
 ![](images/Screen-Shot-2017-09-05-at-2.55.24-PM.png)
 Something nobody has told you about your role as a product manager is that your job is essentially sales. Expect what may be the hardest selling job of your life. You will not be trained or even given help to get started. Nobody will tell you that the hardest product-management skill is managing people. As co-founder of ProdPad and Mind the Product, I have worked with hundreds of product managers and product teams.

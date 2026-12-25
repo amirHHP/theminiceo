@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Gamification by Design Implementing Game Mechanics in Web and Mobile by Gabe Zichermann and Christopher Cunningham. Master core frameworks in UX & Design and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

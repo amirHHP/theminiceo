@@ -1,7 +1,11 @@
-{{- range .AllTranslations }}
+{{- if not .Params.noindex }}
+  {{- range .AllTranslations }}
+    {{- if not .Params.noindex }}
   <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
-  {{- if eq .Lang "fa" }}
+      {{- if eq .Lang "fa" }}
     <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
+      {{- end }}
+    {{- end }}
   {{- end }}
 {{- end }}
 {{- if .HasShortcode "framework-tool" -}}

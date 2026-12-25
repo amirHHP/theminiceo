@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Primal leadership Learning to lead with emotional intelligence Richard by Daniel Goleman & Richard Boyatzis & Annie McKee. Master core frameworks in Leadership and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

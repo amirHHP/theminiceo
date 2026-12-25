@@ -4,6 +4,7 @@ date: 2019-01-25
 categories:
   - product-strategy
 coverImage: product-strategy.jpg
+description: "What separates real product strategy from a wishlist, illustrated with a practical case study examining strategic differentiation at Snapp."
 ---
 ![](images/product-strategy.jpg)
 **What is your product strategy? You certainly need a strategy too.**

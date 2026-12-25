@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Traction How Any Startup Can Achieve Explosive Customer Growth by Gabriel Weinberg. Master core frameworks in Product Discovery, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

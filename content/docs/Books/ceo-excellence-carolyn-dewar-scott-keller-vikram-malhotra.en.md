@@ -1,7 +1,7 @@
 ---
-title: "CEO Excellence Carolyn Dewar, Scott Keller, Vikram Malhotra"
+title: "CEO Excellence: The Six Mindsets That Distinguish the Best Leaders – Dewar, Keller & Malhotra"
 date: 2026-09-15
-description: "Comprehensive guide to CEO Excellence Carolyn Dewar, Scott Keller, Vikram Malhotra by Carolyn Dewar & Scott Keller & Vikram Malhotra. Master core frameworks in Leadership and outcome-driven execution."
+description: "Summary of CEO Excellence by McKinsey partners Carolyn Dewar, Scott Keller, and Vikram Malhotra. Learn the 6 mindsets and 18 practices of top-performing CEOs."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
 ---
@@ -19,34 +19,32 @@ categories: ["Books"]
 
 ### 📖 About the Book & Core Premise
 
-**CEO Excellence Carolyn Dewar, Scott Keller, Vikram Malhotra** by **Carolyn Dewar & Scott Keller & Vikram Malhotra** addresses the critical leadership, cultural, and organizational dynamics that distinguish world-class product organizations from dysfunctional hierarchies. The author explores how high-performing leaders cultivate psychological safety, empower autonomous product trios, and navigate complex stakeholder environments without sacrificing strategic velocity or product integrity.
+Based on in-depth interviews with 67 top-performing chief executives—including Satya Nadella, Jamie Dimon, Mary Barra, and Reed Hastings—McKinsey senior partners **Carolyn Dewar, Scott Keller, and Vikram Malhotra** uncover what separates exceptional CEOs from the rest.
 
-Throughout this work, Carolyn Dewar & Scott Keller & Vikram Malhotra synthesizes proven methodologies and field-tested frameworks to help product practitioners solve critical challenges in leadership. Rather than focusing on superficial tactics, the text dives deep into the underlying mechanics of customer value, team dynamics, and strategic clarity.
-
-Whether you are establishing new product practices or scaling established systems, this comprehensive guide serves as an indispensable manual for making principled, data-informed product decisions.
+Rather than relying on charismatic myths, *CEO Excellence* organizes executive mastery into six concrete responsibilities and eighteen actionable practices spanning strategy, culture, leadership teams, boards, external stakeholders, and personal effectiveness.
 
 ---
 
 ### 🔑 Key Takeaways & Core Frameworks
 
-* **Autonomous Team Empowerment:** Shifting organizational leadership from top-down directive assignment to outcome-based problem delegation.
-* **Radical Candor & Psychological Safety:** Fostering cultures where challenging directly and caring personally coexist, accelerating transparent feedback.
-* **High-Leverage Managerial Coaching:** Allocating executive time toward developing strategic thinking and decision velocity across frontline team members.
-* **Cross-Functional Organizational Alignment:** Bridging functional silos between engineering, product, sales, and executive leadership through shared North Stars.
+* **Be Bold in Direction Setting:** Reframe the industry game with a clear long-term vision, make bold strategic moves early, and reallocate capital dynamically like an outsider.
+* **Treat the Soft Stuff as the Hard Stuff:** Manage culture, organizational design, and talent deployment with the same analytical rigor applied to budgets and operations.
+* **Engage & Align the Board:** Build trust through radical transparency and turn directors into forward-looking strategic thought partners rather than compliance auditors.
+* **Manage Personal Energy & Time:** Ruthlessly guard your calendar for work *only you* can do, practice humility, and build sustainable recovery habits.
 
 ---
 
 ### 💡 Why This Book Matters in 2026
 
-In 2026, distributed and hybrid product organizations face acute alignment and burnout challenges. This book provides the human-centric leadership foundation required to steer high-velocity teams through constant technological disruption.
+In volatile markets reshaped by AI, senior product and business leaders must bridge bold strategic bets with disciplined resource allocation and resilient organizational culture.
 
 ---
 
 ### 🎯 Who Should Read This Book?
 
-* **Engineering & Product Leaders:** To transition from tactical managers to inspirational, outcome-driven leaders.
-* **C-Suite Executives & Founders:** To design resilient organizational cultures that attract and retain top-tier talent.
-* **Aspiring Managers:** To master difficult conversations, delegation frameworks, and empathetic leadership.
+* **CEOs & Managing Directors:** To benchmark operating habits against the world's best chief executives.
+* **CPOs & VPs of Product:** To prepare for executive-level ownership and board communication.
+* **Startup Founders:** To build scalable leadership rhythms as headcount and complexity multiply.
 
 ---
 

@@ -243,3 +243,58 @@
   </div>
 </div>
 {{ end }}
+
+{{/* Contextual Course & Free-Tool Recommendation Box (outside paywall DOM) */}}
+{{- if strings.Contains .Page.File.Dir "books" -}}
+  {{- $haystack := lower (printf "%s %s" (.Page.Title | default "") (delimit (.Page.Params.tags | default slice) " ")) -}}
+  {{- $recLink := relLangURL "course/survival-guide-for-pm/" -}}
+  {{- $recTitle := cond $isEn "PM Survival Guide Course (6 Weeks, Live Q&A)" "دوره جامع مدیریت محصول (راهنمای بقای مدیر محصول)" -}}
+  {{- $recDesc := cond $isEn "Turn book theory into real workplace skills with 22 videos, 6 live sessions, and lifetime portal access." "مفاهیم کتاب را به مهارت عملی در سازمان تبدیل کنید: ۲۲ ویدیو، ۶ جلسه زنده و دسترسی همیشگی." -}}
+  {{- $recPrice := cond $isEn "1,240,000 Toman" "۱,۲۴۰,۰۰۰ تومان" -}}
+  {{- $recBadge := cond $isEn "Learn in Persian • 50% Off" "یادگیری عمیق و پروژه‌محور • پرداخت ریالی" -}}
+
+  {{- if or (strings.Contains $haystack "ai") (strings.Contains $haystack "artificial") (strings.Contains $haystack "prompt") (strings.Contains $haystack "agent") (strings.Contains $haystack "gpt") (strings.Contains $haystack "llm") (strings.Contains $haystack "هوش مصنوعی") (strings.Contains $haystack "پرامپت") -}}
+    {{- $recLink = relLangURL "course/ai-for-pms/" -}}
+    {{- $recTitle = cond $isEn "AI for Product Managers (16 Video Lessons + Labs)" "دوره هوش مصنوعی برای مدیران محصول (۱۶ جلسه + آزمایشگاه)" -}}
+    {{- $recDesc = cond $isEn "Master RAG, prompt engineering, AI PRDs, ICE/RICE labs, and responsible AI workflows." "از پرامپت‌نویسی و نوشتن PRD با AI تا شبیه‌سازهای تعاملی و طراحی محصولات هوشمند." -}}
+    {{- $recPrice = cond $isEn "990,000 Toman" "۹۹۰,۰۰۰ تومان" -}}
+  {{- else if or (strings.Contains $haystack "lead") (strings.Contains $haystack "manager") (strings.Contains $haystack "coach") (strings.Contains $haystack "team") (strings.Contains $haystack "politic") (strings.Contains $haystack "negotiation") (strings.Contains $haystack "candor") (strings.Contains $haystack "رهبری") (strings.Contains $haystack "سیاست") (strings.Contains $haystack "مذاکره") (strings.Contains $haystack "تیم") -}}
+    {{- $recLink = relLangURL "course/policy-and-growth-in-work/" -}}
+    {{- $recTitle = cond $isEn "Workplace Politics & Career Growth Course" "دوره سیاست و رشد در محل کار" -}}
+    {{- $recDesc = cond $isEn "Navigate stakeholders, build influence without authority, and accelerate your career growth." "مدیریت ذی‌نفعان، نفوذ بدون قدرت رسمی و راهبردهای ارتقای شغلی در سازمان." -}}
+    {{- $recPrice = cond $isEn "740,000 Toman" "۷۴۰,۰۰۰ تومان" -}}
+  {{- else if or (strings.Contains $haystack "startup") (strings.Contains $haystack "mvp") (strings.Contains $haystack "build") (strings.Contains $haystack "entrepreneur") (strings.Contains $haystack "lean") (strings.Contains $haystack "استارتاپ") (strings.Contains $haystack "ناب") (strings.Contains $haystack "ایده") -}}
+    {{- $recLink = relLangURL "boost/" -}}
+    {{- $recTitle = cond $isEn "Product Boost: Build Your MVP in 14 Days with AI" "شتاب‌دهنده بوست محصول: ساخت MVP در ۱۴ روز با AI" -}}
+    {{- $recDesc = cond $isEn "Ship a live app with Cursor, Claude Code, Supabase & payments + 3 private 1-on-1 mentorship calls." "بدون نیاز به برنامه‌نویسی سنتی، ایده‌تان را به محصول واقعی و آنلاین تبدیل کنید (+ ۳ جلسه منتورشیپ)." -}}
+    {{- $recPrice = cond $isEn "1,240,000 Toman" "۱,۲۴۰,۰۰۰ تومان" -}}
+  {{- else if or (strings.Contains $haystack "design") (strings.Contains $haystack "ux") (strings.Contains $haystack "user research") (strings.Contains $haystack "empathy") (strings.Contains $haystack "طراحی") (strings.Contains $haystack "تجربه کاربری") (strings.Contains $haystack "روانشناسی") -}}
+    {{- $recLink = relLangURL "course/product-managment-for-designers/" -}}
+    {{- $recTitle = cond $isEn "Product Management for Designers & UX Professionals" "دوره مدیریت محصول برای طراحان محصول و UX" -}}
+    {{- $recDesc = cond $isEn "Bridge user research and UX craft with business strategy, prioritization, and measurable outcomes." "اتصال مهارت طراحی و پژوهش کاربر به استراتژی کسب‌وکار، اولویت‌بندی و سنجه‌های محصول." -}}
+    {{- $recPrice = cond $isEn "990,000 Toman" "۹۹۰,۰۰۰ تومان" -}}
+  {{- else if or (strings.Contains $haystack "system design") (strings.Contains $haystack "sql") (strings.Contains $haystack "developer") (strings.Contains $haystack "engineering") (strings.Contains $haystack "معماری") (strings.Contains $haystack "برنامه‌نویس") -}}
+    {{- $recLink = relLangURL "course/product-managment-for-developers/" -}}
+    {{- $recTitle = cond $isEn "Product Management for Developers & Engineers" "دوره مدیریت محصول برای برنامه‌نویس‌ها و توسعه‌دهندگان" -}}
+    {{- $recDesc = cond $isEn "Add product discovery, metrics, and strategic thinking to your engineering toolkit." "ترکیب دانش فنی با کشف نیاز مشتری، استراتژی و سنجه‌های کسب‌وکار برای رشد شغلی." -}}
+    {{- $recPrice = cond $isEn "990,000 Toman" "۹۹۰,۰۰۰ تومان" -}}
+  {{- end -}}
+
+  <div class="tmc-inline-cta tmc-inline-cta--indigo not-prose">
+    <div class="tmc-inline-cta__body">
+      <span class="tmc-inline-cta__badge">{{ $recBadge }}</span>
+      <div class="tmc-inline-cta__title">{{ $recTitle }}</div>
+      <p class="tmc-inline-cta__desc">{{ $recDesc }}</p>
+    </div>
+    <div class="tmc-inline-cta__actions">
+      <span class="tmc-inline-cta__price">{{ $recPrice }}</span>
+      <a href="{{ $recLink }}" class="tmc-inline-cta__btn">
+        <span>{{ cond $isEn "View Course" "مشاهده دوره و ثبت‌نام" }}</span>
+        <span>{{ cond $isEn "→" "←" }}</span>
+      </a>
+      <a href="{{ relLangURL "tools/" }}" class="tmc-inline-cta__secondary">
+        {{ cond $isEn "Free PM Calculators →" "ابزارها و ماشین‌حساب‌های رایگان ←" }}
+      </a>
+    </div>
+  </div>
+{{- end -}}

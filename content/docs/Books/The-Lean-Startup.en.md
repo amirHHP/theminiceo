@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Eric Ries |
-| **Category** | Agile & Delivery |
-| **Page Count** | 288 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 2.0 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 **The Lean Startup** by Eric Ries shifted product-management philosophy from “rigid planning” to “agile learning.” Ries’s core claim is: **“The biggest waste of human time is building, with high efficiency, something that should never have been built at all!”**
 
 If you want the essence of this book so you never have to pick it up again, remember these six key ideas:

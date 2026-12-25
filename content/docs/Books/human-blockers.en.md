@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Amin Sajedi & Amirhossein Hosseinipazhouh |
-| **Category** | Leadership |
-| **Page Count** | 164 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 5.2 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ![](images/1599932768.png)
 If you have never worked in human resources and have just launched your startup, *Human Blockers* helps you solve the problem like a set of instructions.
 

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Laws of UX Design Principles for Persuasive and Ethical Products by Jon Yablonski. Master core frameworks in UX & Design, product leadership, and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Team of Teams New Rules of Engagement for a Complex World by Stanley by General Stanley McChrystal. Master core frameworks in Leadership and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

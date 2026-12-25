@@ -4,6 +4,7 @@ date: 2019-03-09
 categories:
   - product-discovery
 coverImage: customer.jpg
+description: "Complete guide to Steve Blank's Customer Development methodology for validating problems, interviewing users, and reaching product-market fit."
 ---
 ![](images/customer.jpg)
 Have you ever heard of Everpix? What about Google Wave? You haven’t? Don’t worry; that is not surprising. The first is a mobile app that organizes the photos on your phone. It launched in 2011 and shut down in 2013 because users were not buying the product. Google Wave was a Google communication platform launched in 2010 and closed two years later because users did not understand how to use it. **Customer development helps you avoid the fate of products that fail because of insufficient knowledge of the customer.**

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Triggers: Creating Behavior That Lasts - Becoming the Person You Want to Be by Marshall Goldsmith & Mark Reiter. Master core frameworks in UX & Design and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

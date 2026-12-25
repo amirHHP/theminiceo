@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Associate Product Manager Playbook by Carlos González de Villaumbrosia & Product School Mentors. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

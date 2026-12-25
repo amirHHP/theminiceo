@@ -10,6 +10,7 @@ tags:
   - user-experience
   - lean-product
   - product-innovation
+description: "How to draw inspiration from real customer behavior without blindly building every feature request into a bloated product."
 ---
 
 One of the lasting beliefs in the product world is that good products come from paying attention to the needs of customers (or potential customers). But Jeff Bezos says: “No customer ever asked Amazon to create Prime membership.”

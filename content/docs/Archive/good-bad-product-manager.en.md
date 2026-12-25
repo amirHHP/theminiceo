@@ -4,6 +4,7 @@ date: 2019-02-04
 categories:
   - product-basics
 coverImage: good-bad-pm.jpg
+description: "Key behavioral and decision-making differences between a good product manager and a bad product manager, inspired by Ben Horowitz's classic memo."
 ---
 ![](images/good-bad-pm.jpg)
 

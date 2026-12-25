@@ -4,6 +4,7 @@ date: 2019-02-24
 categories:
   - product-discovery
 coverImage: jobs-to-be-done-example-super-mario-e1551217004894.png
+description: "Hard-won lessons from running 100 Jobs-to-be-Done (JTBD) customer interviews: common questioning mistakes and how to uncover real switching triggers."
 ---
 ![](images/jobs-to-be-done-example-super-mario-e1551217004894.png)
 About two years ago I was in the 37signals office listening to a podcast with Jason Fried, Bob Moesta, and Chris Spiek talking about using the JTBD framework to understand why users switch from one product to another.

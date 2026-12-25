@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Master of Change How to Excel When Everything Is Changing – Including by Brad Stulberg. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

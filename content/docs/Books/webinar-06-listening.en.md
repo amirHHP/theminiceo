@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | TheMiniCEO Webinar Series |
-| **Category** | Product Discovery |
-| **Page Count** | 58 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 3.5 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 ![](images/WhatsApp-Image-2020-09-14-at-4.33.37-PM.jpeg)

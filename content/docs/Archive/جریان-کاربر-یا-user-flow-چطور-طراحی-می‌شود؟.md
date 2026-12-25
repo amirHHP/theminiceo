@@ -5,6 +5,8 @@ categories:
   - product-discovery
 coverImage: Picture1-1.png
 aliases: /product-discovery/جریان-کاربر-یا-user-flow-چطور-طراحی-می‌شود؟
+titleTag: "یوزر فلو (User Flow) چیست؟ آموزش طراحی جریان کاربر"
+description: "جریان کاربر یا User Flow چیست، چه تفاوتی با Wireframe دارد و چگونه با مراحل ساده بهترین مسیر تعامل کاربر را طراحی کنیم؟"
 ---
 ![](images/Picture1-1.png)
 جریان کاربر از بسیاری جهات قابل تفسیر است. می‌تواند به عنوان یک نمای کلی که توصیف می کند کاربران کجا می توانند در محصول شما پیمایش کنند تلقی شود.

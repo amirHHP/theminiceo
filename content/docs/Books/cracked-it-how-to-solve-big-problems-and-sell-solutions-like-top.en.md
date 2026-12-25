@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Cracked It How to Solve Big Problems and Sell Solutions like Top by Bernard Garrette. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

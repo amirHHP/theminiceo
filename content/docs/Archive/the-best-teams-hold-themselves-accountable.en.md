@@ -3,6 +3,7 @@ title: The best teams hold themselves accountable
 date: 2020-04-05
 categories:
   - product-skills
+description: "How high-performing product teams build shared accountability and ownership without relying on heavy top-down micromanagement."
 ---
 
 Do you want to build a high-performing, accountable team? Do you want to reduce the amount of time you spend resolving issues among team members? These two issues are tightly related: our research shows that on top-performing teams, colleagues come together immediately and respectfully when a problem arises and talk it through. Not only does this process stimulate more innovation, trust, and productivity — it also no longer requires constant oversight from the boss.

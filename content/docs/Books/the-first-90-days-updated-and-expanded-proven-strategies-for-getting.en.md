@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The First 90 Days, Updated and Expanded Proven Strategies for Getting by Watkins, Michael D.. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

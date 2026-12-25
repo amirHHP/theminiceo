@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Design for How People Think Using Brain Science to Build Better by John Whalen Ph.D.. Master core frameworks in Engineering & Tech, product leadership, and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

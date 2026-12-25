@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The 15 Commitments of Conscious Leadership A New Paradigm for Sustainable by Jim Dethmer & Diana Chapman & Kaley Klemp. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

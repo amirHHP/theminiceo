@@ -7,6 +7,7 @@ coverImage: technical-as-a-product-manager-TheMiniCEO.jpg
 url:
 aliases:
   - /product-skills/being-technical-enough-as-a-product-manager
+description: "یک مدیر محصول چقدر باید دانش فنی داشته باشد؟ راهنمای کسب تسلط فنی کافی برای همکاری مؤثر با برنامه‌نویسان و معماران نرم‌افزار."
 ---
 ![](images/technical-as-a-product-manager-TheMiniCEO.jpg)
 > «اگر فنی نیستی چرا برای شغل مدیریت محصول آمدی؟»

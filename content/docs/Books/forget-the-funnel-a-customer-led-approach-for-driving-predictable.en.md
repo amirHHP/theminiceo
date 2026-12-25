@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Forget the Funnel A Customer Led Approach for Driving Predictable by Georgiana Laudi. Master core frameworks in Product Discovery, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

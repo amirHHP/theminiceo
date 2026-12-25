@@ -4,6 +4,7 @@ date: 2019-05-18
 categories:
   - product-discovery
 coverImage: int5.png
+description: "Step-by-step guide to Jeff Patton's User Story Mapping for visualizing end-to-end journeys, slicing focused MVPs, and escaping flat backlogs."
 ---
 ![](images/int5.png)
 User story mapping is an agile method for designing a product. Designing with story mapping is one of the most powerful ways to create a user-centered product. The product-design process always begins with understanding the user’s problem and goals. That means we specify all the steps the user must go through to reach their goal. In this method you have to follow the natural flow of the user’s movement along the path of doing the activity needed to reach their goal. If an activity can be completed through several different paths, then you have different user stories.

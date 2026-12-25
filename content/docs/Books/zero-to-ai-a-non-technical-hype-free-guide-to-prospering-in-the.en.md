@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Zero to AI A non technical, hype free guide to prospering in the by Gianluca Mauro & Nicolo Valigi. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

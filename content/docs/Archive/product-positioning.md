@@ -8,6 +8,7 @@ aliases:
   - /product-strategy/product-positioning
   - /product-strategy/جایگاه-یابی-محصول-نمونه-موردی-بیس-کمپ/
   - /product-strategy/جاده-یابی-محصول-نمونه-موردی-بیس-کمپ/
+description: "جایگاه‌یابی محصول (Product Positioning) چیست و چطور آن را تعریف کنیم؟ بررسی عملی با نمونه موردی Basecamp و اشتباهات رایج برندها."
 ---
 ![](images/positioning.jpg)
   

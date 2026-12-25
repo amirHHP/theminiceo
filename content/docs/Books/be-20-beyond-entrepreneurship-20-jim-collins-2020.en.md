@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to BE 2.0 (Beyond Entrepreneurship 2.0) (Jim Collins 2020) by Jim Collins. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

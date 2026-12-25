@@ -3,6 +3,7 @@ title: "What is a PRD? Complete Product Requirements Guide"
 date: 2025-05-30
 categories:
   - product-articles
+description: "Complete guide to writing a Product Requirements Document (PRD): essential sections, alignment tips, and common pitfalls product managers avoid."
 ---
 
 * * *

@@ -3,6 +3,7 @@ title: This is not a map! The story of marketing a strange feature
 date: 2020-03-07
 categories:
   - product-discovery
+description: "Marketing case study on turning a quirky mapping feature into a shareable viral hook that drove organic user engagement and awareness."
 ---
 
 Customers always surprise you with creative ways of using the product. This is not something you plan in advance. They adapt the product to their own need. Peter Drucker is known for the line: “The customer rarely buys what the company thinks it sells.” The point of that quote is that to improve the product you first have to know what the product is actually used for.

@@ -4,6 +4,7 @@ date: 2020-04-28
 categories:
   - product-skills
 coverImage: 1552842042.jpg
+description: "Actionable tactics for handling sudden executive feature requests and swoop-ins without derailing your product roadmap or team focus."
 ---
 ![](images/1552842042.jpg)
 What is the most effective way to prevent executive directives, or unwanted work in product management, that my team or I feel could harm the product?

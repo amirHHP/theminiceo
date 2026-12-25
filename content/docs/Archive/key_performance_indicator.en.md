@@ -10,6 +10,7 @@ tags:
   - what-is-a-kpi
   - metrics
   - measure
+description: "Clear definition of Key Performance Indicators (KPIs), how KPIs differ from vanity metrics, and practical examples across digital businesses."
 ---
 
 ![Key performance indicator](images/KPI-1024x576.jpg)

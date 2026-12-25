@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | TheMiniCEO Webinar Series |
-| **Category** | Product Strategy |
-| **Page Count** | 62 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 4.0 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 ![](images/20200808_085513_0000.png)

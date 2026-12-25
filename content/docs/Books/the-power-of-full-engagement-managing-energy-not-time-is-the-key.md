@@ -15,12 +15,11 @@ categories: ["کتاب‌ها"]
 | **حجم فایل** | 3.3 مگابایت |
 | **سطح مخاطب** | تخصصی • مدیران محصول و نوآوران |
 
-
 ---
 
 ### 📖 درباره کتاب و پیام محوری
 
-کتاب **The Power of Full Engagement Managing Energy, Not Time, Is the Key** تالیف Jim Loehr، اثری جامع و کاربردی در حوزه **استراتژی و توسعه محصول** است که با تمرکز بر مباحثی همچون «One: The Dynamics of Full Engagement»، «One: Fully Engaged: Energy, Not Time, Is Our Most Precious Resource»، «Two: The Disengaged Life of Roger B.»، راهکارهای عملیاتی منسجمی را برای ارتقای فرآیندهای محصولی و مهندسی در اختیار متخصصان قرار می‌دهد.
+کتاب **The Power of Full Engagement Managing Energy, Not Time, Is the Key** تالیف Jim Loehr، اثری جامع و کاربردی در حوزه **استراتژی و توسعه محصول** است که راهکارهای عملیاتی منسجمی را برای ارتقای فرآیندهای محصولی و مهندسی در اختیار متخصصان قرار می‌دهد.
 
 نویسنده در این اثر، راهکارهای برقراری هم‌راستایی تیمی، بهینه‌سازی فرآیندهای تصمیم‌گیری و **غلبه بر چالش‌های پیچیده سازمانی** را با ارائه مثال‌های واقعی و درس‌آموخته‌های ملموس شرح می‌دهد.
 
@@ -28,11 +27,11 @@ categories: ["کتاب‌ها"]
 
 ### 🔑 سرفصل‌ها و آموزه‌های کلیدی
 
-* **تحلیل سازوکارها و اصول بنیادین در One: The Dynamics of Full Engagement:** واکاوی مفاهیم ساختاری این بخش و استخراج الگوهای کاربردی برای تیم‌های محصول و مهندسی.
-* **ابزارها و متدولوژی‌های پیاده‌سازی One: Fully Engaged: Energy, Not Time, Is Our Most Precious Resource:** ارائه چارچوب‌های استاندارد، چک‌لیست‌ها و روش‌های گام‌به‌گام برای اجرای موفق در سازمان.
-* **بررسی تجربیات عملیاتی و چالش‌های Two: The Disengaged Life of Roger B.:** تحلیل خطاهای رایج در پیاده‌سازی، روش‌های تصمیم‌گیری در شرایط ابهام و مدیریت ریسک.
-* **سنجه‌های سنجش موفقیت و پایش در Four: Physical Energy: Fueling the Fire:** تعریف شاخص‌های کلیدی عملکرد و الگوهای کمی جهت ارزیابی خروجی و بهبود مستمر.
-* **راهبردهای پیشرفته و بهینه‌سازی Five: Emotional Energy: Transforming Threat into Challenge:** تکنیک‌های توسعه‌یافته برای مقیاس‌پذیری فرآیندها و افزایش بهره‌وری تیمی.
+* **The Dynamics of Full Engagement:** یکی از بخش‌های اصلی فهرست این کتاب در نسخه کامل PDF.
+* **Fully Engaged: Energy, Not Time, Is Our Most Precious Resource:** یکی از بخش‌های اصلی فهرست این کتاب در نسخه کامل PDF.
+* **The Disengaged Life of Roger B:** یکی از بخش‌های اصلی فهرست این کتاب در نسخه کامل PDF.
+* **Physical Energy: Fueling the Fire:** یکی از بخش‌های اصلی فهرست این کتاب در نسخه کامل PDF.
+* **Emotional Energy: Transforming Threat into Challenge:** یکی از بخش‌های اصلی فهرست این کتاب در نسخه کامل PDF.
 
 ---
 

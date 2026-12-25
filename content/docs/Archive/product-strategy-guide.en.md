@@ -14,6 +14,7 @@ tags:
   - product-consulting
   - product-management-skill
 coverImage: powerpoint-templates-b450.jpg
+description: "Step-by-step product strategy guide for startups covering vision, target market focus, differentiation, risk trade-offs, and roadmap alignment."
 ---
 ![](images/powerpoint-templates-b450.jpg)
 You are probably one of those people who have or have had an idea to pursue. You have seen a product and said to yourself, “Oh, that was my idea. I wanted to build that!” The development of every product starts with an idea; maybe yours.

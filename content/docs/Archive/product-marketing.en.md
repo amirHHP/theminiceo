@@ -12,6 +12,7 @@ tags:
   - product-consulting
   - product-management-skill
 coverImage: Untitled.jpg
+description: "What product marketing (PMM) actually does, how it differs from product management, and how strong positioning drives successful launches."
 ---
 ![saleh](images/Untitled.jpg)
 <script type="text/JavaScript" src="https://www.aparat.com/embed/3iSg7?data[rnddiv]=6071029452&amp;data[responsive]=yes&amp;data[title]=%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%85%D8%AD%D8%B5%D9%88%D9%84%20%DB%8C%D8%A7%20Product%20Marketing"></script>

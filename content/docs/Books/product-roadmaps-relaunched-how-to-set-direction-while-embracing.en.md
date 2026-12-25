@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Product Roadmaps Relaunched How to Set Direction While Embracing by C. Todd Lombardo & Bruce McCarthy. Master core frameworks in Agile & Delivery and outcome-driven execution."
 tags: ["Library", "Agile & Delivery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

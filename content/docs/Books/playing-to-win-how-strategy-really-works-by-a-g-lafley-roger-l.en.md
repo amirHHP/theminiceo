@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Playing to Win How Strategy Really Works by A G Lafley, Roger L by A.G. Lafley & Roger L. Martin. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

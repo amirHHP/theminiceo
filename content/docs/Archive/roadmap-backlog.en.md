@@ -4,6 +4,7 @@ date: 2019-03-14
 categories:
   - product-basics
 coverImage: product-roadmap-vs-product-baccklog_featured@2x-1560x760.png
+description: "Key differences and similarities between a product roadmap and a product backlog, plus how to link strategic goals to sprint execution."
 ---
 ![](images/product-roadmap-vs-product-baccklog_featured@2x-1560x760.png)
 The product backlog is an important tool for recording ideas and requirements. But it is less useful for describing the likely long-term development of the product. That is where the product roadmap comes in. How do the two relate? Is the backlog derived from the roadmap, or the other way around? Should the product owner be responsible for both? Read on for our suggestion.

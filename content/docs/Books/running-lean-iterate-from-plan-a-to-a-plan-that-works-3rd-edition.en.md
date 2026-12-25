@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Running Lean Iterate from Plan A to a Plan That Works, 3rd Edition by Ash Maurya. Master core frameworks in Agile & Delivery, product leadership, and outcome-driven execution."
 tags: ["Library", "Agile & Delivery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

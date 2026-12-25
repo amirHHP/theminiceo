@@ -3,6 +3,7 @@ title: "Super-apps: a convenient experience, but a threatening one"
 date: 2021-05-16
 categories:
   - product-articles
+description: "Analyzing the super-app strategy: why bundled ecosystems attract users, where growth accelerates, and what competitive risks product leaders face."
 ---
 
 The term super-app was coined by BlackBerry founder Mike Lazaridis in 2010. He defined it as “a closed ecosystem of a number of apps” that people use every day because it gives them an integrated, efficient experience.

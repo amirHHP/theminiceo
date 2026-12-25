@@ -15,7 +15,6 @@ categories: ["کتاب‌ها"]
 | **حجم فایل** | 8.0 مگابایت |
 | **سطح مخاطب** | تخصصی • مدیران محصول و نوآوران |
 
-
 ---
 
 ### 📖 درباره کتاب و پیام محوری
@@ -28,11 +27,11 @@ categories: ["کتاب‌ها"]
 
 ### 🔑 سرفصل‌ها و آموزه‌های کلیدی
 
-* **تحلیل سازوکارها و اصول بنیادین در 1 Getting Things in Proportion: Categorical Data and Percentages:** واکاوی مفاهیم ساختاری این بخش و استخراج الگوهای کاربردی برای تیم‌های محصول و مهندسی.
-* **ابزارها و متدولوژی‌های پیاده‌سازی 2 Summarizing and Communicating Numbers. Lots of Numbers:** ارائه چارچوب‌های استاندارد، چک‌لیست‌ها و روش‌های گام‌به‌گام برای اجرای موفق در سازمان.
-* **بررسی تجربیات عملیاتی و چالش‌های 3 Why Are We Looking at Data Anyway? Populations and Measurement:** تحلیل خطاهای رایج در پیاده‌سازی، روش‌های تصمیم‌گیری در شرایط ابهام و مدیریت ریسک.
-* **سنجه‌های سنجش موفقیت و پایش در 4 What Causes What?:** تعریف شاخص‌های کلیدی عملکرد و الگوهای کمی جهت ارزیابی خروجی و بهبود مستمر.
-* **راهبردهای پیشرفته و بهینه‌سازی 5 Modelling Relationships Using Regression:** تکنیک‌های توسعه‌یافته برای مقیاس‌پذیری فرآیندها و افزایش بهره‌وری تیمی.
+* **1 Getting Things in Proportion: Categorical Data and Percentages:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **2 Summarizing and Communicating Numbers. Lots of Numbers:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **3 Why Are We Looking at Data Anyway? Populations and Measurement:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **4 What Causes What?:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
+* **5 Modelling Relationships Using Regression:** یکی از محورهای مطرح‌شده در فهرست اصلی این کتاب.
 
 ---
 

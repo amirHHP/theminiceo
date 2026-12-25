@@ -4,6 +4,7 @@ date: 2021-01-21
 categories:
   - product-skills
 coverImage: product-team.jpg
+description: "Comprehensive introduction to product management: core responsibilities, career titles (APM, PM, PO, CPO), daily workflows, and essential skills."
 ---
 ![](images/product-team.jpg)
 Product management is an organizational role. You typically find product managers in companies that build technology-based products for customers—or even for internal use. The role evolved from brand manager, a position common in companies that make packaged consumer goods.

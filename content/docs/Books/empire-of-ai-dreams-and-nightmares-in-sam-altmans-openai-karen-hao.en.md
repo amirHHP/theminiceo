@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Empire of AI Dreams and Nightmares in Sam Altmans OpenAI Karen Hao by Karen Hao. Master core frameworks in Engineering & Tech, product leadership, and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

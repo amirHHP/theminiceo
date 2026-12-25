@@ -1,7 +1,7 @@
 ---
-title: "Escaping the Build Trap"
+title: "Escaping the Build Trap – Melissa Perri"
 date: 2026-09-15
-description: "How effective product management creates real business value by escaping feature factories and focusing on customer outcomes."
+description: "Summary of Escaping the Build Trap by Melissa Perri. Learn how to shift from output-focused feature factories to outcome-driven product strategy and the Product Kata."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
 ---
@@ -17,79 +17,34 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Melissa Perri |
-| **Category** | Product Strategy |
-| **Page Count** | 180 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 20.9 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
+### 📖 About the Book & Core Premise
+
+In *Escaping the Build Trap*, **Melissa Perri** diagnoses why so many ambitious companies pour massive engineering budgets into shipping features yet fail to grow customer satisfaction or revenue. They measure success by **outputs** (features shipped) instead of **outcomes** (problems solved).
+
+Using the recurring case study of a fictional company called Marquetly, Perri walks leaders through product strategy deployment, organizational design, the **Product Kata**, and outcome-driven budgeting.
 
 ---
 
-If the previous books were about “how to build a product,” **Escaping the Build Trap** by Melissa Perri is about **“why so many organizations, despite working hard, still ship products that do not matter.”**
+### 🔑 Key Takeaways & Core Frameworks
 
-Melissa Perri uses the term “build trap” for companies that measure success by **the number of features released**, not by **the value created for the customer and the business.**
-
-Treat this comprehensive summary as a map for getting out of that trap:
-
----
-
-### 1. What is the Build Trap?
-
-The build trap happens when an organization mistakenly believes that “the more we build, the more value we have created.”
-
-* **Output:** Number of features, lines of code, and tickets marked done in Jira.
-* **Outcome:** The customer’s problem getting solved, revenue going up, or costs going down.
-
-> **Key point:** Organizations stuck in the trap confuse “output” with “outcome.” They are a “feature factory.”
-
-### 2. The Value Exchange Loop
-
-Melissa Perri argues that a business is a loop:
-
-1. The customer has a problem.
-2. Your product solves that problem (value for the customer).
-3. In return, the customer gives you money or data (value for the business).
-If your product only has features but does not solve a problem, this loop breaks and you are in the build trap.
-
-### 3. The Product Kata
-
-This is one of the most practical parts of the book. A “kata” is a repeating practice for reaching a goal. The steps:
-
-1. **What is the end goal?** (for example, raising conversion to 20%)
-2. **Where are we now?** (conversion is currently 5%)
-3. **What is the biggest current obstacle?** (users get confused at checkout)
-4. **What experiment should we run?** (simplify the checkout page design)
-5. **What did we learn?** (did conversion change?)
-
-### 4. Product strategy is not a “list”!
-
-Perri says product strategy is not a list of features the CEO has ordered. Strategy is a **decision-making framework**. She proposes a hierarchy:
-
-* **Vision:** Where do we want to be? (ten years from now)
-* **Strategic intents:** What large business challenges must we solve? (this year)
-* **Product initiatives:** How does our product solve those challenges?
-* **Options:** Features we test in order to reach the goals.
-
-### 5. Management roles in modern organizations
-
-The book explains what PMs at different levels should focus on:
-
-* **Junior PMs:** Focus on tactics and optimizing features.
-* **Product leaders (VP/CPO):** Focus on overall strategy, connecting teams, and removing organizational obstacles.
-* **Note:** In organizations stuck in the trap, senior managers also get involved in button and color details, because they have no clear strategy.
+* **Outputs vs. Outcomes:** Escape the *feature factory* mindset by linking every initiative to observable user behavior changes and measurable business value.
+* **The Value Exchange System:** Sustainable businesses deliver value that solves real customer problems, capturing revenue and data in return.
+* **The Product Kata:** Apply a repeatable iterative loop—understand the direction, analyze the current state, set the next target condition, and run small experiments to close the gap.
+* **Strategy Deployment:** Connect company vision to strategic intents, product initiatives, and options—avoiding rigid multi-year feature roadmaps.
 
 ---
 
-### Why this book matters in 2026
+### 💡 Why This Book Matters in 2026
 
-In a world where AI can write code and produce features at the speed of light, the risk of falling into the “build trap” is higher than ever. If you cannot prove as a product manager that your features create **outcomes**, automated tools will take your place on **output**.
+With AI drastically speeding up feature delivery, teams stuck in the build trap simply ship irrelevant output faster than ever. Outcome-oriented strategy is the antidote.
 
-### Final takeaway in one sentence:
+---
 
-**“Instead of asking how fast we can build this, ask why we should build it at all, and how we will know it worked.”**
+### 🎯 Who Should Read This Book?
+
+* **CPOs, VPs & Directors of Product:** Leading organizational transformations away from project-delivery habits.
+* **Product Managers:** Reframing stakeholder conversations around problems and measurable impact.
+* **Executives & Agile Coaches:** Replacing output-heavy roadmaps with strategic intent.
 
 ---
 

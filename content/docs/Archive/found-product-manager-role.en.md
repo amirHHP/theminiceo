@@ -7,6 +7,7 @@ tags:
   - strategy
   - organizational-awareness
   - business
+description: "Understand the true scope of the product manager role and assess your core product management strengths across strategy, discovery, and execution."
 ---
 
 Choosing the product manager role can be compared to landing with a parachute in an unknown land. Each person lands at a different point on the ground. As with any unknown landing, you have to quickly find your place in the new environment. As you start to navigate, you may become afraid and get lost in this unknown territory.

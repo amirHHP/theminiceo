@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Superagency What Could Possible Go Right with our AI Future Reid by Reid Hoffman & Greg Beato. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

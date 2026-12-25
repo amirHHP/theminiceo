@@ -1,0 +1,35 @@
+{{/* Reusable Contextual Course / Tool CTA Shortcode */}}
+{{- $isEn := eq .Page.Language.Lang "en" -}}
+{{- $badge := .Get "badge" | default (cond $isEn "Recommended Next Step" "پیشنهاد مرتبط") -}}
+{{- $title := .Get "title" | default "" -}}
+{{- $desc := .Get "desc" | default "" -}}
+{{- $price := .Get "price" | default "" -}}
+{{- $btnText := .Get "btn" | default (cond $isEn "View Details" "مشاهده جزئیات") -}}
+{{- $link := .Get "link" | default (relLangURL "course/") -}}
+{{- $secText := .Get "secondary_text" | default "" -}}
+{{- $secLink := .Get "secondary_link" | default "" -}}
+{{- $tone := .Get "tone" | default "emerald" -}}
+
+<div class="tmc-inline-cta tmc-inline-cta--{{ $tone }} not-prose">
+  <div class="tmc-inline-cta__body">
+    <span class="tmc-inline-cta__badge">{{ $badge }}</span>
+    {{- with $title }}
+      <div class="tmc-inline-cta__title">{{ . }}</div>
+    {{- end }}
+    {{- with $desc }}
+      <p class="tmc-inline-cta__desc">{{ . }}</p>
+    {{- end }}
+  </div>
+  <div class="tmc-inline-cta__actions">
+    {{- with $price }}
+      <span class="tmc-inline-cta__price">{{ . }}</span>
+    {{- end }}
+    <a href="{{ $link }}" class="tmc-inline-cta__btn">
+      <span>{{ $btnText }}</span>
+      <span>{{ cond $isEn "→" "←" }}</span>
+    </a>
+    {{- if and $secText $secLink }}
+      <a href="{{ $secLink }}" class="tmc-inline-cta__secondary">{{ $secText }}</a>
+    {{- end }}
+  </div>
+</div>

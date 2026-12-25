@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The Mythical Man Month Essays on Software Engineering Anniversary by Frederick P. Brooks Jr.. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

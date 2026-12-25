@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Modern Monopolies What It Takes to Dominate the 21st Century Economy by Alex Moazed. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -127,6 +127,40 @@
                 <span>{{ T "courseTrustBadge" }}</span>
               </div>
 
+              {{/* Verified Pre-Purchase Support Box */}}
+              {{- $isFa := eq site.Language.Lang "fa" -}}
+              {{- $bookingUrl := .Site.Params.support.booking_url | default "https://calendar.app.google/qQxuGGbvHCY1DmpP8" -}}
+              {{- $supportEmail := .Site.Params.support.email | default "hi@theminiceo.ir" -}}
+              {{- $telegramUrl := .Site.Params.support.telegram_url | default "" -}}
+              {{- $whatsappUrl := .Site.Params.support.whatsapp_url | default "" -}}
+              <div class="tmc-support-links">
+                <div class="tmc-support-links__label">
+                  {{ if $isFa }}قبل از ثبت‌نام سؤالی دارید؟{{ else }}Questions before enrolling?{{ end }}
+                </div>
+                <div class="tmc-support-links__row">
+                  <a href="{{ $bookingUrl }}" target="_blank" rel="noopener noreferrer" class="tmc-support-pill">
+                    <span>📅</span>
+                    <span>{{ if $isFa }}گفت‌وگوی کوتاه رایگان{{ else }}Free quick call{{ end }}</span>
+                  </a>
+                  <a href="mailto:{{ $supportEmail }}" class="tmc-support-pill">
+                    <span>✉️</span>
+                    <span>{{ $supportEmail }}</span>
+                  </a>
+                  {{- with $telegramUrl }}
+                    <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="tmc-support-pill">
+                      <span>✈️</span>
+                      <span>{{ if $isFa }}پشتیبانی تلگرام{{ else }}Telegram{{ end }}</span>
+                    </a>
+                  {{- end }}
+                  {{- with $whatsappUrl }}
+                    <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="tmc-support-pill">
+                      <span>💬</span>
+                      <span>{{ if $isFa }}واتساپ{{ else }}WhatsApp{{ end }}</span>
+                    </a>
+                  {{- end }}
+                </div>
+              </div>
+
               {{/* Benefits checklist */}}
               <ul class="tmc-benefits-list">
                 <li class="tmc-benefit-item">
@@ -153,9 +187,115 @@
           </div>
         </div>
 
+        {{/* Optional Preview Video from Frontmatter (zero fake embeds) */}}
+        {{- with .Params.preview_video }}
+          <div class="tmc-course-section not-prose">
+            <h2 class="tmc-course-section__title">{{ if $isFa }}🎬 پیش‌نمایش و معرفی دوره{{ else }}🎬 Course Preview{{ end }}</h2>
+            <div style="position: relative; aspect-ratio: 16/9; border-radius: 0.75rem; overflow: hidden; background: #0f172a;">
+              <iframe src="{{ . }}" title="{{ $.Title }}" loading="lazy" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+            </div>
+          </div>
+        {{- end }}
+
         {{/* Course Content from Markdown */}}
         <div class="content course-content hx:mt-8">
           {{ .Content }}
+        </div>
+
+        {{/* Post-Purchase Portal Access Steps */}}
+        <section class="tmc-course-section not-prose" aria-label="{{ if $isFa }}مراحل دسترسی پس از پرداخت{{ else }}How to access after payment{{ end }}">
+          <h2 class="tmc-course-section__title">
+            {{ if $isFa }}بعد از پرداخت دقیقاً چه می‌شود؟ (مراحل ورود به پورتال){{ else }}What Happens Right After Payment?{{ end }}
+          </h2>
+          <div class="tmc-steps-grid">
+            <div class="tmc-step-card">
+              <div class="tmc-step-num">۱</div>
+              <div class="tmc-step-title">{{ if $isFa }}پرداخت امن در زرین‌پال{{ else }}Secure ZarinPal Checkout{{ end }}</div>
+              <p class="tmc-step-desc">{{ if $isFa }}با کارت‌های عضو شتاب پرداخت می‌کنید و ایمیل خود را وارد می‌کنید.{{ else }}Complete checkout securely with your Iranian bank card and email.{{ end }}</p>
+            </div>
+            <div class="tmc-step-card">
+              <div class="tmc-step-num">۲</div>
+              <div class="tmc-step-title">{{ if $isFa }}تأیید و ارسال دسترسی{{ else }}Enrollment Activation{{ end }}</div>
+              <p class="tmc-step-desc">{{ if $isFa }}لینک دسترسی اختصاصی پورتال به ایمیل ثبت‌شده شما ارسال می‌شود.{{ else }}Your personal portal access link is sent to your registered email.{{ end }}</p>
+            </div>
+            <div class="tmc-step-card">
+              <div class="tmc-step-num">۳</div>
+              <div class="tmc-step-title">{{ if $isFa }}ورود به پورتال /learn/{{ else }}Open the /learn/ Portal{{ end }}</div>
+              <p class="tmc-step-desc">{{ if $isFa }}از <a href="{{ relLangURL "learn/" }}" style="color:#059669;font-weight:700;">پورتال دوره‌های من</a> همیشگی به ویدیوها، جزوه‌ها و آزمایشگاه‌ها دسترسی دارید.{{ else }}Access all videos, notes, and interactive labs forever in <a href="{{ relLangURL "learn/" }}" style="color:#059669;font-weight:700;">My Courses Portal</a>.{{ end }}</p>
+            </div>
+            <div class="tmc-step-card">
+              <div class="tmc-step-num">۴</div>
+              <div class="tmc-step-title">{{ if $isFa }}رزرو جلسات زنده{{ else }}Book Live Sessions{{ end }}</div>
+              <p class="tmc-step-desc">{{ if $isFa }}زمان جلسات رفع اشکال و منتورشیپ را مستقیم در تقویم گوگل انتخاب می‌کنید.{{ else }}Pick your live Q&amp;A and mentorship slots directly via Google Calendar.{{ end }}</p>
+            </div>
+          </div>
+        </section>
+
+        {{/* Optional Student Testimonials (renders ONLY real frontmatter entries) */}}
+        {{- with .Params.testimonials }}
+          <section class="tmc-course-section not-prose" aria-label="{{ if $isFa }}تجربه دانشجویان{{ else }}Student Testimonials{{ end }}">
+            <h2 class="tmc-course-section__title">{{ if $isFa }}💬 تجربه شرکت‌کنندگان دوره{{ else }}💬 What Students Say{{ end }}</h2>
+            <div class="tmc-testimonials-grid">
+              {{- range . }}
+                <div class="tmc-testimonial-card">
+                  <p class="tmc-testimonial-quote">«{{ .quote }}»</p>
+                  <div class="tmc-testimonial-author">{{ .name }}{{ with .role }} — {{ . }}{{ end }}</div>
+                </div>
+              {{- end }}
+            </div>
+          </section>
+        {{- end }}
+
+        {{/* Optional Structured FAQ (also powers FAQPage JSON-LD) */}}
+        {{- with .Params.faq }}
+          <section class="tmc-course-section not-prose" aria-label="{{ if $isFa }}سؤالات متداول{{ else }}FAQ{{ end }}">
+            <h2 class="tmc-course-section__title">{{ if $isFa }}❓ سؤالات متداول{{ else }}❓ Frequently Asked Questions{{ end }}</h2>
+            <div class="tmc-faq-list">
+              {{- range . }}
+                <details class="tmc-faq-item">
+                  <summary>{{ .q }}</summary>
+                  <p>{{ .a }}</p>
+                </details>
+              {{- end }}
+            </div>
+          </section>
+        {{- end }}
+
+        {{/* Cross-Sell / Next-Course Recommendation with 50% Loyalty Discount */}}
+        {{- $baseName := .File.TranslationBaseName -}}
+        {{- $nextLink := relLangURL "course/ai-for-pms/" -}}
+        {{- $nextTitle := cond $isFa "دوره هوش مصنوعی برای مدیران محصول (۱۶ جلسه + آزمایشگاه)" "AI for Product Managers (16 Sessions + Labs)" -}}
+        {{- $nextDesc := cond $isFa "بعد از ثبت‌نام، کد ۵۰٪ تخفیف وفاداری برای دوره‌های بعدی می‌گیرید — این دوره مکمل عملی نوشتن PRD، تحقیق کاربر و اولویت‌بندی با AI است." "Unlock 50% loyalty off future courses — pair your learning with hands-on AI PRDs, discovery, and ICE/RICE labs." -}}
+        {{- $nextPrice := cond $isFa "۹۹۰,۰۰۰ تومان" "990,000 Toman" -}}
+        {{- if eq $baseName "ai-for-pms" -}}
+          {{- $nextLink = relLangURL "boost/" -}}
+          {{- $nextTitle = cond $isFa "شتاب‌دهنده بوست: ساخت MVP با وایب‌کدینگ در ۱۴ روز" "Product Boost: Build Your MVP in 14 Days with AI" -}}
+          {{- $nextDesc = cond $isFa "مکمل ایده‌آل دوره AI: ایده محصولتان را با Cursor، Claude Code و Supabase به اپلیکیشن واقعی برسانید (+ ۳ جلسه منتورشیپ)." "Turn your AI PM workflows into a deployed product with Cursor, Claude Code & Supabase (+ 3 mentorship calls)." -}}
+          {{- $nextPrice = cond $isFa "۱,۲۴۰,۰۰۰ تومان" "1,240,000 Toman" -}}
+        {{- else if eq $baseName "vibe-coding" -}}
+          {{- $nextLink = relLangURL "course/ai-for-pms/" -}}
+          {{- $nextTitle = cond $isFa "دوره هوش مصنوعی برای مدیران محصول" "AI for Product Managers" -}}
+          {{- $nextDesc = cond $isFa "برای اینکه محصولی که می‌سازید واقعاً مشتری‌پسند و مبتنی بر داده باشد، مهارت تحقیق، PRD و اولویت‌بندی با AI را به آن اضافه کنید." "Pair shipping speed with sharper AI discovery, PRD mastery, and outcome-driven prioritization." -}}
+          {{- $nextPrice = cond $isFa "۹۹۰,۰۰۰ تومان" "990,000 Toman" -}}
+        {{- else if eq $baseName "policy-and-growth-in-work" -}}
+          {{- $nextLink = relLangURL "course/survival-guide-for-pm/" -}}
+          {{- $nextTitle = cond $isFa "دوره جامع راهنمای بقای مدیر محصول (۶ هفته)" "PM Survival Guide Course (6 Weeks)" -}}
+          {{- $nextDesc = cond $isFa "مهارت‌های نرم و سیاسی را با چارچوب کامل استراتژی، نقشه راه و اجرای محصول تکمیل کنید (+ تخفیف ۵۰٪ وفاداری)." "Combine organizational influence with end-to-end product strategy, roadmapping, and execution." -}}
+          {{- $nextPrice = cond $isFa "۱,۲۴۰,۰۰۰ تومان" "1,240,000 Toman" -}}
+        {{- end }}
+        <div class="tmc-inline-cta tmc-inline-cta--indigo not-prose">
+          <div class="tmc-inline-cta__body">
+            <span class="tmc-inline-cta__badge">{{ if $isFa }}🎁 مسیر تکمیلی • تخفیف ۵۰٪ وفاداری برای دانشجویان{{ else }}🎁 Next Step • 50% Alumni Loyalty Discount{{ end }}</span>
+            <div class="tmc-inline-cta__title">{{ $nextTitle }}</div>
+            <p class="tmc-inline-cta__desc">{{ $nextDesc }}</p>
+          </div>
+          <div class="tmc-inline-cta__actions">
+            <span class="tmc-inline-cta__price">{{ $nextPrice }}</span>
+            <a href="{{ $nextLink }}" class="tmc-inline-cta__btn">
+              <span>{{ if $isFa }}مشاهده دوره مکمل{{ else }}Explore Next Course{{ end }}</span>
+              <span>{{ if $isFa }}←{{ else }}→{{ end }}</span>
+            </a>
+          </div>
         </div>
 
         {{/* Bottom Call to Action Box (ZarinPal Banner) */}}

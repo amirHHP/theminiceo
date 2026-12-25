@@ -1,5 +1,7 @@
 ---
 title: "Product Management Course: PM Survival Guide"
+titleTag: "Product Management Course (6 Weeks, 22 Videos & Live Q&A)"
+description: "Complete 6-week product management course based on Steven Haines' PM Survival Guide: 22 video lessons, 6 live Q&A sessions, practical exercises, and lifetime access."
 date: 2021-09-17
 coverImage: "ff378077-316b-47a1-a2e9-241ad2ce9c76.jpeg"
 price: "2,480,000 Toman"
@@ -10,6 +12,8 @@ duration: "6 weeks"
 sessions: "22 video lessons"
 support: "6 live Q&A sessions"
 access: "Lifetime access"
+aliases:
+  - /en/product-managment-course/
 ---
 
 <script type="text/JavaScript" src="https://www.aparat.com/embed/kHa0x?data[rnddiv]=55738057344&amp;data[responsive]=yes"></script>

@@ -4,6 +4,7 @@ date: 2019-03-27
 categories:
   - product-skills
 coverImage: active-listening.jpg
+description: "How product managers practice active, authentic listening in customer interviews and stakeholder meetings to uncover hidden needs and tension."
 ---
 ![](images/active-listening.jpg)
 In this article we talk about listening, one of the key skills every product manager needs. Every product manager talks to many people each day, and each of those people has their own requests and concerns. As a product manager you must be able to listen to them actively so you can handle the product’s problems and challenges. If you already see why active listening matters, stay with us.

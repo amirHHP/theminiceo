@@ -3,6 +3,7 @@ title: "What Are OKRs & How Do They Help Your Product Grow?"
 date: 2025-06-22
 categories:
   - product-articles
+description: "How product teams use OKRs (Objectives and Key Results) to align around measurable customer outcomes instead of shipping output checklists."
 ---
 
 In the dynamic world of product development, teams always face the challenge of setting clear, measurable goals and aligning effort to reach them. How can you make sure all team members are moving in one direction and focusing on the most important priorities? One powerful, popular framework for answering this challenge is **OKR**, or **Objectives and Key Results**. But what exactly **is an OKR**, and how can it help your product grow and succeed?

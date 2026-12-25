@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Sprint How to Solve Big Problem Chayon Shaah Book series by Jake by Jake Knapp, Google Ventures. Master core frameworks in Agile & Delivery and outcome-driven execution."
 tags: ["Library", "Agile & Delivery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

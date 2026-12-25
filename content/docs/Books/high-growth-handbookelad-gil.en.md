@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to High Growth Handbook[Elad Gil] by Elad Gil. Master core frameworks in Growth & Marketing, product leadership, and outcome-driven execution."
 tags: ["Library", "Growth & Marketing", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

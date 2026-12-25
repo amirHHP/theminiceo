@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Google's Agents Companion by Google Cloud & DeepMind. Master core frameworks in Engineering & Tech, product leadership, and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

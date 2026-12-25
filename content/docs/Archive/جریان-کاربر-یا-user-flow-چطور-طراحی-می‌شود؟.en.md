@@ -4,6 +4,7 @@ date: 2021-01-17
 categories:
   - product-discovery
 coverImage: Picture1-1.png
+description: "What a user flow is, how it differs from wireframes, and step-by-step practices for designing intuitive, low-friction product journeys."
 ---
 ![](images/Picture1-1.png)
 User flow can be interpreted in many ways. It can be seen as an overview that describes where users can navigate in your product.

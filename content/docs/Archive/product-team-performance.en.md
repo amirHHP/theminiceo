@@ -4,6 +4,7 @@ date: 2019-03-29
 categories:
   - product-skills
 coverImage: team-aligned.jpg
+description: "How to measure product team performance fairly using outcome-driven metrics and learning velocity instead of raw feature counts."
 ---
 ![](images/team-aligned.jpg)
 Although product-team members worry about their metrics for measuring the product and the engineering team’s velocity, the product-manager community has not looked much for metrics to examine the performance of product-team members.

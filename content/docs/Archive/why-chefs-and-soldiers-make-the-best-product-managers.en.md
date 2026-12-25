@@ -4,6 +4,7 @@ date: 2021-06-19
 categories:
   - product-articles
 coverImage: Poster.jpg
+description: "Six rare product management habits inspired by professional kitchens and the military: decisive action with incomplete data and calm under pressure."
 ---
 ![](images/Poster.jpg)
 Five years ago, Wilson Keenan, CEO of Clover Health, got his first job in product management. Before that, he was a cook. Cooking was not Wilson’s only work experience, but for Jim Peterson — the person who hired him — it was a unique one. In fact, Peterson believed in a philosophy when hiring him: chefs and soldiers make the best product managers.

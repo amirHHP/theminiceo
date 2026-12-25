@@ -3,6 +3,7 @@ title: Introduction to The Product Manager’s Survival Guide
 date: 2020-10-29
 categories:
   - product-basics
+description: "Introduction and overview of Steven Haines' The Product Manager's Survival Guide—hard and soft skills for thriving in a new product role."
 ---
 
 Early in my career, someone asked me why I like being a product manager. I had to think for a minute, then I answered: [because every day is different](/en/docs/archive/you-want-manage-new-product/), I grow by creating things from nothing, and I love running a business. Also, I grow when I know what is going on in a company and who is doing what with whom. I love learning from customers and I am amazed by the knowledge and experience of the people who help create great products. When I wrote the first edition of this book, I thought I would offer a timeless perspective to create passion (which I believe matters) for aspiring product managers or people who were new to the job.

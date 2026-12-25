@@ -13,6 +13,8 @@ tags:
   - هدف
   - هدف-گذاری
 aliases: /product-articles/smart_goal
+titleTag: "روش هدف‌گذاری SMART چیست؟ + تعریف ۵ معیار و مثال"
+description: "آموزش کامل مدل هدف‌گذاری SMART (مشخص، قابل اندازه‌گیری، دست‌یافتنی، مرتبط و زمان‌مند) همراه با معنی هر حرف و مثال‌های عملی."
 ---
 
 ![SMART](images/SMART.jpg)

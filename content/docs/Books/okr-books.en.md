@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | TheMiniCEO Editorial Team |
-| **Category** | Analytics & Data |
-| **Page Count** | 135 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 8.0 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ![okr](images/5cc6f8fbad143af6c903ab12_Measure-what-matters.png)
 OKR stands for Objective & Key Results, meaning “objectives and key results.” In the OKR model, there are approaches for defining and tracking goals and evaluating their results, usually on a quarterly (three-month) and annual basis.
 

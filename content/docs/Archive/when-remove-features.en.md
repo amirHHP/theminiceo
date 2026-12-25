@@ -6,6 +6,7 @@ categories:
 tags:
   - feature-selection
   - feature-removal
+description: "How to decide when and how to sunset low-impact product features, reduce product complexity, and communicate removals cleanly to users."
 ---
 
 **Product perfection** is not reached when there is nothing left to add, but when there is no longer a feature left to remove from the product’s capabilities.

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to AI First Healthcare AI Applications in the Business and Clinical by Kerrie Holley & Siupo Becker. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

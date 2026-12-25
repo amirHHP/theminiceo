@@ -5,6 +5,7 @@ categories:
   - product-discovery
   - product-skills
 coverImage: brainstorm.jpg
+description: "How to plan and facilitate productive product brainstorming sessions, from crisp problem framing to structured ideation and prioritization."
 ---
 ![](images/brainstorm.jpg)
 As a product leader you have a lot of ideas in your head. If your team is small, you probably put your ideas straight into the product-development cycle without gathering information from others or asking around. You could instead run a brainstorm and involve the team in the product much more easily.

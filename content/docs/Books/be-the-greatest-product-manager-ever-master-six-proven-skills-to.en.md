@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Be the Greatest Product Manager Ever Master Six Proven Skills to by Lewis C. Lin. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

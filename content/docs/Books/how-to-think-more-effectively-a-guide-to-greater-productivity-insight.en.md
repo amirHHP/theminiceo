@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to How to Think More Effectively A guide to greater productivity, insight by The School of Life. Master core frameworks in UX & Design, product leadership, and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

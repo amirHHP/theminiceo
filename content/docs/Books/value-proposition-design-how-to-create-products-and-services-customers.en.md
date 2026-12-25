@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Value Proposition Design How to Create Products and Services Customers by Alexander Osterwalder & Yves Pigneur. Master core frameworks in Product Discovery and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

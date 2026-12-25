@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Project Management for the Unofficial Project Manager A FranklinCovey by Kory Kogon & Suzette Blakemore & James Wood. Master core frameworks in Leadership and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

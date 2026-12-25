@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Blue Ocean Strategy How to Create Uncontested Market Space and Make by W. Chan Kim & Renée Mauborgne. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -6,6 +6,7 @@ categories:
 tags:
   - market
   - market-analysis
+description: "Step-by-step guide to market analysis for a new product: top-down and bottom-up sizing, target customers, competitive dynamics, and entry barriers."
 ---
 
 Market analysis in a business plan is done to assess your position in a market and to justify investing in it. For a precise view of the market you must look at both quantitative and qualitative aspects, so you can show your expertise in that particular market and how attractive the market is financially.

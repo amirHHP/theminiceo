@@ -3,6 +3,7 @@ title: "A real test: examining ways to monetize a maps product"
 date: 2021-01-24
 categories:
   - product-articles
+description: "Real-world monetization experiments on a mapping product: pricing hypotheses, payment friction, conversion learnings, and business model takeaways."
 ---
 
 You have probably been given a problem when applying for a product-manager role, and you needed to complete a task based on it. The exercise below is an analysis of a real task for Cafe Bazaar.

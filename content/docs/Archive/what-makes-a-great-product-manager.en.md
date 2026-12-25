@@ -7,6 +7,7 @@ tags:
   - communication
   - trust
 coverImage: 1_MOZG38PzkQjT_iQXH6SvKQ.png
+description: "Core traits that distinguish great product managers from average ones, from deep customer empathy to leading teams without formal authority."
 ---
 ![](images/1_MOZG38PzkQjT_iQXH6SvKQ.png)
 >  "If you look at successful startups, few of them built their product by imitating other startups. Where did these startups find their idea? Startup founders usually solve particular, unsolved problems."

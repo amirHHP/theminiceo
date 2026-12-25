@@ -8,6 +8,7 @@ tags:
   - product-building
   - project
 coverImage: WhatsApp-Image-2020-04-03-at-1.20.14-PM.jpeg
+description: "BuilderMind Podcast Episode 1: exploring the real-world gap between project management and product management inside tech organizations."
 ---
 ![](images/WhatsApp-Image-2020-04-03-at-1.20.14-PM.jpeg)
 [The first episode of the Buildermind podcast](https://castbox.fm/episode/%D9%82%D8%B3%D9%85%D8%AA-%D8%A7%D9%88%D9%84%3A-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%DB%8C%D8%A7-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%9F-%DB%8C%DA%A9-%D8%AC%D9%86%DA%AF-%D9%86%D8%A7%D8%AA%D9%85%D8%A7%D9%85-id2733555-id247085390) is out.

@@ -4,6 +4,7 @@ date: 2020-05-22
 categories:
   - product-skills
 coverImage: Strategic-Planning-Process-TheMiniCEO.png
+description: "A clear strategic planning process for entrepreneurs and product leaders, connecting current diagnosis to annual priorities and disciplined execution."
 ---
 ![](images/Strategic-Planning-Process-TheMiniCEO.png)
 Trying to start a new business or an innovative approach can be exhausting. First you need to know where you want to be, then you need to plan how to get there. All of this while you have never done these things before, which can feel daunting and frustrating. This process can give your strategic planning a direction, help you stay less discouraged, and help you feel that things are under control.

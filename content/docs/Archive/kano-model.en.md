@@ -6,6 +6,7 @@ categories:
 tags:
   - building-product
   - kano-model
+description: "Complete guide to the Kano Model for feature prioritization: must-be, performance, and attractive needs, functional/dysfunctional surveys, and analysis."
 ---
 
 What is the Kano model and how does it help you? **Does your feature backlog look endless**, full of requirements from your team, internal stakeholders, customers, prospects, and anyone else with an opinion about the product (yes, even you)?

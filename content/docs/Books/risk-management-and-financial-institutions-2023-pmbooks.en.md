@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Risk Management and Financial Institutions (2023) by John C. Hull. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

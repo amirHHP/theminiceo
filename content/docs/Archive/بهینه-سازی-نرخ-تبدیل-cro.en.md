@@ -3,6 +3,7 @@ title: Conversion rate optimization (CRO)
 date: 2021-01-26
 categories:
   - product-articles
+description: "Comprehensive guide to Conversion Rate Optimization (CRO): funnel diagnostics, A/B testing, reducing friction, and lifting website conversions."
 ---
 
 Conversion rate optimization is ultimately making a sale, but it can be any step along the path, such as opening an account, signing up for a service or newsletter, choosing email, and so on. The more successfully customers complete these actions, the more revenue there will be for your company. A million visitors but zero customers means the company is not profitable (and its shareholders are dissatisfied). An optimized conversion process not only increases revenue; it can also keep your business going by using resources efficiently, by getting the most from the users you already have. Using valuable insights about them is what turns visitors into buyers.

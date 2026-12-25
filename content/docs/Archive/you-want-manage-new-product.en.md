@@ -3,6 +3,7 @@ title: So you want to manage a product?!
 date: 2023-07-10
 categories:
   - product-skills
+description: "Essential checklist and advice for product managers taking ownership of launching and validating a brand-new product from scratch."
 ---
 
 Am I the only eager product manager, or are there many eager managers out there? People who are not product managers — consultants, MBA experts, engineers — want to be product managers. If it is true that “everyone” wants to become a product manager, I will not be surprised. This is one of those roles that does not require having many hard skills. To be a product manager, you do not need to know how to create data models. You do not need to know how to code. You do not need to be able to design a website. All of these can help, but they are not required. Unlike being an engineer or a designer, you can wake up one morning as a product manager.

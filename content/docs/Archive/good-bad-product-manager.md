@@ -7,6 +7,7 @@ coverImage: good-bad-pm.jpg
 url:
 aliases:
   - /product-basics/good-bad-product-manager
+description: "تفاوت مدیر محصول خوب و مدیر محصول بد از نگاه بن هوروویتس؛ ویژگی‌های رفتاری، سبک تصمیم‌گیری و مسئولیت‌پذیری در قبال نتیجه."
 ---
 ![](images/good-bad-pm.jpg)
   

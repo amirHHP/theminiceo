@@ -1,7 +1,7 @@
 ---
-title: "Continuous Discovery Habits Discover Products that Create Customer"
+title: "Continuous Discovery Habits – Teresa Torres"
 date: 2026-09-15
-description: "A comprehensive guide to Continuous Discovery Habits Discover Products that Create Customer by Teresa Torres. Master core frameworks in Product Discovery, product leadership, and outcome-driven execution."
+description: "Summary of Continuous Discovery Habits by Teresa Torres. Master Opportunity Solution Trees, weekly customer interviews, Product Trios, and assumption testing."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
 ---
@@ -19,34 +19,32 @@ categories: ["Books"]
 
 ### 📖 About the Book & Core Premise
 
-**Continuous Discovery Habits Discover Products that Create Customer** by **Teresa Torres** presents a systematic, evidence-driven approach to qualitative user research, problem exploration, and continuous customer discovery. Emphasizing that building the wrong product is the greatest risk in technology, the book provides repeatable techniques for conducting un-biased user interviews, extracting genuine unmet needs, and rapidly invalidating flawed hypotheses before committing engineering resources.
+In *Continuous Discovery Habits*, product discovery coach **Teresa Torres** replaces infrequent, project-based user research with a lightweight weekly cadence embedded directly into the product team's workflow.
 
-Throughout this work, Teresa Torres synthesizes proven methodologies and field-tested frameworks to help product practitioners solve critical challenges in product discovery. Rather than focusing on superficial tactics, the text dives deep into the underlying mechanics of customer value, team dynamics, and strategic clarity.
-
-Whether you are establishing new product practices or scaling established systems, this comprehensive guide serves as an indispensable manual for making principled, data-informed product decisions.
+By organizing discovery around **Product Trios** (product manager, designer, and tech lead) and visual **Opportunity Solution Trees (OSTs)**, teams stay anchored to a clear business outcome while testing assumptions quickly before committing engineering sprints.
 
 ---
 
 ### 🔑 Key Takeaways & Core Frameworks
 
-* **Story-Based Customer Interviewing:** Focusing discovery conversations on specific past behaviors rather than speculative future promises to extract unfiltered truth.
-* **Opportunity Solution Tree Mapping:** Structuring business outcomes, customer unmet needs, and candidate feature solutions into transparent visual hierarchies.
-* **Rapid Assumption Deconstruction:** Dissecting large product concepts into testable desirability, usability, feasibility, and viability assumptions.
-* **Continuous Discovery Cadence:** Establishing weekly interview rhythms involving the product trio to maintain continuous proximity to market realities.
+* **The Product Trio:** Empower the PM, designer, and engineering lead to interview customers and co-create solutions together rather than throwing specs over departmental walls.
+* **Weekly Story-Based Interviews:** Speak with customers every week about specific past behaviors—not hypothetical future wishes—to uncover genuine unmet needs and pain points.
+* **Opportunity Solution Trees (OST):** Map a target outcome to customer opportunities, then compare multiple solutions and experiments side by side to avoid falling in love with the first idea.
+* **Assumption Testing over Full Builds:** Decompose competing ideas into desirability, usability, feasibility, and viability assumptions and test the leap-of-faith risks in days instead of months.
 
 ---
 
 ### 💡 Why This Book Matters in 2026
 
-In 2026, when anyone can prototype an application in hours with automated tooling, discovering genuine, unmet human problems is the defining competitive advantage. This work provides the ultimate discovery compass.
+AI prototyping tools have dramatically lowered the cost of building software, making it dangerously easy to ship polished features nobody wants. Continuous discovery protects teams from building faster in the wrong direction.
 
 ---
 
 ### 🎯 Who Should Read This Book?
 
-* **Product Managers & Researchers:** To eliminate confirmation bias and uncover deep, non-obvious customer needs.
-* **Product Trios (PM, Design, Tech Lead):** To conduct collaborative customer discovery and align on shared evidence.
-* **Startup Founders:** To validate value propositions before investing capital into development.
+* **Product Trios (PM, Designer, Tech Lead):** To build a sustainable weekly discovery rhythm.
+* **UX Researchers & Product Leaders:** To scale customer contact across multiple squads without creating bottlenecks.
+* **Founders & Growth Teams:** To tie discovery interviews directly to retention, activation, and revenue outcomes.
 
 ---
 

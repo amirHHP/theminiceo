@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Amp It Up Leading for Hypergrowth by Raising Expectations, Increasing by Frank Slootman. Master core frameworks in Engineering & Tech, product leadership, and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

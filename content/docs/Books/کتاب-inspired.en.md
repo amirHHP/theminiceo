@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Marty Cagan |
-| **Category** | Product Strategy |
-| **Page Count** | 368 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 1.9 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ![](./images/inspired-book-cover.png)
 **Title: How do you build technology products that customers love?**
 

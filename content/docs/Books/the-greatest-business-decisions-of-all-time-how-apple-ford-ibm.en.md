@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The Greatest Business Decisions of All Time How Apple, Ford, IBM by Verne Harnish & Fortune Editors. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

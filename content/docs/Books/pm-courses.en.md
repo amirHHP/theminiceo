@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | TheMiniCEO Editorial Team |
-| **Category** | Leadership |
-| **Page Count** | 84 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 3.0 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 Did you know there are 321 product-related job openings on Jobinja?

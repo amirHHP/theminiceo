@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Small Data The Tiny Clues That Uncover Huge Trends Martin Lindstrom by Martin Lindstrom. Master core frameworks in Analytics & Data, product leadership, and outcome-driven execution."
 tags: ["Library", "Analytics & Data", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

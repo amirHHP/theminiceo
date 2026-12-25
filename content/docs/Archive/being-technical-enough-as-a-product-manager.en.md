@@ -4,6 +4,7 @@ date: 2020-05-16
 categories:
   - product-skills
 coverImage: technical-as-a-product-manager-TheMiniCEO.jpg
+description: "How technical does a product manager need to be? Learn how to build the right engineering fluency without becoming a full-time developer."
 ---
 ![](images/technical-as-a-product-manager-TheMiniCEO.jpg)
 > “If you’re not technical, why did you apply for a product management job?”

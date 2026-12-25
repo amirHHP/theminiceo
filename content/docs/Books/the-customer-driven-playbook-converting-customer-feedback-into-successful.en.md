@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The Customer Driven Playbook Converting Customer Feedback Into Successful by Travis Lowdermilk & Jessica Rich. Master core frameworks in Product Discovery and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

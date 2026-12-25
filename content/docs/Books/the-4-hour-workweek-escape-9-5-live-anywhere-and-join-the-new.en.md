@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to The 4 Hour Workweek Escape 9 5, Live Anywhere, and Join the New by Timothy Ferriss. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

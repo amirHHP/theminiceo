@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Agile Product Management with Scrum[Roman Pichler] by Roman Pichler. Master core frameworks in Agile & Delivery, product leadership, and outcome-driven execution."
 tags: ["Library", "Agile & Delivery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

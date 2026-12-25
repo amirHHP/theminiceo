@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Debugging Teams Better Productivity through Collaboration by Brian by Brian W. Fitzpatrick & Ben Collins-Sussman. Master core frameworks in Leadership and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

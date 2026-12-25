@@ -4,6 +4,7 @@ date: 2021-03-06
 categories:
   - product-articles
 coverImage: responsibilities-of-product-owner-1.png
+description: "Clear comparison of Product Owner vs. Product Manager responsibilities, Scrum scope, strategic horizons, and how the two roles collaborate."
 ---
 ![](images/responsibilities-of-product-owner-1.png)
 In the [Scrum](https://www.scrum.org/) framework there are three distinct roles: product owner, Scrum Master, and the technical team. In this piece we look at the definition of product owner, their role in developing a software product, and a product owner’s job description.

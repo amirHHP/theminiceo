@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to The Secrets of Consulting A Guide to Giving and Getting Advice Successfully by Weinberg, Gerald. Master core frameworks in UX & Design, product leadership, and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

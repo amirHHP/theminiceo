@@ -4,6 +4,7 @@ date: 2019-01-31
 categories:
   - product-strategy
 coverImage: todo.jpg
+description: "Why a product strategy is not a to-do list: distinguishing operational task checklists from focused strategic choices and explicit trade-offs."
 ---
 ![](images/todo.jpg)
 Steve Blank says: One day I was having breakfast in Singapore with two of my former students who were launching a very exciting startup. They were deeply engaged in discovering their customers, and from among the thousands of customers they had talked to they were looking for answers for their strategy:

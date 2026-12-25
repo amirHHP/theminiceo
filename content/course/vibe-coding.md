@@ -1,5 +1,7 @@
 ---
 title: "دوره وایب‌کدینگ: ساخت محصول و MVP با هوش مصنوعی"
+titleTag: "دوره جامع وایب‌کدینگ | ساخت MVP در ۳ هفته با Claude و Cursor"
+description: "دوره جامع وایب‌کدینگ و ساخت MVP آنلاین با Claude Code، Cursor، Lovable، Supabase و زرین‌پال همراه با ۳ جلسه منتورشیپ اختصاصی ۱-به-۱."
 date: 2026-11-02
 coverImage: "vibe-coding-cover.jpg"
 price: "۲,۴۸۰,۰۰۰ تومان"
@@ -12,10 +14,14 @@ support: "۳ جلسه منتورشیپ ۱-به-۱"
 access: "دسترسی مادام‌العمر + کانال اختصاصی"
 images:
   - "/images/vibe-coding-cover.jpg"
-description: "دوره جامع وایب‌کدینگ و ساخت MVP در ۳ هفته با Claude Code، Cursor، Lovable و Supabase با ۳ جلسه منتورشیپ اختصاصی ۱-به-۱"
 aliases:
   - /course/boost/
   - /vibe-coding/
+faq:
+  - q: "وایب‌کدینگ (Vibe Coding) چیست و آیا نیاز به کدنویسی دارد؟"
+    a: "وایب‌کدینگ یعنی هدایت ابزارهای هوش مصنوعی مانند Cursor و Claude Code با تفکر محصولی و پرامپت دقیق برای ساخت وب‌اپلیکیشن واقعی؛ پیش‌نیاز برنامه‌نویسی سنتی ندارد."
+  - q: "در پایان دوره دقیقاً چه خروجی می‌سازم؟"
+    a: "سه پروژه واقعی شامل لندینگ‌پیج جذب لید، وب‌اپلیکیشن متصل به دیتابیس Supabase و ابزار هوش مصنوعی متصل به درگاه پرداخت زرین‌پال."
 ---
 
 <div class="tmc-boost-callout" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(59, 130, 246, 0.08) 100%); border: 1.5px solid rgba(16, 185, 129, 0.4); border-radius: 1rem; padding: 1.25rem 1.5rem; margin-bottom: 2rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">

@@ -4,6 +4,7 @@ date: 2021-09-19
 categories:
   - product-articles
 coverImage: mainPic.jpg
+description: "Practical techniques for negotiating with, aligning, and managing skeptical or difficult stakeholders while preserving strong working relationships."
 ---
 ![](images/mainPic.jpg)
 Have you ever stopped your project because one of the main [stakeholders](/en/docs/archive/top-tips-negotiating-stakeholders/) said “no” to you? Have you ever dealt with project stakeholders who are nowhere to be found at critical moments? I think all of us have, at some point in our careers, faced difficult stakeholders.

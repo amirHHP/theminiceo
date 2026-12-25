@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Competing Against Luck The Story of Innovation and Customer Choice by Clayton M. Christensen. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Platform Revolution How Networked Markets Are Transforming the Economy by Geoffrey Parker et al.. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

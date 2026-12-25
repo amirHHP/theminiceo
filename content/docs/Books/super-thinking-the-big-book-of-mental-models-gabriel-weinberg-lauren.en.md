@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Super Thinking The Big Book of Mental Models Gabriel Weinberg Lauren by Gabriel Weinberg & Lauren McCann. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

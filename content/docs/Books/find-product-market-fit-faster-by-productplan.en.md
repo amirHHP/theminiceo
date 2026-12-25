@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Find Product Market Fit Faster by ProductPlan by Jim Semick. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

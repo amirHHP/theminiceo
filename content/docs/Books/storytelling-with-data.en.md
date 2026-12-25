@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Cole Nussbaumer Knaflic |
-| **Category** | Analytics & Data |
-| **Page Count** | 288 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 10.8 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ![](images/storytelling-with-data.jpg)
 Presenting data, figures, and numbers, and putting together presentation files, has always been hard and time-consuming. We usually use a handful of charts at random, without being sure that the chart actually carries the meaning we want to the audience. *Storytelling with Data* helps you know your audience and, in line with that audience and your goal, prepare the best display and story for your data.
 

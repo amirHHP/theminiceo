@@ -3,6 +3,7 @@ title: "What Is OKR & How Does It Help Your Product Grow?"
 date: 2021-04-22
 categories:
   - product-articles
+description: "Complete guide to OKRs (Objectives and Key Results): how they differ from KPIs, scoring rules, common mistakes, and real-world product examples."
 ---
 
 In the dynamic world of product development, teams constantly face the challenge of setting clear, measurable goals and aligning efforts to achieve them. How can you be sure that all team members are moving in one direction and focusing on the most important priorities? One of the powerful and popular frameworks for answering this challenge is **OKR**, or **Objectives and Key Results**. But what exactly **is OKR**, and how can it help your product grow and succeed?

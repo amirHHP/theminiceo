@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Dan Olsen |
-| **Category** | Product Strategy |
-| **Page Count** | 336 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 5.5 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 <style>
 .mermaid { direction: ltr; }
 </style>

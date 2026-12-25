@@ -4,6 +4,7 @@ date: 2021-09-26
 categories:
   - teamwork
 coverImage: co-founder.jpg
+description: "What a co-founder is, how the role differs from a solo founder, key traits to evaluate before partnering, and how to validate early without equity loss."
 ---
 ![](images/co-founder.jpg)
 One of the most essential needs of a startup is a co-founder. They are your partner in launching the business and are usually also a shareholder in the company.

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Exponential Organizations Why New Organizations Are Ten Times Better by Salim Ismail & Singularity University. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

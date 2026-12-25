@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Make Time How to Focus on What Matters Every Day by John Zeratsky by John Zeratsky & Jake Knapp. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

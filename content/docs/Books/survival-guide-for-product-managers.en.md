@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Steven Haines |
-| **Category** | Leadership |
-| **Page Count** | 128 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 4.5 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ![](images/1599932837.png)
 In *The Product Manager’s Survival Guide* you learn how to manage products in ambiguous organizations.
 

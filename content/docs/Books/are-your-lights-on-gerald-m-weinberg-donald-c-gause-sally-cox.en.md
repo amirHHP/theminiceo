@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Are Your Lights On Gerald M Weinberg, Donald C Gause, Sally Cox by Weinberg, Gerald M & Gause, Donald C. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

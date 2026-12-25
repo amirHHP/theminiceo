@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to The Coaching Habit Say Less, Ask More Change the Way You Lead Forever by Michael Bungay Stanier. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

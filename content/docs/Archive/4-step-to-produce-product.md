@@ -1,5 +1,7 @@
 ---
 title: ساخت محصول از صفر تا ۱۰۰ تنها در ۴ مرحله
+titleTag: "مراحل ساخت محصول از صفر تا ۱۰۰ (۴ گام عملی)"
+description: "راهنمای ۴ مرحله‌ای ساخت محصول جدید از صفر تا رشد: تعیین ارزش انسانی، رسیدن به تناسب محصول-بازار (PMF) با MVP، اصلاح و رشد پایدار."
 date: 2019-02-16
 categories:
   - product-discovery
@@ -86,3 +88,5 @@ aliases:
 [نوشته جولی زو معاون رئیس طراح محصول در فیس بوک](https://medium.com/the-year-of-the-looking-glass/the-4-stages-of-0-1-products-cdb8236dbf66)  
 
 برای مطالعه دیگر مطالب در زمینه شناخت محصول [اینجا](/categories/product-discovery/) کلیک کنید.
+
+{{< course-cta badge="از ایده تا MVP واقعی" title="می‌خواهید این ۴ مرحله را در عمل اجرا کنید؟" desc="اگر ایده دارید و می‌خواهید در ۱۴ روز اولین MVP را با هوش مصنوعی بسازید، به کمپین بوست سر بزنید؛ یا برای یادگیری کامل نقش مدیر محصول، دوره جامع ۶ هفته‌ای را ببینید." price="۱,۲۴۰,۰۰۰ تومان" btn="شتاب‌دهنده بوست (ساخت MVP)" link="/boost/" secondary_text="دوره جامع مدیریت محصول ←" secondary_link="/course/survival-guide-for-pm/" tone="emerald" >}}

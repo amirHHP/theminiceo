@@ -4,6 +4,7 @@ date: 2019-04-12
 categories:
   - product-strategy
 coverImage: projectaccounting.jpg
+description: "How to select, track, and act on meaningful product metrics tied to user engagement, retention, and strategic roadmap decisions."
 ---
 ![](images/projectaccounting.jpg)
 If you are a product manager you already know the importance of being data-driven in your work. Being data-driven has been the foundation of every successful product in the world, and product metrics are an important part of that.

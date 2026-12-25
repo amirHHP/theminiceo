@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The Innovators Dilemma When New Technologies Cause Great Firms to by Clayton M. Christensen. Master core frameworks in Product Strategy and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

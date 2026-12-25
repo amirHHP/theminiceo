@@ -4,6 +4,7 @@ date: 2019-04-25
 categories:
   - product-skills
 coverImage: interview.jpg
+description: "Real sample product manager interview questions spanning product design, strategy, metrics, prioritization, and behavioral leadership scenarios."
 ---
 ![](images/interview.jpg)
 The goal of any job interview is to find out whether the interviewee is a good fit for the role. Of course there is a general, initial process for entering any role, covering skills, experience, and personality. But in every specialized job there are particular questions whose answers show, to a large degree, how suitable that person is for the role and for your team. In this piece we look at the questions you should ask when choosing someone in a product-manager interview.

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Design Is the Problem The Future of Design Must be Sustainable by by Nathan Shedroff. Master core frameworks in Engineering & Tech, product leadership, and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

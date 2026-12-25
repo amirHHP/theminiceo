@@ -7,6 +7,8 @@ coverImage: 0d.jpg
 url:
 aliases:
   - /product-basics/be-product-owner-po
+titleTag: "چگونه مالک محصول (Product Owner) حرفه‌ای شویم؟"
+description: "مسیر گام‌به‌گام تبدیل شدن به یک مالک محصول موفق: مهارت‌های اسکرام، مدیریت بک‌لاگ، همکاری با تیم فنی و اولویت‌بندی ارزش."
 ---
 ![](images/0d.jpg)
 ## شناسایی انگیزه‌های درونی برای مالک محصول شدن

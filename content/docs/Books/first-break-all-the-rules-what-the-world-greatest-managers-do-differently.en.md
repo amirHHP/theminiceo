@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to First, Break All The Rules What The World Greatest Managers Do Differently by Marcus Buckingham & Curt Coffman. Master core frameworks in Leadership and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

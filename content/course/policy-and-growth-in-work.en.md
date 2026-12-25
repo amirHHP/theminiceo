@@ -10,6 +10,7 @@ duration: "3 weeks"
 sessions: "12 video lessons"
 support: "3 private online sessions"
 access: "Lifetime access"
+description: "Practical 3-week course on navigating workplace politics, managing executive stakeholders, leading without formal authority, and advancing your career."
 ---
 
 ### About the politics and growth at work course

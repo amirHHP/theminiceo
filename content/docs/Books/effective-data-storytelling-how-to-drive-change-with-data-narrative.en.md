@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Effective Data Storytelling How to Drive Change with Data, Narrative by Brent Dykes. Master core frameworks in Analytics & Data, product leadership, and outcome-driven execution."
 tags: ["Library", "Analytics & Data", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to PMI Agile Book (Project Management Institute 2017) by Project Management Institute. Master core frameworks in Agile & Delivery, product leadership, and outcome-driven execution."
 tags: ["Library", "Agile & Delivery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

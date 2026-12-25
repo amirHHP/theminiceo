@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Icon Design Guide uipin v3.6 by UIpin Design Team. Master core frameworks in UX & Design, product leadership, and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to get together how to build a community with your people kindle edition by Bailey Richardson & Kevin Huynh & Kai Elmer Sotto. Master core frameworks in UX & Design and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

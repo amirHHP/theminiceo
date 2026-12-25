@@ -3,6 +3,7 @@ title: Negotiating with stakeholders
 date: 2020-05-01
 categories:
   - product-skills
+description: "Practical negotiation tips for product managers dealing with stakeholders: grounding debates in evidence, building empathy, and winning alignment."
 ---
 
 There are many interpretations of a “product manager’s” skills: “foresight,” “leadership,” “decision-making,” and much more. But what about negotiating? For example, negotiating with stakeholders. Can a product manager also be a good “negotiator”?

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Fusion Strategy how real time data and AI will power the future by Venkat Venkatraman. Master core frameworks in Engineering & Tech, product leadership, and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

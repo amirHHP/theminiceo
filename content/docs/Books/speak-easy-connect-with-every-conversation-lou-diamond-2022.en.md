@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Speak Easy Connect with Every Conversation Lou Diamond 2022 by Lou Diamond. Master core frameworks in Product Strategy, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Strategy", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

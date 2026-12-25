@@ -4,6 +4,7 @@ date: 2019-01-29
 categories:
   - product-strategy
 coverImage: positioning.jpg
+description: "What product positioning means and how to sharpen it, illustrated with a practical Basecamp case study and lessons on standing out clearly."
 ---
 ![](images/positioning.jpg)
   

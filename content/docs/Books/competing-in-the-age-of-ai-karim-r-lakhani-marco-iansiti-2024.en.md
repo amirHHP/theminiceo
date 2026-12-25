@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Competing in the Age of AI Karim R Lakhani Marco Iansiti 2024 by Karim R. Lakhani & Marco Iansiti. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Giff Constable |
-| **Category** | Product Discovery |
-| **Page Count** | 71 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 1.3 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 ![](images/1690818488.png)

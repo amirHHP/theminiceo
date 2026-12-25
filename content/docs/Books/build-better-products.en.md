@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Laura Klein & Kate Rutter |
-| **Category** | UX & Design |
-| **Page Count** | 480 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 15.3 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 ![](images/61haR7LtOhL._AC_UF8941000_QL80_.jpg)

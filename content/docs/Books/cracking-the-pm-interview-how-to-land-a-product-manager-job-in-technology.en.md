@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Cracking the PM Interview How to Land a Product Manager Job in Technology by Gayle McDowell & Jackie Bavaro. Master core frameworks in Product Discovery and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

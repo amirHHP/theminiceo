@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Product Led Growth How to Build a Product That Sells Itself by Wes by Wes Bush. Master core frameworks in UX & Design, product leadership, and outcome-driven execution."
 tags: ["Library", "UX & Design", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

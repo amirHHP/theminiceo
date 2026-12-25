@@ -4,6 +4,7 @@ date: 2021-03-06
 categories:
   - product-articles
 coverImage: ۶.jpg
+description: "Explore 15 essential product management KPIs and metrics—including retention, churn, LTV, CAC, and activation—to drive data-informed decisions."
 ---
 ![](images/۶.jpg)
 Every software product you use is built on data; that is the assumption we start with in this article. Services such as Uber, Spotify, Amazon, Facebook, Netflix, and even the AltexSoft website this article was translated from are all data-driven. To capture the highest possible value for your product or company, you need to invest time in customer return rates and loyalty. Business leaders like to start their week by looking at measurable data so they can see changes in revenue and customer behavior.

@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Jobs to Be Done A Roadmap for Customer Centered Innovation by Stephen by Stephen Wunker, Jessica Wattman & David Farber. Master core frameworks in Product Discovery and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

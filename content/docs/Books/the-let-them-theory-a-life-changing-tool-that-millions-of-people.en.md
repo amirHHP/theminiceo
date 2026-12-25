@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to The Let Them Theory • A Life Changing Tool That Millions of People by Mel Robbins. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

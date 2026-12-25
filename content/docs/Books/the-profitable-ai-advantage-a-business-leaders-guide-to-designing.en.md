@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to The Profitable AI Advantage A business leader’s guide to designing by DeepThought AI Strategy Team. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

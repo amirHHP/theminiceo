@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Marty Cagan (SVPG) |
-| **Category** | Leadership |
-| **Page Count** | 36 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 1.1 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 ![](images/1590308269.png)

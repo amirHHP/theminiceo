@@ -3,6 +3,7 @@ title: Working backward
 date: 2019-02-19
 categories:
   - product-basics
+description: "Learn how working backwards from the desired customer outcome helps product teams reach real value faster with minimal technology."
 ---
 
 At Amazon, the services we use are not meant only for the website and software; they also shape organizational structures.

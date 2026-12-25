@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Alistair Croll & Benjamin Yoskovitz |
-| **Category** | Analytics & Data |
-| **Page Count** | 440 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 6.9 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 ![](images/71qklvirzml.webp)

@@ -9,6 +9,7 @@ tags:
   - product-backlog-management
   - product-management
   - product-management-skill
+description: "Eight practical patterns to organize, groom, and prioritize your product backlog so engineering stays focused on the highest-value work."
 ---
 
 One of the main challenges for every product manager is how to manage and arrange product backlogs. Backlog management can have a large effect on how product goals move forward, especially if that management and prioritization is done effectively. In this article we look at different methods for managing backlogs.

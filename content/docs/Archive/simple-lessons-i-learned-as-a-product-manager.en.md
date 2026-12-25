@@ -3,6 +3,7 @@ title: Simple lessons I learned as a product manager
 date: 2020-03-22
 categories:
   - product-skills
+description: "Practical, honest lessons learned on the job as a product manager—from stakeholder alignment to making calm decisions under uncertainty."
 ---
 
 I recently gave a talk at Product School about soft skills — the mix of interpersonal, social, and related abilities. I talked about the simple lessons I have learned over the past ten years. In hindsight, all of these experiences were things everyone already knew. But when I started, capable project managers carried themselves with such cleverness and showmanship that the path they had taken felt long and complicated. Since then I have learned that this work is less about deep technical knowledge, domain expertise, and frameworks, and more about relationships, finding the right balance, and clarity of purpose.  

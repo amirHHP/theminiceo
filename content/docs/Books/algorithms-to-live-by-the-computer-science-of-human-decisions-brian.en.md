@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Algorithms to Live By The Computer Science of Human Decisions Brian by Brian Christian & Tom Griffiths. Master core frameworks in Engineering & Tech and outcome-driven execution."
 tags: ["Library", "Engineering & Tech", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

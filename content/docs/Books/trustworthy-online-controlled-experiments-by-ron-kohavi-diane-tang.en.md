@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "Comprehensive guide to Trustworthy Online Controlled Experiments by Ron Kohavi Diane Tang by Ron Kohavi, Diane Tang, Ya Xu. Master core frameworks in Product Discovery and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

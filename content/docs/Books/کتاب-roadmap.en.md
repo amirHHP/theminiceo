@@ -17,17 +17,6 @@ categories: ["Books"]
 
 ---
 
-| Book Specification | Details |
-| :--- | :--- |
-| **Author** | Brian McAllister |
-| **Category** | Leadership |
-| **Page Count** | 240 pages |
-| **Format & Quality** | PDF • Standard Digital Edition |
-| **File Size** | 12.0 MB |
-| **Target Audience** | Specialized • Product Managers & Innovators |
-
----
-
 ### 📖 About the Book & Core Premise
 
 ![](images/s-l1200.jpg)

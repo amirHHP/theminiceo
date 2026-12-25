@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to The Diary of a CEO The 33 Laws of Business and Life Steven Bartlett by Steven Bartlett. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

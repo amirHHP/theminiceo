@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Atomic Habits (Clear, James 2018) by James Clear. Master core frameworks in Leadership, product leadership, and outcome-driven execution."
 tags: ["Library", "Leadership", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |

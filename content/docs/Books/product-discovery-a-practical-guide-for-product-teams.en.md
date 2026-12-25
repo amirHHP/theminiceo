@@ -4,6 +4,7 @@ date: 2026-09-15
 description: "A comprehensive guide to Product Discovery A Practical Guide for Product Teams by Jude Hadidi. Master core frameworks in Product Discovery, product leadership, and outcome-driven execution."
 tags: ["Library", "Product Discovery", "Product Management"]
 categories: ["Books"]
+noindex: true
 ---
 
 | Book Specification | Details |
