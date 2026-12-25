@@ -1021,34 +1021,56 @@
 
       container.textContent = "";
       if (media.videoUrl) {
-        var videoEl = el("video", {
-          className: "cp-video-player",
-          controls: true,
-          controlsList: "nodownload",
-          disablePictureInPicture: true,
-          playsInline: true,
-          preload: "metadata",
-          src: media.videoUrl,
-        });
-        videoEl.addEventListener("contextmenu", function (e) {
-          e.preventDefault();
-        });
-        var fallbackEl = el("div", {
-          className: "cp-video-placeholder",
-          style: "display:none;",
-          text: t.videoUnavailable,
-        });
-        videoEl.addEventListener("error", function () {
-          videoEl.style.display = "none";
-          fallbackEl.style.display = "block";
-        });
-        container.appendChild(videoEl);
-        container.appendChild(fallbackEl);
-        container.appendChild(
-          el("div", { className: "cp-video-footer" }, [
-            el("span", { text: media.storage === "r2" ? "Cloudflare R2" : "ArvanCloud High-Speed Stream" }),
-          ])
-        );
+        if (media.storage === "youtube") {
+          var iframeWrap = el("div", {
+            style: "position:relative;width:100%;aspect-ratio:16/9;background:#0f172a;border-radius:0.75rem;overflow:hidden;",
+          });
+          var iframeEl = el("iframe", {
+            src: media.videoUrl,
+            title: "Course Video",
+            allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",
+            allowfullscreen: "true",
+            loading: "lazy",
+            referrerpolicy: "strict-origin-when-cross-origin",
+            style: "position:absolute;inset:0;width:100%;height:100%;border:0;",
+          });
+          iframeWrap.appendChild(iframeEl);
+          container.appendChild(iframeWrap);
+          container.appendChild(
+            el("div", { className: "cp-video-footer" }, [
+              el("span", { text: "YouTube HD Stream" }),
+            ])
+          );
+        } else {
+          var videoEl = el("video", {
+            className: "cp-video-player",
+            controls: true,
+            controlsList: "nodownload",
+            disablePictureInPicture: true,
+            playsInline: true,
+            preload: "metadata",
+            src: media.videoUrl,
+          });
+          videoEl.addEventListener("contextmenu", function (e) {
+            e.preventDefault();
+          });
+          var fallbackEl = el("div", {
+            className: "cp-video-placeholder",
+            style: "display:none;",
+            text: t.videoUnavailable,
+          });
+          videoEl.addEventListener("error", function () {
+            videoEl.style.display = "none";
+            fallbackEl.style.display = "block";
+          });
+          container.appendChild(videoEl);
+          container.appendChild(fallbackEl);
+          container.appendChild(
+            el("div", { className: "cp-video-footer" }, [
+              el("span", { text: media.storage === "r2" ? "Cloudflare R2" : "ArvanCloud High-Speed Stream" }),
+            ])
+          );
+        }
       } else {
         container.appendChild(el("div", { className: "cp-video-placeholder", text: t.videoUnavailable }));
       }

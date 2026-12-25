@@ -342,7 +342,9 @@ function mergeLessonOverride(base: CourseLesson, override?: LessonOverrideRow): 
   if (override.is_published === 0) return null;
 
   const storage: StorageBackend =
-    override.storage === "r2" || override.storage === "arvan" ? override.storage : base.storage;
+    override.storage === "r2" || override.storage === "arvan" || override.storage === "youtube"
+      ? override.storage
+      : base.storage;
 
   const attachments = override.attachments_json
     ? parseJsonSafe<CourseAttachment[]>(override.attachments_json, base.attachments)
@@ -519,6 +521,13 @@ async function resolveStorageUrl(params: {
   const cleanKey = params.key.trim().replace(/^\/+/, "");
   if (!cleanKey) {
     return { url: null, reason: "NO_KEY" };
+  }
+
+  if (params.storage === "youtube") {
+    if (!/^[a-zA-Z0-9_-]{6,20}$/.test(cleanKey)) {
+      return { url: null, reason: "INVALID_YOUTUBE_ID" };
+    }
+    return { url: `https://www.youtube-nocookie.com/embed/${cleanKey}?rel=0` };
   }
 
   if (params.storage === "r2") {
@@ -1076,7 +1085,9 @@ export async function handleCourseRoutes(
         return json({ ok: false, error: "LESSON_NOT_FOUND" }, 404, cors);
       }
       const storage =
-        body.storage === "arvan" || body.storage === "r2" ? body.storage : null;
+        body.storage === "arvan" || body.storage === "r2" || body.storage === "youtube"
+          ? body.storage
+          : null;
       const videoKey = typeof body.videoKey === "string" ? body.videoKey.trim() : null;
       const textFa = typeof body.textFa === "string" ? body.textFa : null;
       const textEn = typeof body.textEn === "string" ? body.textEn : null;
@@ -1390,7 +1401,7 @@ export async function handleCourseRoutes(
     }
 
     let downloadVideoUrl: string | null = null;
-    if (lesson.videoKey && videoUrl) {
+    if (lesson.videoKey && videoUrl && lesson.storage !== "youtube") {
       const resolvedDl = await resolveStorageUrl({
         env,
         storage: lesson.storage,

@@ -1,0 +1,121 @@
+{{ define "main" }}
+  {{- $lang := .Page.Language.Lang | default "fa" -}}
+  {{- $isEn := eq $lang "en" -}}
+  <div class='hx:mx-auto hx:flex hextra-max-page-width'>
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" true) }}
+    {{ partial "toc.html" . }}
+    <article class="hx:w-full hx:break-words hx:flex hx:min-h-[calc(100vh-var(--hextra-navbar-height))] hx:min-w-0 hx:justify-center hx:pb-12 hx:pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+      <main id="content" class="hx:w-full hx:min-w-0 hx:max-w-4xl hx:px-6 hx:pt-4 hx:md:px-10">
+        {{/* Breadcrumb */}}
+        <div class="course-breadcrumb hx:flex hx:flex-wrap hx:items-center hx:gap-2 hx:text-sm hx:text-slate-500 hx:dark:text-slate-400 hx:mt-2 hx:mb-4">
+          <a href="{{ site.Home.RelPermalink }}" class="hx:hover:text-blue-600 hx:transition-colors">{{ T "home" }}</a>
+          <span>/</span>
+          <a href="{{ relLangURL "course/" }}" class="hx:hover:text-blue-600 hx:transition-colors">{{ T "footerCourses" }}</a>
+          <span>/</span>
+          <a href="{{ relLangURL (.Params.courseUrl | default "course/survival-guide-for-pm/") }}" class="hx:hover:text-blue-600 hx:transition-colors">{{ .Params.courseTitle }}</a>
+          <span>/</span>
+          <span class="hx:text-slate-800 hx:dark:text-slate-200 hx:font-medium">{{ .Title }}</span>
+        </div>
+
+        {{/* Lesson Header */}}
+        <div class="hx:mb-5">
+          <div class="hx:flex hx:flex-wrap hx:items-center hx:gap-2 hx:mb-3">
+            {{ with .Params.lessonNumber }}
+              <span class="hx:inline-flex hx:items-center hx:px-3 hx:py-1 hx:rounded-full hx:text-xs hx:font-bold hx:bg-blue-100 hx:text-blue-800 hx:dark:bg-blue-900/40 hx:dark:text-blue-200">
+                {{ if $isEn }}Lesson {{ . }} of {{ $.Params.totalLessons | default 23 }}{{ else }}جلسه {{ . }} از {{ $.Params.totalLessons | default 23 }}{{ end }}
+              </span>
+            {{ end }}
+            {{ with .Params.module }}
+              <span class="hx:inline-flex hx:items-center hx:px-3 hx:py-1 hx:rounded-full hx:text-xs hx:font-semibold hx:bg-emerald-100 hx:text-emerald-800 hx:dark:bg-emerald-900/40 hx:dark:text-emerald-200">
+                {{ . }}
+              </span>
+            {{ end }}
+            {{ with .Params.duration }}
+              <span class="hx:inline-flex hx:items-center hx:px-3 hx:py-1 hx:rounded-full hx:text-xs hx:font-medium hx:bg-slate-100 hx:text-slate-700 hx:dark:bg-slate-800 hx:dark:text-slate-300">
+                ⏱ {{ . }}
+              </span>
+            {{ end }}
+          </div>
+          <h1 class="hx:text-2xl hx:md:text-3xl hx:font-extrabold hx:tracking-tight hx:text-slate-900 hx:dark:text-slate-100 hx:leading-tight">
+            {{ .Title }}
+          </h1>
+          {{ with .Description }}
+            <p class="hx:mt-2 hx:text-base hx:text-slate-600 hx:dark:text-slate-300 hx:leading-relaxed">
+              {{ . }}
+            </p>
+          {{ end }}
+        </div>
+
+        {{/* Video Player (YouTube Privacy-Enhanced Embed or Mega Fallback) */}}
+        {{ if .Params.youtubeId }}
+          <div style="position:relative;width:100%;aspect-ratio:16/9;background:#0f172a;border-radius:1rem;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.12);margin-bottom:1rem;">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/{{ .Params.youtubeId }}?rel=0"
+              title="{{ .Title }}"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              style="position:absolute;inset:0;width:100%;height:100%;border:0;">
+            </iframe>
+          </div>
+          <div class="hx:flex hx:flex-wrap hx:items-center hx:justify-between hx:gap-2 hx:text-xs hx:text-slate-500 hx:dark:text-slate-400 hx:mb-8">
+            <a href="https://www.youtube.com/watch?v={{ .Params.youtubeId }}" target="_blank" rel="noopener noreferrer" class="hx:hover:text-blue-600 hx:underline">
+              {{ if $isEn }}Open on YouTube ↗{{ else }}مشاهده مستقیم در یوتیوب ↗{{ end }}
+            </a>
+            {{ with .Params.megaUrl }}
+              <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="hx:hover:text-blue-600 hx:underline">
+                {{ if $isEn }}Course files folder (Mega) ↗{{ else }}پوشه فایل‌های اصلی دوره در Mega ↗{{ end }}
+              </a>
+            {{ end }}
+          </div>
+        {{ else if .Params.megaUrl }}
+          <div style="padding:1.5rem;border-radius:1rem;border:1.5px dashed #94a3b8;background:rgba(241,245,249,0.7);text-align:center;margin-bottom:2rem;" class="hx:dark:bg-slate-800/50">
+            <p class="hx:font-bold hx:text-slate-800 hx:dark:text-slate-100 hx:mb-2">
+              {{ if $isEn }}This video is hosted in the course Mega folder{{ else }}ویدیوی این جلسه در پوشه Mega دوره قرار دارد{{ end }}
+            </p>
+            {{ with .Params.megaFile }}
+              <p class="hx:text-sm hx:text-slate-600 hx:dark:text-slate-300 hx:mb-3">
+                {{ if $isEn }}Filename:{{ else }}نام فایل:{{ end }} <code dir="ltr">{{ . }}</code>
+              </p>
+            {{ end }}
+            <a href="{{ .Params.megaUrl }}" target="_blank" rel="noopener noreferrer" class="not-prose hx:inline-flex hx:items-center hx:px-5 hx:py-2.5 hx:rounded-xl hx:bg-blue-600 hx:hover:bg-blue-700 hx:text-white hx:font-bold hx:text-sm hx:transition-colors">
+              {{ if $isEn }}Open Mega Folder ↗{{ else }}باز کردن پوشه Mega دوره ↗{{ end }}
+            </a>
+          </div>
+        {{ end }}
+
+        {{/* Lesson Content */}}
+        <div class="content hx:prose hx:dark:prose-invert hx:max-w-none">
+          {{ .Content }}
+        </div>
+
+        {{/* Lesson Navigation */}}
+        <div class="hx:mt-10 hx:pt-6 hx:border-t hx:border-slate-200 hx:dark:border-slate-700 hx:flex hx:flex-wrap hx:items-center hx:justify-between hx:gap-3">
+          <div>
+            {{ with .Params.prevUrl }}
+              <a href="{{ relLangURL . }}" class="not-prose hx:inline-flex hx:items-center hx:px-4 hx:py-2 hx:rounded-lg hx:border hx:border-slate-300 hx:dark:border-slate-600 hx:text-sm hx:font-semibold hx:text-slate-800 hx:dark:text-slate-100 hx:hover:bg-slate-100 hx:dark:hover:bg-slate-800">
+                {{ if $isEn }}← Previous Lesson{{ else }}→ جلسه قبل{{ end }}
+              </a>
+            {{ end }}
+          </div>
+          <div class="hx:flex hx:flex-wrap hx:gap-2">
+            <a href="{{ relLangURL (.Params.courseUrl | default "course/survival-guide-for-pm/") }}" class="not-prose hx:inline-flex hx:items-center hx:px-4 hx:py-2 hx:rounded-lg hx:border hx:border-slate-300 hx:dark:border-slate-600 hx:text-sm hx:font-semibold hx:text-slate-800 hx:dark:text-slate-100 hx:hover:bg-slate-100 hx:dark:hover:bg-slate-800">
+              {{ if $isEn }}All Lessons{{ else }}فهرست جلسات{{ end }}
+            </a>
+            <a href="{{ relLangURL "learn/" }}" class="not-prose hx:inline-flex hx:items-center hx:px-4 hx:py-2 hx:rounded-lg hx:bg-emerald-600 hx:hover:bg-emerald-700 hx:text-white hx:text-sm hx:font-bold">
+              {{ if $isEn }}Track Progress in Portal{{ else }}پیگیری پیشرفت در پورتال{{ end }}
+            </a>
+          </div>
+          <div>
+            {{ with .Params.nextUrl }}
+              <a href="{{ relLangURL . }}" class="not-prose hx:inline-flex hx:items-center hx:px-4 hx:py-2 hx:rounded-lg hx:bg-blue-600 hx:hover:bg-blue-700 hx:text-white hx:text-sm hx:font-bold">
+                {{ if $isEn }}Next Lesson →{{ else }}جلسه بعد ←{{ end }}
+              </a>
+            {{ end }}
+          </div>
+        </div>
+      </main>
+    </article>
+  </div>
+{{ end }}

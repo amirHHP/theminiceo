@@ -1191,6 +1191,905 @@ Complete the capstone checklist below and click **Book 1-on-1 Mentorship (Google
             },
         ],
     },
+    "survival-guide-for-pm": {
+        id: "survival-guide-for-pm",
+        title: {
+            fa: "دوره جامع مدیریت محصول (Survival Guide)",
+            en: "PM Survival Guide Course",
+        },
+        subtitle: {
+            fa: "۲۳ جلسه ویدیویی شامل فصل‌های اصلی کتاب، تجربه‌های عملی و کارگاه‌های ضبط‌شده",
+            en: "23 video lessons covering core book chapters, real-world notes & recorded workshops",
+        },
+        description: {
+            fa: "دوره کاربردی ۶ هفته‌ای مدیریت محصول مبتنی بر کتاب The Product Manager's Survival Guide اثر استیون هینز.",
+            en: "A practical 6-week product management course built on Steven Haines's The Product Manager's Survival Guide.",
+        },
+        coverImage: "/images/ff378077-316b-47a1-a2e9-241ad2ce9c76.jpeg",
+        zeegUrl: "https://calendar.app.google/qQxuGGbvHCY1DmpP8",
+        loyaltyCouponHint: {
+            fa: "برای دریافت کد تخفیف ۵۰٪ وفاداری روی دوره‌های بعدی، کافی است از طریق ایمیل پشتیبانی شماره پیگیری خود را ارسال کنید.",
+            en: "Reply to support@theminiceo.ir with your order reference anytime to claim your 50% loyalty discount for future courses.",
+        },
+        lessons: [
+            {
+                id: "lesson-01",
+                number: 1,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل اول: محصول چیست و مدیر محصول کیست؟",
+                    en: "Chapter 1: What Is a Product & Who Is a Product Manager?",
+                },
+                summary: {
+                    fa: "تعریف دقیق محصول، مدیریت محصول و نقش میان‌رشته‌ای مدیر محصول در اتصال کسب‌وکار، فناوری و تجربه کاربری.",
+                    en: "A clear definition of a product, product management, and the interdisciplinary PM role linking business, technology, and UX.",
+                },
+                type: "hybrid",
+                durationMinutes: 18,
+                storage: "youtube",
+                videoKey: "EDP3kKOTqsI",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+در اولین فصل از دوره مبتنی بر کتاب **The Product Manager's Survival Guide** اثر استیون هینز، پایه‌های نقش مدیریت محصول بررسی می‌شود:
+- **محصول چیست؟** هر راه‌حل، خدمت یا دارایی که ارزشی مشخص برای کاربر خلق می‌کند و در برابر آن ارزشی برای کسب‌وکار برمی‌گرداند.
+- **مدیریت محصول چیست؟** هماهنگی مستمر میان کشف نیاز واقعی بازار، طراحی راه‌حل، اجرای فنی و تجاری‌سازی محصول در طول چرخه عمر آن.
+- **مدیر محصول کیست؟** نقطه اتصال میان سه حوزه کسب‌وکار، فنی و تجربه کاربری که مسئول موفقیت نهایی محصول است، نه صرفاً تحویل فیچرها.
+
+### تمرین عملی
+یک محصول دیجیتال یا فیزیکی که روزانه استفاده می‌کنید انتخاب کنید و در سه خط بنویسید: (۱) چه مشکلی را حل می‌کند، (۲) چه ارزشی برای کسب‌وکار می‌سازد، و (۳) تصمیم‌گیر اصلی موفقیت آن کیست.`,
+                    en: `### Key Takeaways
+In the opening chapter based on Steven Haines's **The Product Manager's Survival Guide**, we establish the foundations of the PM role:
+- **What is a product?** Any solution, service, or offering that creates measurable value for customers while returning sustainable value to the business.
+- **What is product management?** The ongoing orchestration of market discovery, solution design, delivery, and commercialization across the entire product lifecycle.
+- **Who is a product manager?** The hub connecting business, engineering, and UX — accountable for product outcomes rather than just shipping features.
+
+### Practical Exercise
+Pick one digital or physical product you use daily and write three concise lines covering: (1) the user problem it solves, (2) the business value it generates, and (3) what outcome defines its success.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-02",
+                number: 2,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل دوم: برای مدیر محصول شدن چه مهارت‌هایی لازم است؟",
+                    en: "Chapter 2: Essential Skills for Becoming a Product Manager",
+                },
+                summary: {
+                    fa: "شناخت مهارت‌های تحلیلی، ارتباطی، تجاری و فنی مورد نیاز مدیران محصول و نحوه اولویت‌بندی مسیر رشد فردی.",
+                    en: "Understanding the analytical, communication, business, and technical skills required for product managers and how to prioritize your growth.",
+                },
+                type: "hybrid",
+                durationMinutes: 22,
+                storage: "youtube",
+                videoKey: "71ofza3bGcA",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+مدیر محصول نیازی ندارد در همه حوزه‌ها متخصص سطح اول باشد، اما باید تعادلی کاربردی از مهارت‌های زیر بسازد:
+- **مهارت‌های کسب‌وکار و تحلیل:** درک مدل درآمدی، اقتصاد واحد، تحلیل داده و اولویت‌بندی بر اساس اثرگذاری.
+- **مهارت‌های ارتباطی و رهبری:** گوش دادن فعال، تسهیل جلسات، نوشتن شفاف نیازمندی‌ها و هم‌راستا کردن تیم‌ها.
+- **آشنایی فنی و تجربه کاربری:** توانایی گفت‌وگوی موثر با تیم‌های مهندسی و طراحی بدون ورود به جزئیات پیاده‌سازی.
+
+### تمرین عملی
+یک ماتریس ساده بسازید و مهارت‌های خود را در ۴ حوزه (تحلیل، ارتباطات، کسب‌وکار، فناوری) از ۱ تا ۵ امتیاز دهید. روی یک مهارت که بیشترین گلوگاه نقش فعلی شماست برنامه ۳۰ روزه تعریف کنید.`,
+                    en: `### Key Takeaways
+A product manager does not need to be the deepest specialist in every domain, but must build a practical balance across core skill areas:
+- **Business & analytical acumen:** Understanding revenue models, unit economics, metrics, and impact-based prioritization.
+- **Communication & leadership:** Active listening, facilitating trade-offs, writing crisp specs, and aligning stakeholders.
+- **Technical & UX literacy:** Holding productive conversations with engineering and design without micromanaging implementation.
+
+### Practical Exercise
+Rate yourself from 1 to 5 across four pillars (analysis, communication, business, tech/UX) and design a focused 30-day learning habit for the single biggest gap in your current role.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-03",
+                number: 3,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل سوم: سازمان چیست و ارتباط مدیر محصول با آن چطور باید باشد؟",
+                    en: "Chapter 3: Understanding the Organization & Stakeholder Map",
+                },
+                summary: {
+                    fa: "شناخت ساختار سازمانی، تیم‌های فروش، بازاریابی، فنی و پشتیبانی و نحوه تعامل موثر مدیر محصول با آن‌ها.",
+                    en: "Navigating organizational structure across sales, marketing, engineering, and support — and building effective cross-functional relationships.",
+                },
+                type: "hybrid",
+                durationMinutes: 17,
+                storage: "youtube",
+                videoKey: "KRGG7gbozoQ",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+بسیاری از مدیران محصول به‌دلیل ناآشنایی با ساختار و انگیزه‌های درون‌سازمانی دچار اصطکاک می‌شوند:
+- **نقشه ذی‌نفعان:** شناخت اهداف واقعی تیم‌های فروش، بازاریابی، فنی، عملیات و پشتیبانی.
+- **هم‌راستایی پیش از تصمیم‌گیری:** مشارکت دادن واحدهای درگیر در مرحله تعریف مسئله، نه صرفاً هنگام تحویل محصول.
+- **زبان مشترک:** بیان ارزش و اولویت‌ها با شاخص‌هایی که برای هر دپارتمان معنادار است.
+
+### تمرین عملی
+پنج ذی‌نفع کلیدی محصول خود را لیست کنید و کنار هر نام بنویسید: (۱) دغدغه اصلی او چیست؟ (۲) موفقیت محصول چطور به هدف او کمک می‌کند؟`,
+                    en: `### Key Takeaways
+Many PMs run into friction not because of weak product ideas, but because they underestimate organizational dynamics:
+- **Stakeholder mapping:** Understanding the real incentives and constraints of sales, marketing, engineering, operations, and support.
+- **Early alignment:** Involving partner teams during problem framing rather than surprising them at delivery.
+- **Shared language:** Translating product priorities into metrics that matter to each department.
+
+### Practical Exercise
+List your top five internal stakeholders and note: (1) their primary pressure/KPI, and (2) how your product roadmap directly helps them succeed.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-04",
+                number: 4,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل چهارم: مدیریت محصول و هنر تاثیرگذاری",
+                    en: "Chapter 4: Product Management & the Art of Influence",
+                },
+                summary: {
+                    fa: "رهبری بدون اختیار رسمی (Authority)، ساختن اعتماد و متقاعدسازی ذی‌نفعان با داده و روایت‌گری شفاف.",
+                    en: "Leading without formal authority, building credibility and trust, and persuading stakeholders through evidence and clear storytelling.",
+                },
+                type: "hybrid",
+                durationMinutes: 16,
+                storage: "youtube",
+                videoKey: "5JRYYkkDg9c",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+مدیر محصول معمولاً مدیر مستقیم مهندسان، طراحان یا تیم فروش نیست، اما باید همه را حول یک هدف مشترک هدایت کند:
+- **اعتبار و اعتماد:** پایه تاثیرگذاری، شناخت عمیق مشتری و شفافیت در گفت‌وگوهاست.
+- **تصمیم‌سازی داده‌محور:** جایگزین کردن سلایق شخصی با شواهد کاربر، داده‌های واقعی و مقایسه گزینه‌ها.
+- **مدیریت تعارض:** تبدیل بحث‌های احساسی به گفت‌وگو درباره فرضیات و ریسک‌ها.
+
+### تمرین عملی
+آخرین باری که روی یک تصمیم محصولی اختلاف‌نظر داشتید مرور کنید: کدام داده یا نقل‌قول واقعی از مشتری می‌توانست گفت‌وگو را سریع‌تر به جمع‌بندی برساند؟`,
+                    en: `### Key Takeaways
+PMs rarely manage engineers, designers, or sales reps directly, yet must align them around shared outcomes:
+- **Credibility first:** Influence rests on deep customer knowledge and consistent transparency.
+- **Evidence over opinion:** Replacing personal preferences with user research, metrics, and clear trade-offs.
+- **Constructive conflict:** Turning emotional debates into structured conversations about assumptions and risk.
+
+### Practical Exercise
+Review your most recent roadmap disagreement and identify one user insight or metric that could have shifted the discussion from opinion to evidence.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-05",
+                number: 5,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل پنجم: شناخت مشتری محصول و مدیریت ارتباط با او",
+                    en: "Chapter 5: Knowing Your Customers & Managing Discovery",
+                },
+                summary: {
+                    fa: "روش‌های شناسایی مشتری واقعی، بخش‌بندی بازار، انجام مصاحبه‌های موثر و تبدیل نیازها به بینش عملی.",
+                    en: "Identifying your real customer, segmenting markets, running effective discovery interviews, and turning raw needs into actionable insights.",
+                },
+                type: "hybrid",
+                durationMinutes: 29,
+                storage: "youtube",
+                videoKey: "82UZPBvyUP8",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+شناخت سطحی کاربر منجر به ساخت فیچرهای کم‌مصرف می‌شود. در این فصل به این موارد می‌پردازیم:
+- **تفاوت کاربر و خریدار:** به‌خصوص در محصولات B2B، شخصی که پول می‌دهد همیشه همان کسی نیست که هر روز با محصول کار می‌کند.
+- **مصاحبه عمیق:** پرسیدن درباره رفتار واقعی گذشته به‌جای سوال‌های فرضی درباره آینده.
+- **مستندسازی بینش‌ها:** ایجاد مخزن مشترک از مشاهدات میدانی برای کل تیم محصول.
+
+### تمرین عملی
+سه مشتری واقعی یا کاربر فعال انتخاب کنید و سه سوال باز درباره آخرین باری که با مشکل اصلی محصول شما روبه‌رو شدند بپرسید.`,
+                    en: `### Key Takeaways
+Shallow user understanding leads to bloated, low-adoption features. This chapter focuses on disciplined discovery:
+- **User vs. buyer:** Especially in B2B products, the economic buyer and the daily user often have different needs.
+- **Behavior-based interviews:** Asking about real past experiences instead of hypothetical future wishes.
+- **Shared insight log:** Capturing qualitative findings centrally so engineering and design share the same context.
+
+### Practical Exercise
+Speak with three active users this week and ask open-ended questions about the last time they encountered the core problem your product solves.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-06",
+                number: 6,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل ششم: جمع‌آوری بینش از صنعت و رقبا",
+                    en: "Chapter 6: Gathering Industry & Competitive Intelligence",
+                },
+                summary: {
+                    fa: "تحلیل روندهای بازار، بررسی هوشمندانه رقبا و تبدیل مشاهدات محیطی به مزیت رقابتی پایدار.",
+                    en: "Monitoring industry trends, analyzing competitors systematically, and turning market intelligence into durable differentiation.",
+                },
+                type: "hybrid",
+                durationMinutes: 19,
+                storage: "youtube",
+                videoKey: "TY2U4ZQcqfE",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+تحلیل رقبا به معنای کپی‌برداری از فیچرهای آن‌ها نیست، بلکه برای شناخت بهتر فضای تصمیم‌گیری مشتری است:
+- **پایش روندهای صنعت:** رصد تغییرات رفتار کاربر، تکنولوژی‌های جدید و مقررات بازار.
+- **تحلیل رقبا و جایگزین‌ها:** شناخت رقیب مستقیم، رقیب غیرمستقیم و حتی روش‌های دستی فعلی کاربر.
+- **تمرکز بر تمایز:** انتخاب آگاهانه اینکه در چه حوزه‌هایی «هم‌سطح بازار» باشیم و در کجا «متمایز».
+
+### تمرین عملی
+یک جدول ساده برای دو رقیب اصلی و یک جایگزین غیرمستقیم بکشید و نقطه ضعف کلیدی هر کدام را از زاویه دید مشتری بنویسید.`,
+                    en: `### Key Takeaways
+Competitive analysis is not about copying feature checklists — it is about understanding the choices your customers actually evaluate:
+- **Macro trend tracking:** Watching shifts in customer habits, emerging technologies, and regulations.
+- **Direct & indirect alternatives:** Comparing direct rivals alongside manual workarounds and status-quo habits.
+- **Deliberate differentiation:** Deciding where to match table stakes and where to stand apart.
+
+### Practical Exercise
+Create a brief comparison matrix of two direct competitors and one indirect alternative, highlighting each option's biggest customer-facing weakness.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-07",
+                number: 7,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل هفتم (قسمت اول): استراتژی و نقشه راه محصول",
+                    en: "Chapter 7 (Part 1): Product Strategy & Roadmapping",
+                },
+                summary: {
+                    fa: "مبانی تدوین استراتژی محصول، تعیین اهداف کلان، انتخاب مخاطب هدف و پیوند چشم‌انداز با تصمیم‌های کوتاه‌مدت.",
+                    en: "Core principles of product strategy, setting clear objectives, defining target segments, and linking vision to near-term choices.",
+                },
+                type: "hybrid",
+                durationMinutes: 22,
+                storage: "youtube",
+                videoKey: "0MHUpDc2ffs",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+استراتژی محصول یعنی تصمیم شفاف درباره اینکه **چه کاری انجام می‌دهیم** و مهم‌تر از آن **چه کاری انجام نمی‌دهیم**:
+- **چشم‌انداز و اهداف کسب‌وکار:** تعریف جایگاه مطلوب محصول در افق میان‌مدت.
+- **انتخاب‌های استراتژیک:** تمرکز منابع محدود روی بخش‌هایی از بازار که بیشترین ارزش را می‌سازند.
+- **نقش نقشه راه:** نقشه راه ابزار روایت استراتژی است، نه فهرست قطعی از تاریخ تحویل فیچرها.
+
+### تمرین عملی
+در یک پاراگراف بنویسید: «ما برای [مخاطب مشخص] این [مشکل مهم] را با [رویکرد متمایز] حل می‌کنیم و فعلاً آگاهانه وارد [محدوده خارج از اسکوپ] نمی‌شویم.»`,
+                    en: `### Key Takeaways
+Product strategy is a deliberate set of choices about **what to do** — and even more importantly, **what not to do**:
+- **Vision & business goals:** Defining where the product must win over the medium term.
+- **Strategic focus:** Concentrating limited team capacity on high-leverage market segments.
+- **Strategy-first roadmaps:** Using the roadmap to communicate direction and priorities rather than rigid feature deadlines.
+
+### Practical Exercise
+Draft a one-paragraph strategy statement specifying your target customer, core problem, differentiating bet, and one explicit non-goal.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-08",
+                number: 8,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل هفتم (قسمت دوم): اجرا و هم‌راستاسازی نقشه راه محصول",
+                    en: "Chapter 7 (Part 2): Building & Aligning the Product Roadmap",
+                },
+                summary: {
+                    fa: "ساختاردهی عملی نقشه راه (Now / Next / Later)، اولویت‌بندی و ارائه شفاف به مدیران ارشد و تیم‌های اجرایی.",
+                    en: "Structuring practical roadmaps (Now / Next / Later), prioritizing initiatives, and communicating clearly to executives and delivery teams.",
+                },
+                type: "hybrid",
+                durationMinutes: 28,
+                storage: "youtube",
+                videoKey: "AWQPvXqc56c",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+در ادامه فصل هفتم، به ساخت عملی نقشه راه و نحوه مدیریت تغییرات آن می‌پردازیم:
+- **قالب Now / Next / Later:** تفکیک تعهدات قطعی کوتاه‌مدت از فرضیات و جهت‌گیری‌های میان‌مدت.
+- **توجیه اولویت‌ها:** اتصال هر آیتم نقشه راه به یک خروجی (Outcome) یا فرضیه مشخص.
+- **به‌روزرسانی منظم:** بازبینی دوره‌ای نقشه راه همزمان با دریافت داده‌های جدید از بازار.
+
+### تمرین عملی
+بک‌لاگ فعلی خود را به سه ستون «اکنون»، «بعدی» و «آینده» تقسیم کنید و برای هر مورد در ستون «اکنون» یک معیار موفقیت بنویسید.`,
+                    en: `### Key Takeaways
+Continuing Chapter 7, we turn strategy into an executable roadmap that stays adaptable:
+- **Now / Next / Later format:** Separating committed near-term work from emerging bets.
+- **Outcome-linked items:** Tying every roadmap theme to a measurable business or user outcome.
+- **Living cadence:** Revisiting the roadmap regularly as new market evidence arrives.
+
+### Practical Exercise
+Sort your current initiatives into Now, Next, and Later columns, and attach one success metric to every item in Now.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-09",
+                number: 9,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل هشتم: بعد از استراتژی چه اتفاقی می‌افتد؟",
+                    en: "Chapter 8: After Strategy — Moving to Execution",
+                },
+                summary: {
+                    fa: "تبدیل استراتژی به طرح کسب‌وکار، تعیین نیازمندی‌های بازار و آماده‌سازی محصول برای ورود به چرخه توسعه.",
+                    en: "Translating product strategy into business cases, market requirements, and readiness criteria before entering development.",
+                },
+                type: "hybrid",
+                durationMinutes: 18,
+                storage: "youtube",
+                videoKey: "REL1kdry8y4",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+داشتن استراتژی خوب کافی نیست؛ پل میان استراتژی و کد زدن، تعریف شفاف فرصت و نیازمندی‌هاست:
+- **طرح کسب‌وکار (Business Case):** بررسی هزینه، درآمد مورد انتظار، ریسک‌ها و فرضیات کلیدی پیش از سرمایه‌گذاری سنگین.
+- **نیازمندی‌های مبتنی بر مسئله:** تمرکز بر «چه چیزی و چرا» پیش از قفل کردن جزئیات «چگونه».
+- **آمادگی بین‌تیمی:** اطمینان از اینکه تیم‌های فنی، طراحی و عملیات درک مشترکی از هدف دارند.
+
+### تمرین عملی
+برای مهم‌ترین قابلیت پیش‌رو، یک صفحه خلاصه (One-Pager) شامل مسئله، مخاطب، فرضیه ارزش و ریسک اصلی بنویسید.`,
+                    en: `### Key Takeaways
+A clear strategy only pays off when bridged cleanly into execution before heavy engineering investment begins:
+- **Lightweight business cases:** Sizing expected impact, costs, risks, and key assumptions up front.
+- **Problem-first requirements:** Clarifying the "what" and "why" before locking into the "how."
+- **Cross-functional readiness:** Confirming engineering, design, and operations share the same definition of done.
+
+### Practical Exercise
+Write a one-page brief for your top upcoming initiative covering the problem, target user, value hypothesis, and biggest risk.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-10",
+                number: 10,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل نهم: توسعه و پرتاب محصول (Launch)",
+                    en: "Chapter 9: Product Development & Successful Launch",
+                },
+                summary: {
+                    fa: "همکاری نزدیک با تیم فنی در طول توسعه، برنامه‌ریزی پرتاب محصول (GTM) و هماهنگی واحدهای فروش و پشتیبانی.",
+                    en: "Partnering effectively with engineering during build, designing your Go-To-Market launch plan, and preparing sales and support.",
+                },
+                type: "hybrid",
+                durationMinutes: 39,
+                storage: "youtube",
+                videoKey: "WrNLI4Sh4nc",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+پرتاب محصول صرفاً دکمه Deploy نیست؛ یک عملیات هماهنگ میان محصول، بازاریابی، فروش و پشتیبانی است:
+- **همکاری در طول توسعه:** پاسخگویی سریع به ابهامات فنی و مدیریت تغییرات اسکوپ بدون افت کیفیت.
+- **برنامه ورود به بازار (GTM):** تعریف پیام محصول، آموزش تیم فروش و آماده‌سازی راهنمای پشتیبانی.
+- **لانچ مرحله‌ای:** استفاده از تست بتا و انتشار تدریجی برای کاهش ریسک و گرفتن بازخورد سریع.
+
+### تمرین عملی
+برای نسخه بعدی محصول خود یک چک‌لیست ساده ۵ موردی از کارهای پیش از پرتاب (فنی، محتوا، پشتیبانی، فروش و مانیتورینگ) آماده کنید.`,
+                    en: `### Key Takeaways
+Launching a product is far more than pushing code to production — it is a coordinated cross-functional rollout:
+- **Build-phase partnership:** Resolving edge cases quickly and managing scope trade-offs transparently with engineering.
+- **Go-To-Market readiness:** Aligning messaging, sales enablement, documentation, and support playbooks.
+- **Phased rollouts:** Leveraging beta cohorts and staged releases to validate quality and reduce blast radius.
+
+### Practical Exercise
+Draft a concise 5-item launch checklist for your next release spanning engineering, messaging, support, sales, and monitoring.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-11",
+                number: 11,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل دهم: بهره‌برداری از داده‌ها و اجرای تجاری محصول",
+                    en: "Chapter 10: Leveraging Data & Commercial Execution",
+                },
+                summary: {
+                    fa: "پایش عملکرد پس از لانچ، تحلیل شاخص‌های کلیدی (KPI)، بهینه‌سازی نرخ تبدیل و مدیریت چرخه عمر تجاری محصول.",
+                    en: "Tracking post-launch performance, analyzing KPIs, optimizing commercial execution, and steering the product lifecycle with data.",
+                },
+                type: "hybrid",
+                durationMinutes: 28,
+                storage: "youtube",
+                videoKey: "5BE0cwH8A04",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+پس از پرتاب محصول، کار واقعی مدیر محصول با اندازه‌گیری و بهینه‌سازی مداوم آغاز می‌شود:
+- **شاخص‌های پیشرو و پسرو:** تفکیک سیگنال‌های اولیه رفتار کاربر از نتایج نهایی مالی.
+- **حلقه بازخورد داده:** ترکیب داده‌های کمی (قیف تبدیل، ریزش) با بازخورد کیفی پشتیبانی و فروش.
+- **تصمیم درباره ادامه، اصلاح یا توقف:** استفاده از شواهد تجاری برای تخصیص بهینه منابع.
+
+### تمرین عملی
+سه شاخص کلیدی محصول خود (یک شاخص جذب/فعال‌سازی، یک شاخص نگه‌داشت و یک شاخص درآمدی) را مشخص و روند یک ماه اخیر آن‌ها را بررسی کنید.`,
+                    en: `### Key Takeaways
+After launch, the real product management work begins with rigorous measurement and iteration:
+- **Leading vs. lagging indicators:** Pairing early behavioral signals with lagging revenue metrics.
+- **Quantitative + qualitative loops:** Combining funnel/retention analytics with sales and support feedback.
+- **Lifecycle decisions:** Using commercial data to double down, iterate, or sunset underperforming capabilities.
+
+### Practical Exercise
+Choose one activation, one retention, and one revenue metric for your product and review their last 30-day trend.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-12",
+                number: 12,
+                module: {
+                    fa: "بخش اول: فصل‌های اصلی کتاب راهنمای بقای مدیر محصول",
+                    en: "Part 1: Core Book Chapters (PM Survival Guide)",
+                },
+                title: {
+                    fa: "فصل یازدهم: جمع‌بندی و مسیر رشد مدیر محصول",
+                    en: "Chapter 11: Course Wrap-Up & PM Career Growth",
+                },
+                summary: {
+                    fa: "جمع‌بندی چارچوب Survival Guide و نکات پایانی برای به‌کارگیری آموخته‌ها در محیط واقعی کار.",
+                    en: "Final synthesis of the PM Survival Guide framework and practical advice for applying these habits in your day-to-day role.",
+                },
+                type: "hybrid",
+                durationMinutes: 9,
+                storage: "arvan",
+                textContent: {
+                    fa: `### نکات کلیدی این جلسه
+این جلسه جمع‌بندی کل مسیر کتاب راهنمای بقای مدیر محصول است و روی سه عادت ماندگار تمرکز دارد:
+- **مشتری‌محوری مداوم:** هر هفته زمان ثابتی برای گفت‌وگو با کاربران واقعی نگه دارید.
+- **تفکر سیستمی در سازمان:** موفقیت محصول حاصل هم‌راستایی همه واحدهای کسب‌وکار است.
+- **یادگیری پیوسته و بازخورد:** از هر چرخه پرتاب محصول برای بهبود فرآیند تصمیم‌گیری تیم استفاده کنید.
+
+*(فایل ویدیویی این جلسه با نام \`Course 11.mp4\` در پوشه Mega دوره قرار دارد.)*`,
+                    en: `### Key Takeaways
+This closing chapter synthesizes the entire PM Survival Guide into three durable habits:
+- **Continuous customer closeness:** Protecting weekly time on your calendar for real user conversations.
+- **Systems thinking:** Remembering that product success depends on aligning every function in the company.
+- **Iterative learning:** Using post-launch reviews to sharpen how your team makes decisions over time.
+
+*(The video file for this lesson, \`Course 11.mp4\`, is available in the course Mega folder.)*`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-13",
+                number: 13,
+                module: {
+                    fa: "بخش دوم: تجربه‌های عملی مدیریت محصول",
+                    en: "Part 2: Real-World PM Experience Notes",
+                },
+                title: {
+                    fa: "تجربه عملی ۱: یک مدیر محصول در طول روز چه کاری انجام می‌دهد؟",
+                    en: "Practical Note 1: What Does a PM Actually Do All Day?",
+                },
+                summary: {
+                    fa: "مرور واقعی برنامه روزانه یک مدیر محصول؛ از جلسات هماهنگی و اولویت‌بندی تا کشف مشتری و تصمیم‌سازی.",
+                    en: "A realistic walkthrough of a product manager's daily rhythm — from alignment meetings and triage to discovery and decision-making.",
+                },
+                type: "hybrid",
+                durationMinutes: 12,
+                storage: "youtube",
+                videoKey: "9riOsLfRGcY",
+                textContent: {
+                    fa: `### نکات کلیدی این تجربه عملی
+در فضای واقعی، روز یک مدیر محصول معمولاً پر از وقفه‌ها، سوالات بین‌تیمی و تصمیم‌های کوچک و بزرگ است:
+- **مدیریت زمان و تمرکز:** تفکیک زمان کار عمیق (تحلیل و نوشتن) از زمان جلسات و پاسخگویی.
+- **اولویت‌بندی روزانه:** نه گفتن محترمانه و مبتنی بر اولویت به درخواست‌های متفرقه.
+- **ارتباط با واقعیت:** حفظ ارتباط روزمره با تیم پشتیبانی، داده‌های محصول و کاربران.
+
+### تمرین عملی
+تقویم هفته گذشته خود را مرور کنید و درصد زمانی را که صرف «کار استراتژیک» در برابر «آتش‌نشانی روزمره» کرده‌اید محاسبه کنید.`,
+                    en: `### Key Takeaways
+In real organizations, a PM's day is often fragmented by interruptions, cross-team questions, and rapid trade-offs:
+- **Protecting focus:** Separating deep work blocks (writing, analysis, strategy) from reactive meetings.
+- **Daily triage:** Saying no clearly and respectfully to low-leverage ad-hoc requests.
+- **Staying grounded:** Checking live metrics, support queues, and customer feedback every week.
+
+### Practical Exercise
+Audit last week's calendar and estimate what percentage of your hours went to proactive discovery/strategy versus reactive firefighting.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-14",
+                number: 14,
+                module: {
+                    fa: "بخش دوم: تجربه‌های عملی مدیریت محصول",
+                    en: "Part 2: Real-World PM Experience Notes",
+                },
+                title: {
+                    fa: "تجربه عملی ۲: یک ماه اول یک مدیر محصول",
+                    en: "Practical Note 2: Surviving Your First Month as a PM",
+                },
+                summary: {
+                    fa: "اقدامات کلیدی در ۳۰ روز اول ورود به یک تیم یا شرکت جدید؛ گوش دادن، شناخت محصول و ساختن اعتماد اولیه.",
+                    en: "High-leverage moves during your first 30 days in a new PM role: listening deeply, learning the product, and earning early trust.",
+                },
+                type: "hybrid",
+                durationMinutes: 13,
+                storage: "youtube",
+                videoKey: "AT6BLipsw8E",
+                textContent: {
+                    fa: `### نکات کلیدی این تجربه عملی
+بزرگ‌ترین اشتباه در ماه اول، تلاش برای ایجاد تغییرات بزرگ قبل از درک کامل محیط است:
+- **اول گوش دهید، بعد نسخه بپیچید:** گفت‌وگوی یک‌به‌یک با اعضای تیم، ذی‌نفعان و مشتریان.
+- **استفاده واقعی از محصول:** تجربه تمام مسیرهای کاربری مثل یک مشتری تازه.
+- **برد کوچک و سریع:** حل یک مشکل کوچک ولی ملموس برای ساختن اعتماد اولیه.
+
+### تمرین عملی
+اگر به تیم تازه‌ای پیوسته‌اید (یا محصول جدیدی گرفته‌اید)، فهرست ۵ سوال کلیدی خود را برای جلسات آشنایی با تیم آماده کنید.`,
+                    en: `### Key Takeaways
+The most common first-month mistake is proposing sweeping changes before understanding the context:
+- **Listen before prescribing:** Running 1-on-1 listening tours across your team, stakeholders, and customers.
+- **Dogfood the product:** Walking through key user journeys firsthand as a new customer.
+- **Early small win:** Delivering one visible, low-risk improvement to build momentum and credibility.
+
+### Practical Exercise
+Write five focused listening questions to ask engineering, design, sales, and support leads when taking ownership of a product.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-15",
+                number: 15,
+                module: {
+                    fa: "بخش دوم: تجربه‌های عملی مدیریت محصول",
+                    en: "Part 2: Real-World PM Experience Notes",
+                },
+                title: {
+                    fa: "تجربه عملی ۳: ترفندهایی برای سریع‌تر جا افتادن در نقش مدیر محصول",
+                    en: "Practical Note 3: Practical Shortcuts to Ramp Up Faster as a PM",
+                },
+                summary: {
+                    fa: "عادت‌های کاربردی برای شناخت سریع کسب‌وکار، هم‌راستایی با تیم و افزایش اثرگذاری در هفته‌های نخست.",
+                    en: "Practical habits to understand the business faster, align with teammates, and increase your impact early on.",
+                },
+                type: "hybrid",
+                durationMinutes: 9,
+                storage: "youtube",
+                videoKey: "pXpR2Ywi3iM",
+                textContent: {
+                    fa: `### نکات کلیدی این تجربه عملی
+- **مستندسازی شفاف:** نوشتن خلاصه جلسات و تصمیم‌های کلیدی باعث می‌شود مرجع قابل اعتماد تیم شوید.
+- **خواندن گزارش‌های قدیمی:** مرور تصمیم‌های قبلی و دلیل شکست یا موفقیت آن‌ها از تکرار اشتباه جلوگیری می‌کند.
+- **درخواست بازخورد سریع:** پرسیدن منظم از همکاران درباره نحوه همکاری و نقاط قابل بهبود.
+
+### تمرین عملی
+در جلسه بعدی تیم، یک خلاصه ۳ خطی از «تصمیم، دلیل، و گام بعدی» را بلافاصله بعد از جلسه برای اعضا ارسال کنید.`,
+                    en: `### Key Takeaways
+- **Crisp written summaries:** Capturing decisions and rationale quickly turns you into a trusted source of clarity.
+- **Learning from history:** Reading past specs and postmortems prevents repeating old mistakes.
+- **Fast feedback loops:** Asking peers early what helps them work best with you.
+
+### Practical Exercise
+After your next cross-functional meeting, send a three-line recap stating the decision, rationale, and owner of the next step.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-16",
+                number: 16,
+                module: {
+                    fa: "بخش دوم: تجربه‌های عملی مدیریت محصول",
+                    en: "Part 2: Real-World PM Experience Notes",
+                },
+                title: {
+                    fa: "تجربه عملی ۴: کار کردن با تیم محصول بدون داشتن آتوریتی رسمی",
+                    en: "Practical Note 4: Working With Product Teams Without Authority",
+                },
+                summary: {
+                    fa: "تجربه‌های واقعی از همکاری سازنده با مهندسان و طراحان وقتی هیچ اختیار دستوری مستقیم ندارید.",
+                    en: "Real-world lessons on earning respect and driving execution with engineers and designers without formal reporting lines.",
+                },
+                type: "hybrid",
+                durationMinutes: 7,
+                storage: "youtube",
+                videoKey: "bhLpISyu7ss",
+                textContent: {
+                    fa: `### نکات کلیدی این تجربه عملی
+- **توضیح «چرا» به جای دستور «چگونه»:** وقتی تیم مسئله کاربر را عمیق بفهمد، راه‌حل‌های خلاقانه‌تری پیدا می‌کند.
+- **حذف موانع تیم:** بخشی از ارزش مدیر محصول، برداشتن ابهامات و مدیریت فشارهای بیرونی است.
+- **احترام به تخصص اعضا:** شریک کردن تیم فنی و طراحی در کشف و برآورد واقعی کارها.
+
+### تمرین عملی
+در تعریف تسک یا فیچر بعدی، قبل از نوشتن راه‌حل پیشنهادی، یک بند واضح درباره «مسئله کاربر و اثر مورد انتظار» بنویسید.`,
+                    en: `### Key Takeaways
+- **Lead with "why", not "how":** Teams build far better solutions when they deeply understand the customer problem.
+- **Remove blockers:** Earning trust by clearing ambiguity and shielding the team from unnecessary churn.
+- **Respect craft:** Treating engineers and designers as co-creators during discovery, not just ticket executors.
+
+### Practical Exercise
+Before writing a solution spec for your next feature, write one clear paragraph explaining the user pain and expected outcome.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-17",
+                number: 17,
+                module: {
+                    fa: "بخش دوم: تجربه‌های عملی مدیریت محصول",
+                    en: "Part 2: Real-World PM Experience Notes",
+                },
+                title: {
+                    fa: "تجربه عملی ۵: نقش مشتری در مدیریت محصول",
+                    en: "Practical Note 5: The Role of the Customer in Product Management",
+                },
+                summary: {
+                    fa: "چالش‌های واقعی شنیدن صدای مشتری در ایران و توازن میان درخواست‌های مستقیم کاربر با استراتژی بلندمدت.",
+                    en: "Real lessons on listening to customers closely while balancing direct feature requests against long-term product strategy.",
+                },
+                type: "hybrid",
+                durationMinutes: 11,
+                storage: "youtube",
+                videoKey: "6pMd6eBObgs",
+                textContent: {
+                    fa: `### نکات کلیدی این تجربه عملی
+- **همه درخواست‌های مشتری، نیاز واقعی نیستند:** پشت هر پیشنهاد فیچر، یک مشکل ریشه‌ای پنهان است که باید کشف شود.
+- **مشتری‌های پرسروصدا در برابر اکثریت خاموش:** تصمیم‌گیری بر اساس الگوهای تکرارشونده، نه فقط یک ایمیل یا تیکت عصبانی.
+- **بستن حلقه بازخورد:** اطلاع دادن به کاربر وقتی مشکلی که گزارش کرده برطرف می‌شود.
+
+### تمرین عملی
+سه درخواست اخیر مشتریان را بررسی کنید و به‌جای خود فیچر، «مسئله ریشه‌ای» پشت هر درخواست را در یک جمله بنویسید.`,
+                    en: `### Key Takeaways
+- **Requests vs. real needs:** Behind every requested feature sits an underlying problem waiting to be uncovered.
+- **Vocal minority vs. silent majority:** Prioritizing recurring patterns rather than reacting to the loudest ticket.
+- **Closing the feedback loop:** Following up with users when their reported issue is solved.
+
+### Practical Exercise
+Take three recent customer requests and rewrite each one as the underlying problem it is trying to solve.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-18",
+                number: 18,
+                module: {
+                    fa: "بخش دوم: تجربه‌های عملی مدیریت محصول",
+                    en: "Part 2: Real-World PM Experience Notes",
+                },
+                title: {
+                    fa: "تجربه عملی ۶: فرآیند توسعه محصول در دنیای واقعی",
+                    en: "Practical Note 6: Product Development Process in Practice",
+                },
+                summary: {
+                    fa: "نگاهی عملی به چرخه توسعه محصول از کشف و طراحی تا تحویل، تست و بهبود پس از انتشار.",
+                    en: "A practical look at the product development flow from discovery and design through delivery, QA, and post-launch iteration.",
+                },
+                type: "hybrid",
+                durationMinutes: 8,
+                storage: "youtube",
+                videoKey: "DtrUJ4LxDyQ",
+                textContent: {
+                    fa: `### نکات کلیدی این تجربه عملی
+- **فرآیند در خدمت خروجی است:** هیچ متدولوژی آماده (Scrum / Kanban) به‌تنهایی تضمین‌کننده محصول خوب نیست.
+- **کشف و تحویل همزمان:** جلو بردن کارهای تحقیق و طراحی یک قدم جلوتر از اسپرینت مهندسی.
+- **تحویل کوچک و مداوم:** کاهش ریسک و دریافت بازخورد واقعی از بازار با نسخه‌های کوچک‌تر.
+
+### تمرین عملی
+یک گلوگاه تکرارشونده در مسیر تبدیل ایده به فیچر زنده در تیم خود پیدا کنید و یک تغییر ساده برای کاهش آن پیشنهاد دهید.`,
+                    en: `### Key Takeaways
+- **Process serves outcomes:** No framework (Scrum, Kanban, etc.) guarantees good products on its own.
+- **Dual-track flow:** Keeping discovery and design one step ahead of engineering execution.
+- **Smaller, faster releases:** Reducing risk and accelerating real market feedback through smaller slices.
+
+### Practical Exercise
+Identify one recurring bottleneck in your team's idea-to-production flow and propose one lightweight experiment to remove it.`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-19",
+                number: 19,
+                module: {
+                    fa: "بخش سوم: کارگاه‌ها و وبینارهای ضبط‌شده",
+                    en: "Part 3: Recorded Workshops & Webinars",
+                },
+                title: {
+                    fa: "کارگاه نقشه راه برای مدیران محصول (قسمت اول)",
+                    en: "Workshop: Product Roadmapping for PMs (Part 1)",
+                },
+                summary: {
+                    fa: "بخش اول کارگاه عملی طراحی نقشه راه محصول شامل مبانی استراتژیک، انتخاب اهداف و بررسی مثال‌های واقعی.",
+                    en: "Part 1 of the hands-on product roadmapping workshop covering strategic foundations, goal setting, and real-world examples.",
+                },
+                type: "hybrid",
+                durationMinutes: 120,
+                storage: "youtube",
+                videoKey: "5VBjyIHqNa8",
+                textContent: {
+                    fa: `### درباره این کارگاه
+در قسمت اول کارگاه عملی **نقشه راه محصول**، با تمرکز بر تجربه‌های واقعی تیم‌های ایرانی، ساختار طراحی یک نقشه راه شفاف و قابل دفاع در برابر ذی‌نفعان مرور می‌شود.
+
+### سرفصل‌ها
+- تفاوت نقشه راه محصول با گانت‌چارت پروژه
+- پیوند استراتژی و اولویت‌های فصلی
+- پاسخ به پرسش‌های عملی شرکت‌کنندگان`,
+                    en: `### About This Workshop
+In Part 1 of the hands-on **Product Roadmapping** workshop, we walk through how to design clear, stakeholder-ready roadmaps grounded in real team dynamics.
+
+### Topics Covered
+- Product roadmaps vs. project Gantt charts
+- Connecting strategy to quarterly priorities
+- Live Q&A and practical examples`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-20",
+                number: 20,
+                module: {
+                    fa: "بخش سوم: کارگاه‌ها و وبینارهای ضبط‌شده",
+                    en: "Part 3: Recorded Workshops & Webinars",
+                },
+                title: {
+                    fa: "کارگاه نقشه راه برای مدیران محصول (قسمت دوم)",
+                    en: "Workshop: Product Roadmapping for PMs (Part 2)",
+                },
+                summary: {
+                    fa: "بخش دوم کارگاه عملی نقشه راه محصول با تمرکز بر اولویت‌بندی، مدیریت تغییرات و پرسش و پاسخ.",
+                    en: "Part 2 of the hands-on product roadmapping workshop focusing on prioritization, handling changes, and live Q&A.",
+                },
+                type: "hybrid",
+                durationMinutes: 56,
+                storage: "youtube",
+                videoKey: "2WQIUZ0qBqA",
+                textContent: {
+                    fa: `### درباره این کارگاه
+در ادامه قسمت اول، روی چالش‌های اجرایی نگه‌داری نقشه راه و مدیریت درخواست‌های پیش‌بینی‌نشده کار می‌شود.
+
+### سرفصل‌ها
+- روش‌های عملی اولویت‌بندی در شرایط کمبود منابع
+- هم‌راستا کردن تیم‌های فنی و تجاری هنگام تغییر برنامه
+- جمع‌بندی و پاسخ به سوالات شرکت‌کنندگان`,
+                    en: `### About This Workshop
+Continuing Part 1, this session tackles the operational reality of maintaining a roadmap amid changing priorities.
+
+### Topics Covered
+- Practical prioritization under constrained resources
+- Aligning technical and business teams during shifts
+- Wrap-up and participant Q&A`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-21",
+                number: 21,
+                module: {
+                    fa: "بخش سوم: کارگاه‌ها و وبینارهای ضبط‌شده",
+                    en: "Part 3: Recorded Workshops & Webinars",
+                },
+                title: {
+                    fa: "کارگاه گوش دادن برای مدیران محصول (قسمت اول)",
+                    en: "Workshop: Active Listening for Product Managers (Part 1)",
+                },
+                summary: {
+                    fa: "بخش اول وبینار مهارت گوش دادن موثر در کشف نیاز مشتری، مصاحبه و جلسات هم‌راستاسازی تیمی.",
+                    en: "Part 1 of the webinar on active listening skills for customer discovery, interviews, and cross-functional alignment.",
+                },
+                type: "hybrid",
+                durationMinutes: 70,
+                storage: "youtube",
+                videoKey: "bWsAf1ZBbFU",
+                textContent: {
+                    fa: `### درباره این کارگاه
+گوش دادن فعال یکی از تعیین‌کننده‌ترین مهارت‌های مدیر محصول برای کشف نیازهای ناگفته کاربر و کاهش اصطکاک سازمانی است.
+
+### سرفصل‌ها
+- خطاهای رایج شنیدن در جلسات مصاحبه و تیمی
+- پرسیدن سوالات باز و عمیق بدون جهت‌دهی
+- تمرین‌های عملی گوش دادن فعال`,
+                    en: `### About This Workshop
+Active listening is one of the highest-leverage PM skills for surfacing unspoken customer needs and reducing team friction.
+
+### Topics Covered
+- Common listening traps in interviews and meetings
+- Asking open, non-leading follow-up questions
+- Practical listening exercises`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-22",
+                number: 22,
+                module: {
+                    fa: "بخش سوم: کارگاه‌ها و وبینارهای ضبط‌شده",
+                    en: "Part 3: Recorded Workshops & Webinars",
+                },
+                title: {
+                    fa: "کارگاه گوش دادن برای مدیران محصول (قسمت دوم)",
+                    en: "Workshop: Active Listening for Product Managers (Part 2)",
+                },
+                summary: {
+                    fa: "بخش دوم وبینار گوش دادن فعال با بررسی مثال‌های عملی و پاسخ به چالش‌های شرکت‌کنندگان.",
+                    en: "Part 2 of the active listening webinar featuring practical examples and live discussion of real PM challenges.",
+                },
+                type: "hybrid",
+                durationMinutes: 43,
+                storage: "youtube",
+                videoKey: "U3lkvVHQ3yo",
+                textContent: {
+                    fa: `### درباره این کارگاه
+در قسمت دوم وبینار گوش دادن، نحوه تبدیل اطلاعات شنیده‌شده به تصمیم‌های شفاف محصولی بررسی می‌شود.
+
+### سرفصل‌ها
+- جمع‌بندی و بازتاب صحیح (Paraphrasing) در جلسات حساس
+- کشف تعارض‌های پنهان میان ذی‌نفعان
+- پرسش و پاسخ عملی`,
+                    en: `### About This Workshop
+Part 2 turns listening into clear product alignment and sharper decision-making.
+
+### Topics Covered
+- Summarizing and paraphrasing effectively in high-stakes meetings
+- Surfacing hidden stakeholder conflicts early
+- Live Q&A`,
+                },
+                attachments: [],
+            },
+            {
+                id: "lesson-23",
+                number: 23,
+                module: {
+                    fa: "بخش سوم: کارگاه‌ها و وبینارهای ضبط‌شده",
+                    en: "Part 3: Recorded Workshops & Webinars",
+                },
+                title: {
+                    fa: "وبینار: مدیر محصول یا مدیر پروژه؟ بررسی تجربه‌های عملی در ایران",
+                    en: "Webinar: Product Manager vs. Project Manager (Real Experiences)",
+                },
+                summary: {
+                    fa: "مقایسه عملی مسئولیت‌ها، دغدغه‌ها و تفاوت‌های مدیر محصول و مدیر پروژه در شرکت‌ها و استارتاپ‌های واقعی.",
+                    en: "A practical comparison of responsibilities, mindset, and day-to-day differences between product managers and project managers.",
+                },
+                type: "hybrid",
+                durationMinutes: 93,
+                storage: "youtube",
+                videoKey: "X6nj-fRDOfY",
+                textContent: {
+                    fa: `### درباره این وبینار
+در بسیاری از سازمان‌ها مرز میان مدیریت محصول و مدیریت پروژه مبهم است. این وبینار با تکیه بر تجربه‌های عملی این دو نقش را شفاف می‌کند.
+
+### سرفصل‌ها
+- تفاوت تمرکز بر خروجی (Outcome) در برابر تحویل به موقع (Output)
+- هم‌پوشانی‌ها و همکاری سازنده PM و PjM
+- تجربه‌های واقعی و پاسخ به سوالات شرکت‌کنندگان`,
+                    en: `### About This Webinar
+In many organizations the line between product management and project management blurs. This session clarifies both roles using real-world examples.
+
+### Topics Covered
+- Focusing on outcomes vs. on-time outputs
+- How PMs and project managers collaborate effectively
+- Real experiences and live Q&A`,
+                },
+                attachments: [],
+            },
+        ],
+    },
 };
 export function getCourseDefinition(courseId) {
     const normalized = courseId.trim().toLowerCase();
